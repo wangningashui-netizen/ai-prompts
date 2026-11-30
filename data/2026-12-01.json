@@ -1,0 +1,490 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-01",
+  "timezone": "Asia/Shanghai",
+  "entries": [
+    {
+      "id": "2127445499171205200",
+      "author": "divahere_ngl",
+      "title": "草地上的黑白时装写真",
+      "model": "GPT Image 2.6",
+      "group": "GPT Image",
+      "note": "作者注明 GPT Image 2.6；提示词在作者回复里。",
+      "needsReference": false,
+      "time": "12-01 00:51",
+      "likes": 181,
+      "bookmarks": 1,
+      "images": [
+        {
+          "local": "images/2026-12-01/divahere_ngl_2127445499171205200_1.jpg",
+          "remote": "https://pbs.twimg.com/media/HYY0PIFWoAA1sxQ.jpg",
+          "width": 480,
+          "height": 640
+        }
+      ],
+      "prompt": "Create a highly photorealistic black-and-white fashion editorial portrait of a beautiful young adult woman in her early 20s, seated naturally in a sunlit meadow surrounded by tall, wild grass.\n\nShe has long, thick, naturally wavy dark hair loosely gathered into a high ponytail, with soft, wispy strands falling around her face. Her facial features are delicate and naturally striking, with defined brows, softly full lips, subtle winged eyeliner, and a calm, dreamy expression. Her eyes are gently closed as she leans her head back against one hand, her elbow resting comfortably on her raised knee.\n\nOutfit & styling: She wears a fitted white ribbed tank top with a subtle scoop neckline, layered with an oversized, vintage-textured denim jacket casually slipping off both shoulders. Loose-fitting denim jeans and small silver hoop earrings complete the effortlessly relaxed look.\n\nPose & composition: Vertical 3:4 portrait with an intimate, slightly low-angle medium-close framing. She is sitting comfortably in the tall meadow grass, one knee raised closer to the camera, creating natural foreground depth. Her face is angled slightly toward the sunlight, eyes closed, with a relaxed, candid posture that feels spontaneous rather than posed. The framing feels personal, soft, and editorial.\n\nLighting & atmosphere: Strong, warm afternoon sunlight entering from the upper-right side of the frame, creating luminous highlights on her cheekbones, hair, shoulders, and denim. Natural backlighting, subtle lens flare, delicate light reflections, soft shadows, and a bright open sky with scattered clouds. The light should feel authentic, imperfect, and naturally cinematic.\n\nPhotography style: Timeless black-and-white fashion photography with an authentic analog film aesthetic. Rich monochromatic tones, deep blacks, luminous whites, beautifully balanced contrast, subtle film grain, realistic pores and skin texture, naturally detailed strands of hair, soft atmospheric depth, and shallow depth of field. The overall mood is dreamy, nostalgic, intimate, effortless, and elegant, like a candid photograph from a vintage fashion magazine.\n\nCamera & quality: Captured with a professional full-frame camera and an 85mm portrait lens, natural perspective, exceptional detail, realistic photographic imperfections, sophisticated composition, and true-to-life photorealism.\n\nNegative prompt: Color photography, CGI, 3D rendering, artificial skin, plastic facial features, over-smoothed skin, excessive retouching, heavy makeup, unnatural pose, stiff body language, distorted anatomy, malformed hands, extra fingers, missing fingers, blurry facial features, unnatural lighting, oversharpening, text, watermark, logo."
+    },
+    {
+      "id": "2127394722188783619",
+      "author": "Just_Anika_Here",
+      "title": "四格波普动漫漫画拼贴",
+      "model": "GPT Image 2.5",
+      "group": "GPT Image",
+      "note": "作者注明 GPT Image 2.5；提示词在作者回复里。",
+      "needsReference": false,
+      "time": "11-30 21:30",
+      "likes": 86,
+      "bookmarks": 15,
+      "images": [
+        {
+          "local": "images/2026-12-01/Just_Anika_Here_2127394722188783619_1.jpg",
+          "remote": "https://pbs.twimg.com/media/HYWF5dxaoAAL5gw.jpg",
+          "width": 480,
+          "height": 640
+        },
+        {
+          "local": "images/2026-12-01/Just_Anika_Here_2127394722188783619_2.jpg",
+          "remote": "https://pbs.twimg.com/media/HYWGxKAaIAAkUZm.jpg",
+          "width": 480,
+          "height": 853
+        }
+      ],
+      "prompt": "Create a vertical 3:4 pop-art anime comic collage featuring four completely different stylish young adult female characters, arranged in four bold horizontal comic panels with varied geometric framing.\n\nPanel 1: Extreme close-up of a mysterious girl with short midnight-purple hair, violet eyes, silver star earrings and a tiny eyebrow piercing. Wind-swept hair partially covers her face. Background in soft lavender.\n\nPanel 2: A confident girl with dark chocolate-brown hair, icy grey eyes, futuristic narrow black sunglasses, and a small golden crown hairpin. One hand gently adjusts her glasses. Bright electric yellow background.\n\nPanel 3: A playful girl with vibrant coral-pink twin braids, one eye winking, vivid magenta eyeshadow, tiny star stickers and a playful expression. Warm raspberry-pink background.\n\nPanel 4: A mysterious girl with deep navy messy hair, oversized cream headphones, teal eyes, a tiny crescent-moon hair clip and a black oversized sleeve partially covering her face. Turquoise background.\n\nART DIRECTION:\n\n- Vintage Japanese manga meets modern Western pop-art illustration.\n- Thick expressive black ink outlines.\n- Highly detailed anime eyes with dramatic eyelashes.\n- Bold cel shading, subtle halftone textures and printed comic grain.\n- Rich contrasting color blocks: lavender, acid yellow, coral pink and turquoise.\n- Unique panel proportions, slightly tilted frames, varied close-up crops.\n- Small hand-drawn decorative elements like stars, lightning bolts and abstract doodles.\n- High-fashion editorial character styling.\n- Crisp professional digital illustration, vibrant colors, strong visual contrast.\n\nIMPORTANT: Every character must have a distinct face, hairstyle, eye color and personality. Original character designs only. Do not recreate any existing artwork or reference character. No logos, no text, no watermark.\n\nAspect ratio 3:4, ultra-detailed, premium comic poster aesthetic."
+    },
+    {
+      "id": "2127437648348524623",
+      "author": "DrSadek_",
+      "title": "无眼孔头盔的饥饿十字军",
+      "model": "Midjourney v8.1 / Seedream 5.5 / Nano Banana Pro",
+      "group": "多模型对比",
+      "note": "作者写“MJ -> Seedream 5.5 vs Nano Banana Pro”，提示词是图片 ALT 里的 Midjourney v8.1 提示词；帖子没逐张标注对应模型。",
+      "needsReference": false,
+      "time": "12-01 00:20",
+      "likes": 38,
+      "bookmarks": 14,
+      "images": [
+        {
+          "local": "images/2026-12-01/DrSadek__2127437648348524623_1.jpg",
+          "remote": "https://pbs.twimg.com/media/HYYsjDmWoAENXK2.jpg",
+          "width": 480,
+          "height": 637
+        },
+        {
+          "local": "images/2026-12-01/DrSadek__2127437648348524623_2.jpg",
+          "remote": "https://pbs.twimg.com/media/HYYsoSZWMAA4q90.jpg",
+          "width": 480,
+          "height": 270
+        },
+        {
+          "local": "images/2026-12-01/DrSadek__2127437648348524623_3.jpg",
+          "remote": "https://pbs.twimg.com/media/HYYssSuWYAAVdke.jpg",
+          "width": 480,
+          "height": 268
+        }
+      ],
+      "prompt": "grim dark fantasy character concept, starved crusader, elongated steel helmet with no eye holes, threadbare white surcoat over black armor, empty reliquary cage replacing the ribcage, straight sword and narrow shield, full body, stark silhouette --chaos 10 --ar 3:4 --profile 17e33w9 --v 8.1"
+    },
+    {
+      "id": "2127387182470197696",
+      "author": "dreamydigiarts",
+      "title": "床上俯拍的金发卷发女生",
+      "model": "Nano Banana 2",
+      "group": "Nano Banana",
+      "note": "作者注明用 Nano Banana 2（在 weryai 上）。",
+      "needsReference": false,
+      "time": "11-30 21:00",
+      "likes": 30,
+      "bookmarks": 15,
+      "images": [
+        {
+          "local": "images/2026-12-01/dreamydigiarts_2127387182470197696_1.jpg",
+          "remote": "https://pbs.twimg.com/media/HYNLNHiaQAAzozC.jpg",
+          "width": 480,
+          "height": 643
+        }
+      ],
+      "prompt": "High-angle close-up POV image of a young woman with voluminous blonde curly hair lying down on a white bed sheet or pillow, looking directly up at the camera. She is wearing a black long-sleeve top and a gold chain necklace with a black rectangular pendant featuring a small white flower. She sighs, taking deep, audible breaths with her eyes closing and opening, looking exhausted or overwhelmed. Soft natural overhead lighting, intimate and personal selfie-style angle, photorealistic"
+    },
+    {
+      "id": "2127386991579083159",
+      "author": "SethCritchley",
+      "title": "彼得潘风的飞行冒险者",
+      "model": "Nano Banana Pro",
+      "group": "Nano Banana",
+      "note": "作者推荐 Nano Banana Pro；需上传自己或角色的参考图。",
+      "needsReference": true,
+      "time": "11-30 20:59",
+      "likes": 41,
+      "bookmarks": 1,
+      "images": [
+        {
+          "local": "images/2026-12-01/SethCritchley_2127386991579083159_1.jpg",
+          "remote": "https://pbs.twimg.com/media/HYX_MDSbIAANrMr.jpg",
+          "width": 480,
+          "height": 643
+        }
+      ],
+      "prompt": "Transform the uploaded character into a whimsical, eternally youthful flying adventurer, preserving their recognizable likeness, species, anatomy, and proportions. Dress them in a jagged green tunic, olive tights, pointed brown shoes, leather belt, and pointed green cap with a red feather. Show them joyfully soaring alongside a tiny, glowing blonde fairy with delicate translucent wings, trailing shimmering golden fairy dust. A towering Gothic clock tower overlooks a magical, star-filled London nightscape. Beautiful vintage American hand-drawn 2D animation, expressive cel shading, delicate linework, rich hand-painted backgrounds, vibrant nostalgic colors, and enchanting cinematic lighting. No text, logos, or 3D rendering. 8K resolution, 3:4 vertical format."
+    },
+    {
+      "id": "2127203696547357164",
+      "author": "alicehan_ai",
+      "title": "东京夜景窗边的韩系健身偶像",
+      "model": "Nano Banana Pro",
+      "group": "Nano Banana",
+      "note": "作者注明在 AI Studio 用 Nano Banana Pro；JSON 提示词在作者回复里。",
+      "needsReference": false,
+      "time": "11-30 08:50",
+      "likes": 29,
+      "bookmarks": 9,
+      "images": [
+        {
+          "local": "images/2026-12-01/alicehan_ai_2127203696547357164_1.jpg",
+          "remote": "https://pbs.twimg.com/media/HYVYbrJbMAAr5rD.jpg",
+          "width": 480,
+          "height": 860
+        },
+        {
+          "local": "images/2026-12-01/alicehan_ai_2127203696547357164_2.jpg",
+          "remote": "https://pbs.twimg.com/media/HYVYbrObUAA5vTr.jpg",
+          "width": 480,
+          "height": 860
+        },
+        {
+          "local": "images/2026-12-01/alicehan_ai_2127203696547357164_3.jpg",
+          "remote": "https://pbs.twimg.com/media/HYVYbrKaQAASefe.jpg",
+          "width": 480,
+          "height": 860
+        },
+        {
+          "local": "images/2026-12-01/alicehan_ai_2127203696547357164_4.jpg",
+          "remote": "https://pbs.twimg.com/media/HYVYcOTbUAARH6Q.jpg",
+          "width": 480,
+          "height": 860
+        }
+      ],
+      "prompt": "{\n  \"subject\": {\n    \"identity\": \"23-year-old adult Korean fitness idol, 171 cm tall, with a youthful softly rounded oval face, luminous expressive eyes, balanced delicate features, gently defined cheeks, naturally full lips, and an athletic fitness S-curve hourglass figure with a taut flat stomach, long toned legs, and sculpted feminine curves (measurements: 89-60-92 cm)\",\n    \"hair\": \"blonde hair with pink tips styled in an updo with soft stray wisps\",\n    \"expression\": \"Bright warm smile lifting her cheeks naturally, with expressive, engaged eyes looking directly into the camera\",\n    \"pose\": \"Standing in a slight three-quarter turn beside the window with one knee softly bent in an S-curve stance, hands loosely clasped in front of her waist and chin tilted slightly upward while facing the camera\"\n  },\n  \"wardrobe\": {\n    \"silhouette\": \"Form-fitting floor-length sleeveless evening gown featuring thin criss-cross halter neck straps, an open rounded keyhole cutout at the center chest, bare upper-side/back cut, and a tightly sculpted hourglass silhouette extending past the knees\",\n    \"material\": \"Sleek high-gloss molded latex with sharp specular reflections, crisp tension folds, and distinct contrast against natural skin texture\",\n    \"color\": \"glossy rose pink\",\n    \"footwear\": \"Out of frame below the head-to-mid-calf crop\",\n    \"accessories\": \"Slim nameplate necklace in cursive lettering at the hollow of her throat, small rose-gold stud earrings, and a fine chain bracelet\"\n  },\n  \"scene\": {\n    \"location\": \"Indoors at night directly in front of tall dark-framed floor-to-ceiling windows overlooking a densely lit Tokyo cityscape\",\n    \"atmosphere\": \"Quiet, moody rainy night indoors overlooking the illuminated Tokyo skyline\",\n    \"background\": \"Brightly glowing orange-red Tokyo Tower dominating the right background and dark high-rise buildings with lit office windows on the left, with faint rain streaks and droplets on the exterior glass and the light woven-fabric backrest of a modern armchair in the lower-left foreground\",\n    \"composition\": \"Eye-level medium-long vertical 9:16 portrait from head to mid-calf/knees, body angled slightly in three-quarter view beside the window while facing toward the camera, with the armchair backrest anchored in the lower-left foreground\",\n    \"lighting\": \"Soft low-key indoor ambient light balanced against the warm orange-red glow of Tokyo Tower and cool city lights through the window behind her, creating crisp specular highlights on the glossy latex while preserving natural skin tonal variation and gentle shadow transitions\",\n    \"camera\": \"Live-action nighttime indoor digital portrait photograph at eye level, sharp focus on the face, eyes, and upper torso with natural depth falloff softly resolving the rain-streaked glass and distant Tokyo cityscape\",\n    \"grade\": \"Crisp nighttime indoor digital portrait with sharp facial features, stray updo hair wisps, and specular highlights across the glossy latex gown, balanced against faint rain-streaked window reflections and slightly softer distant city lights.\"\n  },\n  \"scene_text\": {\n    \"archetype\": \"necklace\",\n    \"carrier\": \"slim nameplate necklace in cursive lettering\",\n    \"placement\": \"at the hollow of her throat\",\n    \"text\": \"alicehan_ai\"\n  },\n  \"compiled_prompt\": \"A live-action nighttime indoor digital portrait photograph of a 23-year-old adult Korean fitness idol, 171 cm tall, with a youthful softly rounded oval face, balanced delicate features, gently defined cheeks, naturally full lips, and an athletic S-curve hourglass figure (measurements 89-60-92 cm), captured at eye level in a medium-long vertical framing from head to mid-calf with one figure centered and filling the height of the picture. Viewed from directly in front as she stands beside tall dark-framed floor-to-ceiling windows, her body is angled slightly in a three-quarter turn with one knee softly bent in an S-curve stance, hands loosely clasped in front of her waist, and chin tilted slightly upward while facing the camera. Her blonde hair with pink tips is gathered into an updo with soft stray wisps framing her temples. She wears a bright warm smile that lifts her cheeks naturally, forming gentle eyelid creases as her luminous, expressive eyes look directly into the camera. She is dressed in a glossy rose pink, form-fitting floor-length sleeveless evening gown crafted from sleek high-gloss molded latex, featuring thin criss-cross halter neck straps, an open rounded keyhole cutout at the center chest, a bare upper-side and back cut, and a tightly sculpted hourglass silhouette extending past her knees with crisp tension folds along her curves. At the hollow of her throat rests a slim nameplate necklace in cursive lettering reading \\\"alicehan_ai\\\", paired with small rose-gold stud earrings and a fine chain bracelet; footwear remains out of frame below the crop. Behind her, the densely lit Tokyo cityscape glows through rain-streaked glass with faint droplets, dominated by the bright orange-red Tokyo Tower on the right and dark high-rise office buildings on the left, while the light woven-fabric backrest of a modern armchair anchors the lower-left foreground. Soft low-key indoor ambient light balances against the warm orange-red tower glow and cool city lights, casting crisp specular highlights across the glossy rose pink latex gown while preserving natural skin texture, subtle tonal variation, and gentle shadow transitions. Crisp nighttime indoor digital portrait with sharp facial features, stray updo hair wisps, and specular highlights across the glossy latex gown, balanced against faint rain-streaked window reflections and slightly softer distant city lights.\"\n}"
+    },
+    {
+      "id": "2127341617279299678",
+      "author": "lishishen7i",
+      "title": "夏日桥上的韩系河畔写真",
+      "model": "未注明",
+      "group": "未注明",
+      "note": "需上传人物参考图，三张独立生成。",
+      "needsReference": true,
+      "time": "11-30 17:59",
+      "likes": 17,
+      "bookmarks": 9,
+      "images": [
+        {
+          "local": "images/2026-12-01/lishishen7i_2127341617279299678_1.jpg",
+          "remote": "https://pbs.twimg.com/media/HYXV3aIaYAA6Vql.jpg",
+          "width": 480,
+          "height": 640
+        },
+        {
+          "local": "images/2026-12-01/lishishen7i_2127341617279299678_2.jpg",
+          "remote": "https://pbs.twimg.com/media/HYXV3aCawAAAIT0.jpg",
+          "width": 480,
+          "height": 640
+        },
+        {
+          "local": "images/2026-12-01/lishishen7i_2127341617279299678_3.jpg",
+          "remote": "https://pbs.twimg.com/media/HYXV3aAaEAEZiAn.jpg",
+          "width": 480,
+          "height": 640
+        }
+      ],
+      "prompt": "【基础画幅】 \n3:4竖幅，3072×4096高清分辨率。韩系清冷甜美风、夏日城市河畔写真、黄金时刻自然光摄影、轻复古CCD直出质感。三张照片独立生成，不拼图、不宫格，保持人物身份、妆发、服饰、场景与影调一致。  \n【人物主体】 \n年轻成年东亚女性，以上传的人物参考图为唯一面部身份来源，严格保留原始脸型、五官形态及比例，不重塑面容。身材纤细高挑，腰线紧致，肩颈线条优美。清透奶油肌、细腻粉棕眼妆、纤长睫毛、浅粉腮红、柔雾玫瑰豆沙色唇妆，眼神清澈柔和，带有淡淡的清冷疏离感。  \n【发型与配饰】 \n深棕近黑色及腰超长直发，自然中分，发顶蓬松，两侧层次感碎发修饰脸颊，发丝随晚风轻轻飘动，边缘泛着金色光泽，不佩戴夸张首饰。  \n【服装造型】 深灰色修身细肩带短款吊带背心，内搭深蓝色细格纹吊带，露出自然肩颈与少量腰部线条。下身搭配深灰色褶皱短裙，腰间融入蓝黑格纹布料设计，整体呈现低调的千禧年甜酷穿搭。  \n【场景环境】 夏日傍晚的城市跨河观景桥，银色不锈钢栏杆，平静河面倒映金色云霞，远处是茂密的深绿色树冠与错落有致的城市高楼。天空蔚蓝，大片蓬松积云被夕阳染成奶油金色，环境开阔宁静，富有夏日电影感。  \n【人物姿态与分镜】 镜头一·凭栏回眸：身体侧背朝向镜头，双臂自然搭在栏杆上，一只手垂落，肩膀微微抬起，转头直视镜头，神情清冷温柔。 镜头二·落日侧颜：身体侧靠栏杆，单手轻轻撩起耳边碎发，微微仰头望向远处夕阳，晚风吹动长发，捕捉自然侧脸轮廓。 镜头三·河畔晚风：背靠栏杆，一只手轻扶栏杆，另一只手自然垂落，身体略微倾斜，回望镜头浅笑，采用腰部以上的中景构图。  \n【构图与镜头】 35mm轻广角镜头，近距离平视与轻微俯拍结合，人物位于画面右侧，左侧保留河面、树林与城市天际线。栏杆形成斜向引导线，头顶保留蓝天与金色云层，人物清晰，背景保留适度环境细节。  \n【光线设计】 黄金时刻自然侧逆光，暖金色夕阳勾勒发丝、肩膀与手臂轮廓，面部由天空漫反射柔和补光，明暗过渡自然，避免面部过暗与高光过曝。  \n【色彩与影调】 暖金色夕阳、清透蔚蓝天空、浓郁墨绿色植被与深灰色服饰形成自然冷暖对比。肤色白皙透亮，整体色彩通透，轻微复古电影影调，保留真实环境层次，不泛灰、不偏黄。  \n【画质与摄影质感】 高清写实摄影，真实细腻的皮肤纹理、自然发丝、清晰服装织物与金属反光。轻微CCD直出质感，精细降噪，无明显颗粒，适度锐化，避免过度磨皮。  \n【负面提示词】 面部身份漂移、五官变形、网红模板脸、塑料皮肤、过度磨皮、肢体畸形、手指错误、肩颈比例异常、腰部扭曲、栏杆变形、透视失真、严重噪点、画面泛灰、肤色过黄、过度曝光、背景虚化过度、廉价滤镜、AI绘画感、拼图、九宫格、多余文字及水印。"
+    },
+    {
+      "id": "2127387213520633976",
+      "author": "carolletta",
+      "title": "珊瑚红钩针双曲面",
+      "model": "Grok Imagine",
+      "group": "Grok",
+      "note": "作者注明用 Grok Imagine；这里是图片提示词，视频版见视频板块。",
+      "needsReference": false,
+      "time": "11-30 21:00",
+      "likes": 25,
+      "bookmarks": 0,
+      "images": [
+        {
+          "local": "images/2026-12-01/carolletta_2127387213520633976_1.jpg",
+          "remote": "https://pbs.twimg.com/media/HYX_YVkbEAALf-I.jpg",
+          "width": 480,
+          "height": 853
+        }
+      ],
+      "prompt": "hyperbolic crochet surface in coral red yarn, endless ruffled frills like coral, tactile fibres, dark studio backdrop, warm rim light, heavy film texture with hasselblad type of shot"
+    },
+    {
+      "id": "2127174153006612812",
+      "author": "mickey_fuku",
+      "title": "紫色菊花纹和服穿搭",
+      "model": "ChatGPT / Gemini / PixAI",
+      "group": "多模型对比",
+      "note": "作者给了两段提示词：ChatGPT/Gemini 换装版（需上传角色图）和 PixAI 正向提示词；提示词在作者回复里。",
+      "needsReference": true,
+      "time": "11-30 06:53",
+      "likes": 17,
+      "bookmarks": 0,
+      "images": [
+        {
+          "local": "images/2026-12-01/mickey_fuku_2127174153006612812_1.jpg",
+          "remote": "https://pbs.twimg.com/media/HYU9nVhbUAAekhb.jpg",
+          "width": 480,
+          "height": 643
+        }
+      ],
+      "prompt": "ChatGPT / Gemini：\n下記のプロンプトは自由に使ってOKです✨\n\n推奨：ChatGPT, Gemini\n#ChatGPT #Gemini #NanoBanana\n\n​─────\nOutfit Edit - image_0.png Apply: Ankle-length crepe-look blue-violet komon kimono, ivory chrysanthemums, gold-brown leaves, standard sleeves; white inner collar, mustard obi,\n\nPixAI：\n下記のプロンプトは自由に使ってOKです✨️\n\n推奨：PixAI\n#PixAI\n\n​─────\n✅ Positive Prompt\n1girl, solo,\nno hat, no headwear, no hair ornaments,\nno bag,\nempty hands,\nblue-violet ankle-length komon kimono, crepe texture, standard sleeves,\nivory chrysanthemum pattern, gold-brown"
+    },
+    {
+      "id": "2127440929707495767",
+      "author": "RenRose321",
+      "title": "山间火车里吹泡泡的毛丝鼠",
+      "model": "未注明",
+      "group": "未注明",
+      "note": "Prompt Share Party 系列。",
+      "needsReference": false,
+      "time": "12-01 00:33",
+      "likes": 12,
+      "bookmarks": 0,
+      "images": [
+        {
+          "local": "images/2026-12-01/RenRose321_2127440929707495767_1.jpg",
+          "remote": "https://pbs.twimg.com/media/HYYwP_FXgAERHrs.jpg",
+          "width": 480,
+          "height": 600
+        }
+      ],
+      "prompt": "A fluffy chinchilla sitting safely inside a vintage mountain train, blowing iridescent bubbles through an open window. Beyond the wooden window frame, a turquoise lake nestles among wildflower meadows, winding railway tracks, and distant snowy peaks. Combine expressive charcoal shading with layered colored-pencil details: velvety gray fur, sage-green carriage, golden flowers, and delicate rainbow bubbles. Visible crosshatching, warm paper grain, an airy ivory sky, and beautiful scenic depth. Soothing, curious, and gently playful. No people or text."
+    },
+    {
+      "id": "2127447570557424054",
+      "author": "dreamydigiarts",
+      "title": "玻璃包厢里的手机自拍时装大片",
+      "model": "Minimax H3-Image",
+      "group": "MiniMax",
+      "note": "作者注明用海螺 Minimax H3-Image。",
+      "needsReference": false,
+      "time": "12-01 01:00",
+      "likes": 6,
+      "bookmarks": 5,
+      "images": [
+        {
+          "local": "images/2026-12-01/dreamydigiarts_2127447570557424054_1.jpg",
+          "remote": "https://pbs.twimg.com/media/HYWwWXKbYAA1FX8.jpg",
+          "width": 480,
+          "height": 480
+        }
+      ],
+      "prompt": "Masterpiece hyper-realistic fashion photography (handheld front-camera selfie, chest-up shot). A breathtaking woman takes a self-portrait on an outstretched arm inside a luxurious glass VIP suite of a massive stadium during an evening match. Pose & Scene: She holds the camera in front of her, looking into the lens with a confident, sultry gaze. In the background, through the panoramic window of the suite, the vibrant green American football field flooded with bright stadium lights and crowded stands are visible in a soft, beautiful bokeh. The Outfit & Accessories: An oversized premium men's varsity bomber jacket is casually draped over her shoulders. Underneath, she wears an ultra-short, tight black strapless crop top (bandeau) that perfectly accentuates her lush,  and golden skin. She wears a stylish black baseball cap facing forward. Makeup & Details: Her long natural hair is loose, cascading in voluminous waves from under the cap. The central focus is on her lips: flawlessly lined with a defined lip pencil around the contour, filled with a soft pink-undertone lipstick, and topped with an intense mirror-shine wet gloss. Makeup features sharp black eyeliner wings, thick black foxy-eye lashes, and perfectly laminated eyebrows. The extended hand showcases a flawless classic French on long square nails. Lighting: High-contrast, bright illumination from the stadium spotlights outside, creating high-gloss highlights on her lips and nails while accentuating natural skin textures and visible pores. Technical Details: Aspect Ratio 4:5. Shot on front-facing smartphone camera style. 8k resolution, cinematic sports editorial photography, extreme close-up detail."
+    },
+    {
+      "id": "2127241961937551809",
+      "author": "kanamilinda",
+      "title": "KTV 包厢里的八人蕾丝礼服群像",
+      "model": "ChatGPT",
+      "group": "GPT Image",
+      "note": "作者注明用 ChatGPT 生图。",
+      "needsReference": false,
+      "time": "11-30 11:23",
+      "likes": 9,
+      "bookmarks": 1,
+      "images": [
+        {
+          "local": "images/2026-12-01/kanamilinda_2127241961937551809_1.jpg",
+          "remote": "https://pbs.twimg.com/media/HYV6BD4WEAAkbhI.jpg",
+          "width": 480,
+          "height": 720
+        }
+      ],
+      "prompt": "画面比例： 2:3 竖版\n摄影风格： 8K超写实人像摄影、电影级光影、高端时尚杂志写真、真实摄影质感。\n\n1. 人物主体\n\n八位成年东亚女性，年龄约22—28岁，拥有各自不同的精致五官和面部辨识度，白皙细腻的肌肤，黑色长发或精致盘发，部分搭配空气刘海，妆容精致自然，眼神灵动，气质温柔中带着自信与妩媚。\n\n2. 服装设计\n\n所有女性穿着统一色系但款式不同的香槟白、珍珠白蕾丝礼服。\n\n服装采用高级定制设计，融合精致刺绣、立体花朵、薄纱、蕾丝、珍珠装饰以及层叠裙摆。部分采用露肩设计、精致吊带、收腰剪裁和半透明薄纱袖口，展现优雅性感的时尚效果。\n\n3. 人物姿势与构图\n\n八位女性自然分布在高级KTV包厢的黑色真皮沙发周围，采用前后错落的层次式构图。\n\n前排人物采用半跪、侧坐或优雅倚靠的姿势，后排人物自然坐在沙发上，部分轻抚发丝，部分侧身看向镜头。\n\n每个人物都拥有独立的姿态和表情，避免重复动作，人物之间保持自然互动，整体呈现高级时尚写真团队拍摄效果。\n\n4. 场景设计\n\n奢华现代化KTV包厢，深色镜面墙壁、黑色真皮沙发、金属装饰线条、晶体吊灯以及精致茶几。\n\n背景配备大型高清点歌屏幕，显示紫蓝色舞台演唱画面，周围有柔和的紫色LED灯带和金色氛围灯。\n\n茶几上摆放精致玻璃酒杯，旁边放置无线麦克风，营造真实的KTV娱乐环境。\n\n5. 灯光与色彩\n\n采用暖金色主光源与紫蓝色环境辅助光相结合的布光方式。\n\n人物面部光线柔和，皮肤保留真实纹理，蕾丝和薄纱细节清晰可见，背景灯光形成自然的虚化光斑。\n\n整体色调以香槟金、珍珠白、深紫色为主，画面明亮通透，同时保留高级夜场的神秘氛围。\n\n6. 画质要求\n\n极致真实摄影效果，真实人体比例，准确手部结构，清晰面部细节，真实发丝，服装纹理丰富，空间透视准确。\n\n专业全画幅相机拍摄，35mm人像环境镜头，电影级景深，高动态范围，细腻光影，商业时尚摄影品质。\n\n负面提示词\n\n低分辨率、模糊、塑料皮肤、过度磨皮、面部重复、人物复制、五官畸形、多余手指、手脚错位、肢体粘连、人体比例异常、服装穿模、背景杂乱、过曝、过度锐化、卡通、动漫、插画、CG渲染感。"
+    },
+    {
+      "id": "2127440908136182012",
+      "author": "RenRose321",
+      "title": "花船甲板上的棕熊",
+      "model": "未注明",
+      "group": "未注明",
+      "note": "Prompt Share Party 系列。",
+      "needsReference": false,
+      "time": "12-01 00:33",
+      "likes": 9,
+      "bookmarks": 0,
+      "images": [
+        {
+          "local": "images/2026-12-01/RenRose321_2127440908136182012_1.jpg",
+          "remote": "https://pbs.twimg.com/media/HYYwOu9WAAA8U44.jpg",
+          "width": 480,
+          "height": 600
+        }
+      ],
+      "prompt": "A relaxed brown bear sitting on the deck of a flower-covered wooden houseboat, watching ripples spread around a fallen pink petal. A cozy cream cabin with coral windows, cascading flowers, and a sage roof floats along a peaceful river framed by irises, leafy banks, and distant blue hills. Combine expressive oil painting and thick palette-knife textures with gentle Op Art water: flowing bands of turquoise, ivory, seafoam, and lavender forming rhythmic ripples and reflections. Warm morning light, beautiful scenic depth, and a quietly playful atmosphere. No people or text."
+    },
+    {
+      "id": "2127264135758966911",
+      "author": "EtoileAniko",
+      "title": "扑克牌主题洛丽塔礼服",
+      "model": "未注明",
+      "group": "未注明",
+      "note": "超长服装提示词，作者说细节可自由修改。",
+      "needsReference": false,
+      "time": "11-30 12:51",
+      "likes": 8,
+      "bookmarks": 1,
+      "images": [
+        {
+          "local": "images/2026-12-01/EtoileAniko_2127264135758966911_1.jpg",
+          "remote": "https://pbs.twimg.com/media/HYWPcRYWwAAt8D4.jpg",
+          "width": 480,
+          "height": 853
+        },
+        {
+          "local": "images/2026-12-01/EtoileAniko_2127264135758966911_2.jpg",
+          "remote": "https://pbs.twimg.com/media/HYWPcifXAAAsT3H.jpg",
+          "width": 480,
+          "height": 853
+        },
+        {
+          "local": "images/2026-12-01/EtoileAniko_2127264135758966911_3.jpg",
+          "remote": "https://pbs.twimg.com/media/HYWPc0jXIAANgPb.jpg",
+          "width": 480,
+          "height": 853
+        },
+        {
+          "local": "images/2026-12-01/EtoileAniko_2127264135758966911_4.jpg",
+          "remote": "https://pbs.twimg.com/media/HYWPdGHWMAA-IvQ.jpg",
+          "width": 480,
+          "height": 853
+        }
+      ],
+      "prompt": "Pixie Deck\n\"A multi piece, multi layered, wild card themed, high-low lolita dress outfit. Colors are only black, pure white, ivory, ruby red, shimmering gold, sapphire blue, emerald green, amethyst purple, pastel lilac, pastel mint, and pastel baby pink. Every light is a real, bright light source with a soft halo.\nThe top base layer must go under or behind all other layers, and must be: a black and pure white harlequin diamond satin dress with a fully boned structured bodice, tailored, fitted, cinched at the waist, with a tight black velvet standing mandarin collar closed all the way around the neck, a large teardrop opening dropping from the base of the collar down into an open sweetheart neckline, two rounded curves over the bust meeting in a center dip, the collar a complete closed ring above the opening, short ruby red velvet puffed sleeves sewn to the bodice, rows of tiny shimmering gold heart, spade, diamond, and club beads running down every bodice seam and framing the bodice hem at the waist, tiny warm fairy lights woven evenly across the entire bodice, intensely glowing, its skirt sewn to the waist, a high-low skirt from mid thigh at the center front to the lower calf at the back, closed all the way around and densest at the center front, made of overlapping ivory panels cut like fanned playing cards with rounded corners, printed with ruby red and black suit symbols, with scattered sapphire blue, emerald green, and amethyst purple card panels among them, every card edged in thin shimmering gold piping, tiny warm fairy lights woven evenly through every card panel from waist to hem, intensely glowing, over layered pure white tulle petticoats for puff, with a back cascade of pastel lilac, pastel mint, and pastel baby pink organza ruffles showing below the cards at the back, tiny warm fairy lights woven evenly through every ruffle, intensely glowing.\nThe stockings must be: mismatched thigh high stockings, the right leg ruby red and black harlequin diamond, the left leg sheer pastel lilac with tiny glittering gold suit symbols, both with black lace tops.\nThe gloves must be: short pure white lace wrist gloves with a small shimmering gold dice charm at each wrist.\nThe shoes must be: a pair of glossy black patent leather Mary Jane platform heels with ruby red heels and a shimmering gold heart buckle on each strap.\nThe headpiece must be: a small black velvet mini top hat tilted on the head, with a ruby red and shimmering gold band, joker playing cards tucked in the band, a small gold jester bell, and a short pastel lilac tulle veil.\nThe jewelry must be: mismatched earrings, a ruby red heart drop on the right ear and a black spade drop on the left ear, each with gold caps.\nAccessories included: a held fan of oversized playing cards with gold edges, intensely glowing; a small shimmering gold framed card case bag in black and ruby red on a gold chain strap.\nHD, HQ, defined edges, hyper detailed, realistic fabric textures, realistic fabric blend textures, realistic material textures, realistic metal textures, do not mix or merge layers, exactly layer order, object placement recognition and tracking, fabric placement recognition and tracking, material placement recognition and tracking, translucent level recognition and tracking, spacial awareness recognition and tracking, color placement recognition and tracking, fantasy, appropriate defusion spaces, 16k render.\""
+    },
+    {
+      "id": "2127470856687198712",
+      "author": "RenRose321",
+      "title": "花园里听留声机的貂",
+      "model": "未注明",
+      "group": "未注明",
+      "note": "Prompt Share Party 系列。",
+      "needsReference": false,
+      "time": "12-01 02:32",
+      "likes": 5,
+      "bookmarks": 2,
+      "images": [
+        {
+          "local": "images/2026-12-01/RenRose321_2127470856687198712_1.jpg",
+          "remote": "https://pbs.twimg.com/media/HYZLd15XkAEif44.jpg",
+          "width": 480,
+          "height": 600
+        }
+      ],
+      "prompt": "A curious sable ferret sitting on a wooden garden bench, listening to a vintage gramophone with a giant peach-colored flower for its horn. Beyond the rose-covered terrace, a peaceful lake reflects a distant boathouse, forested hills, and one crescent moon. Create the scene in delicate scratchboard art with fine ivory lines, expressive crosshatching, and translucent color glazes. Muted teal, indigo, peach, and antique gold, with warm lantern light and an airy twilight sky. Beautiful scenic depth, handmade texture, and gentle whimsical humor. No people or text."
+    },
+    {
+      "id": "2127440917598539900",
+      "author": "RenRose321",
+      "title": "海湾边荡秋千的獾",
+      "model": "未注明",
+      "group": "未注明",
+      "note": "Prompt Share Party 系列。",
+      "needsReference": false,
+      "time": "12-01 00:33",
+      "likes": 6,
+      "bookmarks": 0,
+      "images": [
+        {
+          "local": "images/2026-12-01/RenRose321_2127440917598539900_1.jpg",
+          "remote": "https://pbs.twimg.com/media/HYYwPSYXIAAHt9b.jpg",
+          "width": 480,
+          "height": 600
+        }
+      ],
+      "prompt": "A contented badger enjoying a wooden garden swing beneath a flowering pergola, overlooking a turquoise bay with white chalk cliffs, a natural sea arch, and distant islands. Little paws hold the ropes, feet dangling in the sea breeze. Create the scene in luminous stained glass with flowing Art Nouveau curves, elegant dark outlines, and visibly textured translucent glass. Coral roses, blue flowering vines, seafoam waves, and an airy apricot sky with one golden sun. Beautiful scenic depth, gentle humor, and a peaceful holiday feeling. No people or text."
+    },
+    {
+      "id": "2127509126683250875",
+      "author": "DJpowers69",
+      "title": "机器人圣诞购物翻车现场",
+      "model": "Grok Imagine",
+      "group": "Grok",
+      "note": "Grok Imagine 图片挑战；提示词在作者回复里。",
+      "needsReference": false,
+      "time": "12-01 05:04",
+      "likes": 5,
+      "bookmarks": 0,
+      "images": [
+        {
+          "local": "images/2026-12-01/DJpowers69_2127509126683250875_1.jpg",
+          "remote": "https://pbs.twimg.com/media/HYZuRkPacAAPmOO.jpg",
+          "width": 480,
+          "height": 853
+        },
+        {
+          "local": "images/2026-12-01/DJpowers69_2127509126683250875_2.jpg",
+          "remote": "https://pbs.twimg.com/media/HYZuRkCacAAwojr.jpg",
+          "width": 480,
+          "height": 853
+        }
+      ],
+      "prompt": "Cinematic ultra-photorealistic Christmas action-comedy photography. A sophisticated humanoid robot has been sent Christmas shopping but hilariously misinterprets one ordinary human shopping instruction.\n\nInvent an original misunderstanding and capture its spectacularly absurd consequences inside a beautifully decorated Christmas shopping mall. Make the visual punchline immediately understandable without explanatory text.\n\nIf @Image1 is uploaded, preserve the subject's immutable likeness, facial features, eye color, species and proportions, incorporating them as the astonished robot owner. Animals retain authentic paws and natural anatomy.\n\nCreate believable robotic engineering, expressive body language, realistic merchandise, festive decorations and convincing physical interaction between characters and objects.\n\nARRI Alexa 65 large-format photographic character, Cooke S4/i 35mm optics, f/2.8, exquisite material microtexture, physically accurate reflections, natural contact shadows, warm Christmas practical lighting, sophisticated cinematic color separation, subtle optical halation and organic Kodak 5219 film grain.\n\nOne cohesive photograph with a strong visual punchline. No collage, duplicate characters, extra limbs, malformed anatomy, cartoon, plastic CGI, text, logos or watermarks."
+    },
+    {
+      "id": "2127474510823924191",
+      "author": "tappyai007",
+      "title": "水晶舞厅缪斯",
+      "model": "未注明",
+      "group": "未注明",
+      "note": "作者说图片、视频都可用这段提示词；末尾水印要求可改成自己的。",
+      "needsReference": false,
+      "time": "12-01 02:47",
+      "likes": 4,
+      "bookmarks": 0,
+      "images": [
+        {
+          "local": "images/2026-12-01/tappyai007_2127474510823924191_1.jpg",
+          "remote": "https://pbs.twimg.com/media/HYZOx5jagAA5KEE.jpg",
+          "width": 480,
+          "height": 853
+        }
+      ],
+      "prompt": "The Crystal Ballroom Muse ✨\nA gorgeous adult German blonde with platinum waves wears a translucent crystal-embellished designer gown with an elegant plunging neckline and sparkling gloves. She dances alone beneath a chandelier, spins slowly and playfully tosses her hair. Glittering reflections, slow-motion fabric physics, cinematic 360-degree camera movement.\nAspect ratio 9:16. Give watermark at the bottom right corner as 'X: @tappyai007 Art' with attractive fonts and colors."
+    },
+    {
+      "id": "2127178455343395273",
+      "author": "cheoneusin",
+      "title": "红唇黑高领的侧脸头像照",
+      "model": "Seedream 5.5 / GPT Image 2.6 / Grok Imagine Image 2.0",
+      "group": "多模型对比",
+      "note": "作者写三张图分别用这三个模型；回复里给的是 [1] Seedream 5.5 版提示词；需上传自拍。",
+      "needsReference": true,
+      "time": "11-30 07:10",
+      "likes": 1,
+      "bookmarks": 2,
+      "images": [
+        {
+          "local": "images/2026-12-01/cheoneusin_2127178455343395273_1.jpg",
+          "remote": "https://pbs.twimg.com/media/HYVBcCvasAAADGR.jpg",
+          "width": 480,
+          "height": 640
+        },
+        {
+          "local": "images/2026-12-01/cheoneusin_2127178455343395273_2.jpg",
+          "remote": "https://pbs.twimg.com/media/HYVBcCcawAAZiAB.jpg",
+          "width": 480,
+          "height": 640
+        },
+        {
+          "local": "images/2026-12-01/cheoneusin_2127178455343395273_3.jpg",
+          "remote": "https://pbs.twimg.com/media/HYVBcCcasAArP7Q.jpg",
+          "width": 480,
+          "height": 640
+        }
+      ],
+      "prompt": "[1] Seedream 5.5\n## Medium\nA daytime portrait of one woman wearing a classic red lip against a warm grey wall at home, a chest-up profile portrait, one single photograph with one pose only.\n\n## Identity Reference\nUse Image 1 only for the woman's identity: keep her face shape, facial features and natural skin tone, and do not take her clothes, hair, background or pose from Image 1.\n\n## Body\nShe is an adult woman in her twenties with a very slim, skinny build, slender arms and a narrow waist.\n\n## Pose and Expression\nShe faces the camera with her chin lowered slightly, her shoulders relaxed and turned a little to one side, both arms out of the frame. A calm, confident closed-lip 清冷感 expression, her eyes level and steady on the lens, nothing animated.\n\n## Hair and Makeup\nDark hair pulled back into a sleek low bun with a few soft face-framing strands and fine 잔머리 curling lightly at the hairline and temples, so the brows, eyes, cheekbones and jawline stay fully clear. A smooth satin base with a soft natural sheen while pores still show, a classic true 레드립 with a clean, softly defined edge and a satin finish, a thin brown upper liner and softly defined brows.\n\n## Outfit and Props\nA fitted black fine-knit turtleneck, plain and unmarked, and small round gold stud earrings.\n\n## Scene\nA smooth warm grey painted wall stands behind her with nothing on it. She is alone in the frame, and there is no writing, sign, logo or label anywhere.\n\n## Camera and Light\nSoft daylight from a window to one side models the cheekbones, the far side in gentle shadow, with a catchlight in each eye. Warm grey, black, true red and warm skin. Clean digital capture with 선예도, so the lashes, brows and knit rib stay crisp, sharp natural-colour detail and smooth tonal transitions on the skin. A 标准至中长焦 lens keeps 自然透视, the frame running from just above her head to the upper chest with her face filling the upper half so a circular crop still holds. Focus sits on her eyes.\n\nThis is a real person photographed at home as a portrait, 실사, not an illustration, anime, 3D render or plastic CGI, with no on-screen text, watermark, collage border or extra fingers.\n\n[2] GPT Image 2.6 · [3] Grok Imagine Image 2.0\nIf an attached image is provided, the woman in this photo is that person: take only the 얼굴형 and 이목구비 from it, adapting them naturally to this scene's expression, angle and light, and keep her own skin tone. Hair, makeup and everything else follow this prompt. If none is provided, she is a 22-year-old Korean woman with 小脸, 오똑한 콧대, a clean 턱선 and 맑고 흰 피부. In either case 7.5등신, 小头 over 直角肩 and 天鹅颈.\n\nA daytime portrait of a woman wearing a classic red lip and a black turtleneck against a warm grey wall at home, her chin slightly lowered and her eyes on the lens with a calm closed-lip expression.\n\nThis image is one single photograph with one pose only. It is never a collage, a photo strip, a grid, split panels, a border or more than one frame.\n\n## Hair and makeup\nSleek low bun — Dark hair pulled back into a sleek low bun with a few soft face-framing strands.\n잔머리 — A few short fine hairs along the hairline and temples curl lightly loose from the bun and soften the edge of the face.\nface clear — The brows, eyes, cheekbones and jawline stay fully clear.\nSatin skin — A smooth satin base with a soft natural sheen while pores still show.\n레드립 — A classic true red lip with a clean, softly defined edge and a satin finish.\nThin liner — A thin brown upper liner and softly defined brows.\n\n## Expression\n清冷感 — A calm, confident closed-lip expression, the eyes level and steady on the lens, nothing animated.\n\n## Outfit\nBlack turtleneck — A fitted black fine-knit turtleneck, plain and unmarked.\n\n## Props and nails\nGold studs — Small round gold stud earrings.\n\n## Pose\nChin down bust — She faces the camera with her chin lowered slightly, her shoulders relaxed and turned a little to one side, both arms out of the frame.\n\n## Style\nProfile portrait — A clean, elegant portrait made to crop into a round profile picture, her red lips and eyes the clear center.\npalette — Warm grey, black, true red and warm skin.\n\n## Scene\nHome wall — A smooth warm grey painted wall behind her with nothing on it.\nShe is alone in the frame. No writing, signs, logos or labels anywhere in the image.\n\n## Light\nside window light — Soft daylight from a window to one side models the cheekbones, the far side in gentle shadow, with a catchlight in each eye.\n\n## Optics\nClean digital capture — Sharp, natural-colour detail with smooth tonal transitions on the skin.\n선예도 — Fine edges such as the lashes, brows and the knit rib render crisp and clearly separated.\n\n## Camera\nTight chest-up framing — The frame runs from just above her head to the upper chest, her face filling the upper half so a circular crop still holds.\n自然透视 — A 标准至中长焦 lens keeps natural perspective.\nfocus — Focus sits on her eyes.\n\nSUBJECT: An adult woman in her twenties. She has a very slim, skinny build with slender arms and legs and a narrow waist. Face identity comes only from the attached character reference; do not copy any real celebrity face.\n\nNo captions, no dates, no timestamps, no watermark, no stickers, no doodles, no frame borders and no overlay text anywhere in the image.\nNo logos, brand marks, monograms or brand lettering anywhere on clothing, props, furniture or background.\n\n## Finish\n실사 — The whole frame reads as a real portrait photograph.\n실사 촬영 — A real person photographed at home, never an illustration, anime frame, 3D render or plastic-skinned CGI.\n\nFRAME: vertical 3:4 aspect ratio."
+    }
+  ]
+}
