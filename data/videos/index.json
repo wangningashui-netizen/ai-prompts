@@ -2,6 +2,11 @@
   "schemaVersion": 1,
   "dates": [
     {
+      "date": "2026-12-02",
+      "file": "data/videos/2026-12-02.json",
+      "count": 12
+    },
+    {
       "date": "2026-12-01",
       "file": "data/videos/2026-12-01.json",
       "count": 11
