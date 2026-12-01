@@ -1,0 +1,320 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-02",
+  "timezone": "Asia/Shanghai",
+  "entries": [
+    {
+      "id": "2127719365994770660",
+      "author": "zioaxie",
+      "authorName": "Zio.ron",
+      "title": "白毛角色大战巨型狼人奇美拉",
+      "model": "未注明",
+      "models": [
+        "未注明"
+      ],
+      "note": "30 秒九镜头动作片提示词，需配角色/怪物/武器参考图；提示词在作者回复里；没写模型。",
+      "needsReference": true,
+      "time": "12-01 19:00",
+      "likes": 47,
+      "bookmarks": 15,
+      "url": "https://x.com/zioaxie/status/2127719365994770660",
+      "videos": [
+        {
+          "src": "videos/2026-12-02/zioaxie_2127719365994770660_1.mp4",
+          "poster": "videos/2026-12-02/zioaxie_2127719365994770660_1.jpg",
+          "duration": 15.0,
+          "width": 480,
+          "height": 270
+        }
+      ],
+      "prompt": "Create a 30-second hyperrealistic live-action cinematic action sequence divided into nine shots with hard cuts. Anamorphic cinematography, 16:9, realistic physics, fine film grain and subtle halation.\n\n[VISUAL REFERENCES]\n\n- Gigakotaro: Mandatory character identity, anatomy, white fur, horns, facial features and clothing.\n- Boss: Mandatory creature design, a colossal 10-meter-tall werewolf chimera with a ram skull, curled horns, glowing red eyes and a wool-covered body.\n- Katana: Exact sword design, proportions, materials, handle and scabbard.\n-Lollipop: Exact lollipop design, shape and color details.\n- Location: Urban avenue, architecture, street layout and environmental continuity. Use the appropriate viewing direction for each camera angle.\n- ColorPalette: Golden-hour sunlight, warm highlights, cool shadows, atmospheric dust and cinematic color grading.\n\n[ENVIRONMENT]\n\nA devastated urban avenue filled with fleeing civilians, giant black wolves, overturned vehicles, shattered glass, damaged buildings and drifting dust.\n\nGigakotaro calmly approaches the colossal creature while everyone else runs away.\n\nMaintain consistent spatial orientation, character scale, environmental destruction and lighting throughout the sequence.\n\n[SHOT 01 | 0–5s]\n\nLow-angle wide shot, 24mm. Gigakotaro enters the foreground with his back toward the camera, walking calmly toward the Boss. Rack focus from the distant creature to Gigakotaro. The Boss swallows a woman, visible only as a blurred silhouette. Gigakotaro places his lollipop in his back pocket.\n\n[SHOT 02 | 5–7.5s]\n\nExtreme close-up, 100mm. Slow push-in toward Gigakotaro's right shoulder. His hand firmly grips the katana handle and slowly begins drawing the blade from its scabbard.\n\n[SHOT 03 | 7.5–10.5s]\n\nLateral medium shot, 50mm. Smooth dolly-out as Gigakotaro completes the sword draw and transitions into a low combat stance, pointing his katana toward the Boss.\n\n[SHOT 04 | 10.5–13.5s]\n\nWide lateral shot, 24mm. Reveal the enormous scale difference between both characters. The Boss stands on screen-left and Gigakotaro on screen-right. Both remain motionless while civilians flee, wolves chase them and dust moves through the avenue.\n\n[SHOT 05 | 13.5–16s]\n\nHigh-angle close-up, 50mm. The Boss slowly raises its massive right arm before launching a powerful downward attack. Fast camera pan following the movement.\n\n[SHOT 06 | 16–18.5s]\n\nExtreme wide high-angle shot, 24mm. A powerful shockwave clears the dust, revealing Gigakotaro blocking the enormous creature's palm with his left forearm while holding the katana in his right hand. The asphalt cracks beneath his feet.\n\n[SHOT 07 | 18.5–22s]\n\nLateral medium close-up, 50mm. Gigakotaro lowers his center of gravity, prepares his attack and disappears in an explosive burst of speed, leaving a ring of dust behind.\n\n[SHOT 08 | 22–26.5s]\n\nMedium shot, 50mm. Gigakotaro lands in the foreground, completing a vertical katana strike. Rack focus toward the Boss standing motionless behind him. A thin vertical line of light appears across the creature before its two halves fall heavily to the ground. No visible gore.\n\n[SHOT 09 | 26.5–30s]\n\nExtreme frontal close-up, 100mm. Gigakotaro calmly sheathes his katana, reveals a subtle confident smile and walks out of frame.\n\n[CONSISTENCY & CINEMATOGRAPHY]\n\nPreserve character identities, anatomy, clothing, weapon design, spatial orientation and environmental continuity across all nine shots.\n\nEvery movement must convey realistic weight, anticipation, acceleration, impact and physical reactions.\n\nMaintain warm golden-hour directional lighting, cool ambient shadows, volumetric dust and realistic material textures.\n\nUse immersive diegetic audio: distant screams, sirens, creature growls, metallic sword sounds, powerful impacts and environmental destruction.\n\nNo dialogue, no music, no visible gore, no character morphing or anatomical distortion.\n\nPremium cinematic live-action realism. 4K visual quality."
+    },
+    {
+      "id": "2127579306851537219",
+      "author": "Kiber_Alla",
+      "authorName": "Kiber Alla",
+      "title": "五个冬季转场的时尚短片",
+      "model": "未注明",
+      "models": [
+        "未注明"
+      ],
+      "note": "作者说在 ImagineArt 上制作，没写具体模型；中文提示词在作者回复里。",
+      "needsReference": false,
+      "time": "12-01 09:43",
+      "likes": 38,
+      "bookmarks": 12,
+      "url": "https://x.com/Kiber_Alla/status/2127579306851537219",
+      "videos": [
+        {
+          "src": "videos/2026-12-02/Kiber_Alla_2127579306851537219_1.mp4",
+          "poster": "videos/2026-12-02/Kiber_Alla_2127579306851537219_1.jpg",
+          "duration": 15.0,
+          "width": 480,
+          "height": 270
+        }
+      ],
+      "prompt": "# global_caption\n\ncore_caption:一段30秒的冬季时尚短片，共六个镜头，由五个创意冬季转场连接：脸颊上有一颗小痣的红棕色长发女人从结霜的公寓窗前出发，依次穿过黄昏的雪中街道、冰封的湖面、圣诞集市里的雪花水晶球和夜晚的雪松林，最后出现在烛光照亮的冬季舞厅里，情绪从安静的期待逐渐升温为梦幻的惊喜。\nformat_and_structure:30秒，9:16，实时运动。六个镜头以硬切连接，切点在5.0秒、10.5秒、16.0秒、21.5秒和26.5秒；每个切点都藏在一个转场的完全遮挡画面上：起雾的玻璃、纯白的雪、满屏的冰霜、旋转的雪花、雪花的纹样。\nnarrative_and_emotional_design:她在窗前对着结霜的玻璃哈气，用手掌擦开，看到了下一个世界；她在雪中街道上回头把雪球扔向镜头；她在冰面上滑行，冰霜爬满整个画面又碎裂开；碎冰后面是她手里的雪花水晶球，她摇晃它，镜头飞进球里；在雪松林中一片雪花落在她的手套上，镜头钻进雪花的纹样，纹样变成她礼服上的蕾丝；情绪由她的表情、每一次转场的惊喜和越来越温暖的光传达。\nvisual_design:电影级真人实拍时尚短片质感，带有细腻的胶片颗粒；冬季色调，冷蓝白色为主，每个场景有一处暖光：窗边的台灯、街灯、集市的彩灯、林中的灯笼、舞厅的烛光，越到后面越暖；中景使用35mm焦距效果，特写使用85mm焦距效果，微距使用100mm焦距效果，浅景深，背景高光虚化成柔和光斑；空气中始终飘着细雪。\naudio_design:每个转场都有对应的声音：哈气声和手掌擦过玻璃的吱声、踩雪的脚步声和雪球打在镜头上的闷响、冰刀划过冰面的声音和冰霜生长、碎裂的声音、水晶球被摇晃的沙沙声、林中的寂静风声、舞厅里蜡烛的细微噼啪声；每一刻不超过三层声音；无音乐；无对白。\n\ncontinuity_requirements:脸颊上有一颗小痣的红棕色长发女人在所有镜头中保持相同的面孔、发色和那颗小痣；她的服装按场景变化：shot_01_window_breath中是奶油色针织家居服，shot_02_snowball和shot_05_snowflake_macro中是驼色羊毛长大衣和红色围巾，shot_03_frost_takeover中是白色短款滑冰外套，shot_04_snow_globe中是驼色羊毛长大衣和红色手套，shot_06_lace_ballroom中是白色蕾丝晚礼服 | 每个转场的遮挡画面在切点两侧保持一致，让剪切看不出来 | 雪始终在下，光线从冷逐渐变暖 | 手、手指、面孔和四肢在每个动作和剪切中保持形状\n\n# reference_bank\n\n## reference_bank1\n\nreference_identifier:ref_woman\nreference_type:character\nlabel:女人\nrole:穿越所有冬季场景的女主角。\ndescription:脸颊上有一颗小痣的红棕色长发女人\nappearance_or_design:约27岁的女人，白皙的皮肤，浅浅的雀斑，左颊颧骨上方有一颗小痣，浓密的红棕色长发自然垂到胸前，灰绿色的眼睛，自然妆容，柔和的玫瑰色唇色，小巧的金色耳钉。\n\n## reference_bank2\n\nreference_identifier:ref_snow_globe\nreference_type:object\nlabel:雪花水晶球\nrole:第四个转场里装着一个世界的玻璃球。\ndescription:木底座上的雪花水晶球\nappearance_or_design:一个拳头大小的透明玻璃球，放在深色胡桃木底座上，球里是白雪覆盖的小松林和细小的白色雪花，雪花在水中缓缓飘落。\n\n## reference_bank3\n\nreference_identifier:ref_apartment\nreference_type:setting\nlabel:公寓窗边\nrole:第一个场景。\ndescription:夜晚温暖的公寓窗边\nappearance_or_design:一扇老式木框窗户，玻璃上结满冰霜花纹，窗台上放着一盏暖黄色的小台灯和一杯冒着热气的茶，窗外是蓝色的雪夜。\n\n## reference_bank4\n\nreference_identifier:ref_street\nreference_type:setting\nlabel:雪中街道\nrole:第二个场景。\ndescription:黄昏的雪中城市街道\nappearance_or_design:一条安静的老城街道，两侧是砖砌的老房子，屋顶和人行道覆盖着厚雪，暖黄色的街灯刚刚亮起，天空是深蓝色的黄昏。\n\n## reference_bank5\n\nreference_identifier:ref_lake\nreference_type:setting\nlabel:冰湖\nrole:第三个场景。\ndescription:被雪松环绕的冰封湖面\nappearance_or_design:一片宽阔的冰封湖面，冰面光滑，带着冰刀划过的白色痕迹，湖岸被积雪的雪松环绕，天空是冷白色的阴天。\n\n## reference_bank6\n\nreference_identifier:ref_market\nreference_type:setting\nlabel:圣诞集市\nrole:第四个场景，水晶球所在的地方。\ndescription:夜晚的圣诞集市摊位\nappearance_or_design:一个木质集市摊位，屋檐上挂满暖黄色的串灯，柜台上摆着一排雪花水晶球和手工装饰品，背后是虚化的集市灯光和飘落的雪。\n\n## reference_bank7\n\nreference_identifier:ref_forest\nreference_type:setting\nlabel:雪松林\nrole:第五个场景，水晶球里的世界。\ndescription:夜晚挂着灯笼的雪松林\nappearance_or_design:一片夜晚的雪松林，树枝上压着厚雪，几盏铁框灯笼挂在低矮的树枝上，发出暖琥珀色的光，雪地平整，大片雪花缓缓飘落。\n\n## reference_bank8\n\nreference_identifier:ref_ballroom\nreference_type:setting\nlabel:冬季舞厅\nrole:最后一个场景。\ndescription:烛光照亮的冬季舞厅\nappearance_or_design:一间宽敞的旧式舞厅，白色大理石地面，高大的拱形窗户外是飘雪的夜晚，墙边和水晶吊灯上点着许多蜡烛，暖金色的烛光照亮整个大厅。\n\n# shot_timeline\n\n## shot_timeline1\n\nshot_identifier:shot_01_window_breath\n\ntime_range_seconds:0.0 | 5.0\nscene_reference_identifier:ref_apartment\nshot_caption:穿奶油色针织家居服的脸颊上有一颗小痣的红棕色长发女人站在夜晚温暖的公寓窗边，凑近结霜的玻璃哈了一口气，玻璃上的白雾扩散到占满整个画面；她的手掌从左向右擦过起雾的玻璃。\ncamera_lighting_and_composition:中近景，从窗外隔着玻璃拍摄，正面，平视，50mm焦距效果；镜头缓慢推向玻璃，结束时整个画面被起雾的玻璃占满；台灯的暖光从室内照亮她的脸，玻璃上的冰霜在暖光中闪着细光。\nmotion_and_physical_logic:0.4秒时她俯身凑近玻璃。1.2秒时她对着玻璃哈出一口气。1.6秒到3.6秒白雾在玻璃上扩散，直到占满画面。4.0秒时她的手掌贴上玻璃，从左向右擦过，在白雾中擦出一道透明的痕迹。\n\nreference_identifiers:ref_woman | ref_apartment\n\naudio_event_identifiers:audio_breath_glass\n\n## shot_timeline2\n\nshot_identifier:shot_02_snowball\n\ntime_range_seconds:5.0 | 10.5\nscene_reference_identifier:ref_street\nshot_caption:切到同一道手掌擦过的透明痕迹，透过它看到的已经是黄昏的雪中城市街道；镜头穿过痕迹进入街道，穿驼色羊毛长大衣、系红色围巾的脸颊上有一颗小痣的红棕色长发女人走在雪中，回头一笑，弯腰捏起一个雪球，扔向镜头，雪球打在镜头上，画面变成一片纯白。\ncamera_lighting_and_composition:先是起雾玻璃上的透明痕迹的特写，随后镜头向前推进穿过痕迹，变成从她左后方跟拍的中景，35mm焦距效果；她回头时转为正面中景；暖黄色街灯照亮雪花，结束时雪球撞上镜头，整个画面被白雪覆盖。\nmotion_and_physical_logic:5.2秒时擦过的痕迹在白雾中展开。6.0秒时镜头穿过痕迹，雾气消散。7.0秒时她回头一笑。8.0秒时她弯腰捏起一团雪。9.4秒时她把雪球扔向镜头。10.0秒时雪球撞上镜头，白雪溅满整个画面。\n\nreference_identifiers:ref_woman | ref_street\n\naudio_event_identifiers:audio_snow_steps | audio_snowball_hit\n\n## shot_timeline3\n\nshot_identifier:shot_03_frost_takeover\n\ntime_range_seconds:10.5 | 16.0\nscene_reference_identifier:ref_lake\nshot_caption:切到同样被白雪覆盖的画面，白雪从镜头上慢慢滑落，露出被雪松环绕的冰封湖面；穿白色短款滑冰外套的脸颊上有一颗小痣的红棕色长发女人在冰面上流畅地滑行、转身；冰霜从画面四个边角开始生长，像玻璃上的冰花一样迅速爬满整个画面。\ncamera_lighting_and_composition:先是白雪覆盖镜头的特写，随后变成从侧面跟拍的全景，24mm焦距效果，她只以侧面和背影出现；镜头与她同速横移；冷白色天光，冰霜生长时在边缘反射细小的光点，结束时整个画面被白色冰霜覆盖。\nmotion_and_physical_logic:10.8秒时白雪从镜头上向下滑落。11.6秒时她在冰面上向右滑行，冰刀留下白色划痕。12.8秒时她优雅地转了一圈。14.0秒时冰霜从画面四角开始生长。15.6秒时冰霜覆盖整个画面。\n\nreference_identifiers:ref_woman | ref_lake\n\naudio_event_identifiers:audio_skates | audio_frost_shatter\n\n## shot_timeline4\n\nshot_identifier:shot_04_snow_globe\n\ntime_range_seconds:16.0 | 21.5\nscene_reference_identifier:ref_market\nshot_caption:切到同样覆盖整个画面的冰霜，一道裂纹穿过冰霜，冰面碎裂成无数碎片向外飞散，露出木底座上的雪花水晶球的玻璃内部；镜头向后拉，原来这是戴红色手套的手里托着的水晶球，穿驼色羊毛长大衣的脸颊上有一颗小痣的红棕色长发女人站在夜晚的圣诞集市摊位前，微笑着摇晃它，镜头冲进旋转的雪花中。\ncamera_lighting_and_composition:先是满屏冰霜碎裂的特写，随后从水晶球内部向后拉成中近景，50mm焦距效果，结束时快速向前推进，冲进球里；集市串灯的暖黄色光在玻璃球表面形成柔和光斑。\nmotion_and_physical_logic:16.2秒时一道裂纹划过冰霜。16.6秒时冰霜碎成碎片向外飞散。17.4秒时镜头从球内向后拉出。18.8秒时她的脸出现在球后，微笑。20.0秒时她轻轻摇晃水晶球，球里的雪花旋转起来。20.8秒时镜头冲进旋转的雪花，雪花占满画面。\n\nreference_identifiers:ref_woman | ref_snow_globe | ref_market\n\naudio_event_identifiers:audio_frost_shatter | audio_globe_shake\n\n## shot_timeline5\n\nshot_identifier:shot_05_snowflake_macro\n\ntime_range_seconds:21.5 | 26.5\nscene_reference_identifier:ref_forest\nshot_caption:切到同样占满画面的旋转雪花，雪花慢慢落定，露出夜晚挂着灯笼的雪松林；穿驼色羊毛长大衣、系红色围巾的脸颊上有一颗小痣的红棕色长发女人站在雪地里，抬起戴手套的手，一片雪花落在手套上；镜头推近，直到雪花晶莹的六角形纹样占满整个画面。\ncamera_lighting_and_composition:先是旋转雪花的特写，随后变成她的中近景，35mm焦距效果，最后以微距缓慢推进到手套上的雪花，100mm焦距效果；灯笼的暖琥珀色光照亮她的脸和飘落的雪，结束时雪花的纹样在暖光中清晰可见。\nmotion_and_physical_logic:21.8秒时旋转的雪花慢慢落定。22.6秒时她抬头看着飘落的雪，嘴角上扬。23.6秒时她抬起手，一片雪花落在手套上。24.4秒到26.2秒镜头推近，雪花的六角形纹样占满画面。\n\nreference_identifiers:ref_woman | ref_forest\n\naudio_event_identifiers:audio_forest_wind\n\n## shot_timeline6\n\nshot_identifier:shot_06_lace_ballroom\n\ntime_range_seconds:26.5 | 30.0\nscene_reference_identifier:ref_ballroom\nshot_caption:切到同样的六角形纹样，它变成白色蕾丝上的刺绣花纹；镜头向后拉，原来是脸颊上有一颗小痣的红棕色长发女人穿的白色蕾丝晚礼服的胸前刺绣；她站在烛光照亮的冬季舞厅中央，轻轻转身，裙摆展开，她看向镜头旁边，露出惊喜的微笑，动作一直持续到最后一帧。\ncamera_lighting_and_composition:先是蕾丝纹样的微距特写，随后镜头平稳地向后拉成中景，50mm焦距效果；暖金色的烛光照亮她和整个大厅，窗外的雪在背景中虚化成柔和的光斑。\nmotion_and_physical_logic:26.8秒时纹样的线条变成蕾丝的刺绣。27.6秒时镜头后拉，露出她的礼服和脸。28.4秒时她轻轻转身，裙摆随着转动展开。29.2秒时她露出微笑，裙摆仍在摆动，动作延续到最后一帧。\n\nreference_identifiers:ref_woman | ref_ballroom\n\naudio_event_identifiers:audio_candles\n\n# audio_event_timeline\n\n## audio_event_timeline1\n\naudio_event_identifier:audio_breath_glass\nevent_type:foley\n\ntime_range_seconds:1.2 | 5.0\nsource_reference_identifier:ref_woman\naudio_caption:轻柔的哈气声，随后是手掌擦过冰冷玻璃的吱吱声。\nsynchronization_note:哈气声落在1.2秒，吱吱声落在4.0秒手掌擦过玻璃时。\n\n## audio_event_timeline2\n\naudio_event_identifier:audio_snow_steps\nevent_type:foley\n\ntime_range_seconds:6.0 | 9.4\nsource_reference_identifier:ref_woman\naudio_caption:靴子踩在新雪上的嘎吱声，节奏轻快。\nsynchronization_note:跟随shot_02_snowball中她在雪中行走的每一步。\n\n## audio_event_timeline3\n\naudio_event_identifier:audio_snowball_hit\nevent_type:sound effect\n\ntime_range_seconds:9.4 | 10.5\nsource_reference_identifier:ref_woman\naudio_caption:雪球破风的轻声，然后是打在镜头上的柔软闷响。\nsynchronization_note:闷响落在10.0秒雪球撞上镜头的瞬间。\n\n## audio_event_timeline4\n\naudio_event_identifier:audio_skates\nevent_type:foley\n\ntime_range_seconds:11.2 | 14.0\nsource_reference_identifier:ref_woman\naudio_caption:冰刀划过冰面的清脆刮擦声，转身时声音拉长。\nsynchronization_note:跟随shot_03_frost_takeover中她的滑行和转身。\n\n## audio_event_timeline5\n\naudio_event_identifier:audio_frost_shatter\nevent_type:sound effect\n\ntime_range_seconds:14.0 | 17.0\nsource_reference_identifier:ref_lake\naudio_caption:冰霜生长的细密噼啪声，接着是一声清脆的碎裂和碎冰飞散的叮当声。\nsynchronization_note:噼啪声跟随14.0秒冰霜生长，碎裂声落在16.2秒裂纹出现时。\n\n## audio_event_timeline6\n\naudio_event_identifier:audio_globe_shake\nevent_type:foley\n\ntime_range_seconds:20.0 | 21.5\nsource_reference_identifier:ref_snow_globe\naudio_caption:水晶球被摇晃时里面液体和雪花的轻柔沙沙声。\nsynchronization_note:落在20.0秒她摇晃水晶球的动作上。\n\n## audio_event_timeline7\n\naudio_event_identifier:audio_forest_wind\nevent_type:ambient\n\ntime_range_seconds:21.5 | 26.5\nsource_reference_identifier:ref_forest\naudio_caption:夜晚雪松林里寂静的风声和雪花落下的极轻声音。\nsynchronization_note:贯穿shot_05_snowflake_macro。\n\n## audio_event_timeline8\n\naudio_event_identifier:audio_candles\nevent_type:ambient\n\ntime_range_seconds:26.5 | 30.0\nsource_reference_identifier:ref_ballroom\naudio_caption:宽敞舞厅里蜡烛燃烧的细微噼啪声和礼服裙摆的柔软摩擦声。\nsynchronization_note:贯穿shot_06_lace_ballroom，裙摆声跟随28.4秒她的转身。\n\ngeneration_requirements:纯文本生成，无输入图像 | 剪切：五次，在5.0秒、10.5秒、16.0秒、21.5秒和26.5秒，每次都藏在转场的遮挡画面里 | 台词：无；音乐：无 | 电影级冬季时尚短片风格，胶片颗粒 | 可见文字数量：0；画面中没有字幕、没有水印；全景中人物只从背后或侧面出现；女主角在所有场景中是同一个人；最后一帧动作仍在继续，没有定格，没有淡出，没有黑屏"
+    },
+    {
+      "id": "2127719376308629994",
+      "author": "TSuga5795",
+      "authorName": "tsuga@AIイラスト企画の人",
+      "title": "伪纪录片风灵异录像",
+      "model": "Grok Imagine",
+      "models": [
+        "Grok Imagine"
+      ],
+      "note": "作者注明 Grok Imagine；只用了一句日文提示词。",
+      "needsReference": false,
+      "time": "12-01 19:00",
+      "likes": 45,
+      "bookmarks": 4,
+      "url": "https://x.com/TSuga5795/status/2127719376308629994",
+      "videos": [
+        {
+          "src": "videos/2026-12-02/TSuga5795_2127719376308629994_1.mp4",
+          "poster": "videos/2026-12-02/TSuga5795_2127719376308629994_1.jpg",
+          "duration": 15.0,
+          "width": 480,
+          "height": 368
+        }
+      ],
+      "prompt": "ほんとにあった呪いのビデオのような心霊映像動画を15秒で生成してください"
+    },
+    {
+      "id": "2127796668322242705",
+      "author": "tappyai007",
+      "authorName": "Tappy",
+      "title": "雨夜东京的赛博霓虹歌姬",
+      "model": "Veo 3",
+      "models": [
+        "Veo 3"
+      ],
+      "note": "作者说视频在 @veo3gemini 上制作；同一段提示词可用于文生图、图生视频、文生视频；末尾水印要求可改成自己的。",
+      "needsReference": false,
+      "time": "12-02 00:07",
+      "likes": 12,
+      "bookmarks": 1,
+      "url": "https://x.com/tappyai007/status/2127796668322242705",
+      "videos": [
+        {
+          "src": "videos/2026-12-02/tappyai007_2127796668322242705_1.mp4",
+          "poster": "videos/2026-12-02/tappyai007_2127796668322242705_1.jpg",
+          "duration": 15.0,
+          "width": 480,
+          "height": 854
+        }
+      ],
+      "prompt": "Cyberpunk Neon Siren ⚡\nA gorgeous adult Japanese woman with electric-green hair wears a futuristic black latex-inspired couture outfit with a plunging neckline, neon circuitry and metallic accessories. She plays with a holographic cube, rotates it around her fingers and winks at the camera. Rain-soaked Tokyo streets, neon reflections, cyberpunk cinematography.\nAspect ratio 9:16. Give watermark at the bottom right corner as \"X: @tappyai007 Art\" with attractive fonts and colors."
+    },
+    {
+      "id": "2127758485073068385",
+      "author": "otosa_vt",
+      "authorName": "静見おと | otosa",
+      "title": "戴 Grok 发夹的女孩推荐晚饭",
+      "model": "Grok Imagine",
+      "models": [
+        "Grok Imagine"
+      ],
+      "note": "作者注明 Grok Imagine；日文提示词在作者回复里。",
+      "needsReference": false,
+      "time": "12-01 21:35",
+      "likes": 12,
+      "bookmarks": 1,
+      "url": "https://x.com/otosa_vt/status/2127758485073068385",
+      "videos": [
+        {
+          "src": "videos/2026-12-02/otosa_vt_2127758485073068385_1.mp4",
+          "poster": "videos/2026-12-02/otosa_vt_2127758485073068385_1.jpg",
+          "duration": 10.0,
+          "width": 480,
+          "height": 272
+        }
+      ],
+      "prompt": "明日の晩ごはん何にしよう？って聞いた私に全力で答えてくれるGrokのロゴヘアピンをつけた着飾ったかわいい女子が全力で提案してくれる。実際の料理を次々出して、最後は一番オススメの料理を出して「これで決まり！」と決めポーズ。\nフラットな日本の手描きセルアニメ質感。良い作画。輝くエフェクトと誇張されたアクションとカメラワーク。"
+    },
+    {
+      "id": "2127742007309140434",
+      "author": "iamzvai",
+      "authorName": "iamzv",
+      "title": "初恋感的日式半写实动画短片",
+      "model": "Midjourney 8.2 / Seedance 2.5",
+      "models": [
+        "Midjourney 8.2",
+        "Seedance 2.5"
+      ],
+      "note": "作者注明图片用 Midjourney 8.2、视频用 Seedance 2.5 1080p；提示词引用 @Image1–6 参考图，在作者回复里。",
+      "needsReference": true,
+      "time": "12-01 20:30",
+      "likes": 10,
+      "bookmarks": 3,
+      "url": "https://x.com/iamzvai/status/2127742007309140434",
+      "videos": [
+        {
+          "src": "videos/2026-12-02/iamzvai_2127742007309140434_1.mp4",
+          "poster": "videos/2026-12-02/iamzvai_2127742007309140434_1.jpg",
+          "duration": 15.0,
+          "width": 480,
+          "height": 270
+        }
+      ],
+      "prompt": "[Global Visual Tone, Third-Person Candid Fresh Everyday Life × Natural Light-Fantasy VFX & Anti-Glitch Master Control] 16:9 theatrical-grade Cinema 4D and Unreal Engine 5 path-traced high-end Japanese semi-realistic 3D CG youthful aesthetic film texture, strictly faithful throughout to the native dreamy Japanese semi-realistic 3D CG art style of @Image1 through @Image6, featuring Cooke cinema lens creamy delicate highlights, cool gray soft shadows, translucent sunlit top-backlighting, dazzling golden rim lighting along hair strands and flowing hems, 1/4 Black Pro-Mist filter soft halation bloom, and natural 24fps motion blur. All six shots strictly anchor sequentially to a single reference image (@Image1 to @Image6) for the pure, beautiful Japanese girl's facial bone structure, supple skin, natural dewy eyes (clear sclera, soft translucent pupils and irises, gently fluttering long eyelashes), consistent hair color, original fresh sweet outfits (draping modestly and naturally), and matching mini cute pets. Reference images lock in only character likeness, pets, outfits, and scene atmosphere—never used as static starting or ending pose frames; every shot cuts directly at 0.0s mid-motion into unhurried everyday life. Throughout the entire film, the girl remains completely immersed in her own serene, beautiful world, totally unaware of the camera's presence—strictly never looking at the lens or interacting with it. Six non-repeating shots present poetic, healing everyday vignettes (twirling an umbrella after rain while admiring hydrangeas → playing with a mini Munchkin kitten in a courtyard → walking a mint bicycle along a riverbank → dancing softly inside a sunbeam in an old music room → petting a teacup poodle on a sunset bench → carrying a lantern down twilight stone steps admiring magnolias), seamlessly weaving cinematic light effects into props, body silhouettes, and scene lighting: every shot softly integrates Emissive physical micro-glow, Velocity vector fading light trails, Niagara high-precision micro-particles (glowing water droplets, liquid-gold pollen, dust motes, luminous petals, and fine tumbling metallic micro-foils), soft horizontal Lens Flare, subtle light ripples, and delicate Afterglow decay—lucid, poetic, and strictly free of chunky transparent hard shards.\n[Shot 1: 0.0s–5.0s | Anchored to @Image1 | Hydrangea Rain Clearing · Twirling Umbrella on Stone Slope & Water-Droplet Halo (Candid Side Tracking × Water-Light Vector Trails)] [0.0s–1.7s] 35mm third-person smooth side tracking cuts onto a sunlit Japanese stone-paved slope path right after rain, where blooming blue-purple hydrangeas lining the way are beaded with glistening droplets. Her gray-black short hair pinned with a slender silver hairpin, wearing a pale-purple cropped cardigan and ivory-white pleated skirt, she strolls leisurely uphill across the damp bluestone slabs with a clear long-handled umbrella resting diagonally on her shoulder, gazing serenely at the flower clusters, completely unaware of the camera. [1.7s–3.4s] The camera slowly arcs and pushes into a 50mm poetic side profile. Her slender fingers gently twirl the umbrella handle on her shoulder, spinning residual raindrops off the canopy edge into graceful arcs in the sunlight—naturally activating [Velocity vector sampling + Emissive pearlescent ice-cyan micro-glow], turning the flung droplets into translucent fading cyan-white water-light arcs; [Niagara fine silver-blue micro-foils and sparkling water-light stardust] diffuse through the slope air while a crisp cyan-white [horizontal Lens Flare] glides softly across the flowers and umbrella canopy. [3.4s–5.0s] Holding on a 54mm pure side profile, she pauses and leans slightly closer to a cluster of blue-purple hydrangeas, her fingertips gently brushing damp petals; water-light motes enter [Afterglow decay] as the distant hillside melts into creamy bokeh. Hard cut. Audio: soft footsteps on damp stone slabs, crisp rustle of droplets flung from the twirling umbrella, and birdsong, hard cut at 04.95s.\n\n[5.0s Absolute Hard Cut] Zero-latency transition into a serene courtyard spacetime, resetting character, mini cute pet, and lighting.\n[Shot 2: 5.0s–10.0s | Anchored to @Image2 | Cream-Puff Short Legs · Teasing Mini Munchkin Cat in Ancient Bluestone Courtyard (Candid Low-Angle × Liquid-Gold Grass-Tip Trails)] [5.0s–6.7s] 35mm third-person low-angle candid shot cuts into a Japanese mossy stone-step courtyard dappled with maple shadows, where a distant bamboo shishi-odoshi water fountain drips serenely. Her deep cocoa low bun framed with loose wisps, wearing a pale peach-white linen puff-sleeve blouse and oat-colored pleated skirt, she leans gently beside the stone path lightly waving a sun-drenched foxtail grass stem, gazing intently and tenderly at a palm-sized mini cream-white short-legged Munchkin kitten at her feet. [6.7s–8.4s] Skimming close to the mossy path, the camera pushes smoothly into a 48mm girl-and-kitten medium shot. With light side-to-side flicks of her wrist, the fluffy foxtail plume radiates [Emissive warm honey-gold micro-glow] in the backlighting and draws slender fading [Velocity liquid-gold light arcs]; locking its round eyes onto the glowing plume, the mini short-legged kitten hops adorably in place on chubby tiny legs and reaches out to paw playfully at it, stirring up a small flutter of [Niagara drifting warm-gold dust motes and clover shimmer particles] across the sunlit moss with every soft landing. [8.4s–10.0s] Settling on her pure side profile with lowered eyes and a gentle smile, the little Munchkin kitten catches the grass plume and tumbles into a soft adorable half-roll; lightly covering her lips in a healing sweet smile, liquid-gold dust triggers [Afterglow delicate decay] while the ancient courtyard greenery dissolves into Cooke bokeh. Hard cut. Audio: gentle knock of the bamboo water fountain, soft rustling grass, and the kitten's soft sweet meow, hard cut at 09.95s.\n[10.0s Absolute Hard Cut] Zero-latency transition into a clear-sky riverbank spacetime, resetting character, props, and lighting.\n[Shot 3: 10.0s–15.0s | Anchored to @Image3 | Wheat-Wave Bicycle · Riverbank Greenway Bike Stroll & Wheel-Spoke Starbursts (Candid Tracking × Spoke Light Dust)] [10.0s–11.7s] 32mm third-person wide parallel slider tracking cuts along a sunlit riverbank greenway, where breezes ripple vast stretches of golden-green wild grass like waves beneath crisp white cumulus clouds like a painting. Her honey-brown shoulder-length hair lifting lightly in the wind, wearing a white linen shirt with a slender sky-blue ribbon tie and light denim pleated skirt, she calmly walks a vintage mint-green bicycle along the embankment—its wicker basket brimming with white daisies and a straw hat—gazing peacefully out over the sparkling river. [11.7s–13.4s] Moving steadily alongside the bicycle, the camera pushes into a 48mm poetic side profile. Midday top-backlighting filters through the slowly turning silver wheel spokes, naturally sparking [Emissive warm-white liquid-gold spoke glow] and a soft warm-gold [horizontal Lens Flare] spanning the riverbank; the breeze sweeps past white daisies and hair ribbons as [Velocity vector sampling] trails delicate fading warm-gold light filaments and swaths of [Niagara golden pollen motes and tiny glowing petals] drift along the embankment. [13.4s–15.0s] Lingering on a fresh moment as she gently tucks stray hair behind her ear against the breeze, walking steadily onward with a tranquil faint smile, soft wheel motion disperses [Afterglow soft-glow motes] while the distant river melts into warm-gold bokeh. Hard cut. Audio: gentle rolling whisper of bicycle tires, faint chain clicks, and crisp riverbank breeze, hard cut at 14.95s.\n[15.0s Absolute Hard Cut] Zero-latency transition into a nostalgic indoor spacetime, resetting character, musical lighting, and dance.\n[Shot 4: 15.0s–20.0s | Anchored to @Image4 | Piano Light Dust · Old Music Room Key Ripples & Sunbeam Gentle Dance (Poetic Candid × Acoustic Halos)] [15.0s–16.7s] 35mm third-person quiet candid wide shot cuts into a nostalgic Japanese wooden music classroom drenched in slanting afternoon sun, where white sheer curtains at tall wooden windows billow softly and countless golden dust motes hang suspended inside Tyndall sunbeams. Her jet-black waist-length straight hair tied with a slender deep-blue velvet ribbon, wearing a cream ruffled sleeveless top, misty-gray pleated skirt, and black ballet flats, she stands alone before a vintage upright wooden piano, eyes lowered serenely as she extends her slender right index finger to gently press a single high white key. [16.7s–18.4s] Flowing softly with the clear piano tone in a rightward arc push-in to a 46mm poetic medium shot, two translucent dreamy [Emissive pearl-white and warm-gold acoustic halo ripples] bloom naturally from the key the instant the note strikes and dissolve into the sunbeam. Stepping lightly away from the bench, she glides into the heart of the shaft of sunlight, rising onto tiptoes to dance an unhurried, feather-light solo, slowly lifting her slender arms into the beam as [Velocity vector sampling] traces fading liquid-gold filaments from her fingertips and stirs sky-filling [Niagara golden dust motes and ultra-fine pearl-gold micro-foils] swirling upward around her inside the light. [18.4s–20.0s] Pushing into a 52mm poetic side profile within the golden sunbeam, eyes gently closed, she turns a soft half-spin savoring the sunlight's warmth; liquid-gold filaments enter [Afterglow decay] while the white sheer curtains and wooden windows melt into creamy bokeh. Hard cut. Audio: crisp high piano overtone resonance, soft whisper of ballet flats gliding across wood floor, and breeze rustling sheer curtains, hard cut at 19.95s.\n\n[20.0s Absolute Hard Cut] Zero-latency transition into a sunset seaside spacetime, resetting character, mini cute pet, and warm-gold lighting.\n\n[Shot 5: 20.0s–25.0s | Anchored to @Image5 | Sunset Breeze & Curls · Seaside Wooden Bench & Teacup Apricot Poodle (Candid Side Shot × Sunset Micro-Foils)] [20.0s–21.7s] 40mm third-person quiet side perspective cuts onto a coastal park lawn promenade steeped in sunset afterglow, where distant orange-gold ocean ripples melt into oversized circular creamy bokeh. Her caramel milk-tea fluffy low twin ponytails rimmed in peach-gold light, wearing a pale pink-white cropped knit cardigan and light beige pleated skirt, she sits leisurely sideways on a vintage white wooden bench, swinging her calves gently in white crew socks and brown short boots while gazing down with eyes full of smiles at a palm-sized fluffy teacup apricot Toy Poodle puppy resting beside her on the bench. [21.7s–23.4s] Pushing closer with sunset-breeze breathing rhythm into a 50mm healing medium close-up, her fingertips tenderly comb through the little poodle's fluffy curly apricot coat; the tiny pup blissfully lifts its round head and playfully nudges her palm with its tiny nose, soft ears twitching lightly. Tender sunset top-backlighting naturally ignites an [Emissive peach-gold soft rim halo] wrapping her hair strands, knit fuzz, and the puppy's curls, while [Niagara floating rose-gold micro-foils and sunset dust motes] drift around the bench and a warm amber [horizontal Lens Flare] spans the sea. [23.4s–25.0s] Holding on an ultra-healing moment of girl and puppy snuggled close, amused by the teacup poodle, her eyes curve into crescents as she leans gently near its soft fur in a silent light laugh; sunset light motes trigger [Afterglow warm-gold decay] as the distant sea melts into soft bokeh. Hard cut. Audio: soothing waves lapping shore, tiny soft cute puppy whimpers, and cool sunset breeze, hard cut at 24.95s.\n[25.0s Absolute Hard Cut] Zero-latency transition into a twilight shrine spacetime, resetting character, lantern color temperature, and poetic finale.\n[Shot 6: 25.0s–30.0s | Anchored to @Image6 | Star-Lantern Blossom Steps · Twilight Stone Steps Lantern & Magnolia Firefly Finale (Candid Upward Shot × Lantern Firefly Dust)] [25.0s–26.7s] 35mm third-person slightly low graceful upward shot cuts onto ancient Japanese hillside stone steps during blue-hour twilight, where the sky grades from pale peach-pink to lilac-purple dusk, lined on both sides with warm glowing paper lanterns and snow-white magnolia branches. Her ink blue-black waist-length straight hair pinned with pearl hairpins, wearing an airy pearl-white chiffon long dress, she holds a softly glowing white-and-gold round washi paper lantern in her right hand, stepping lightly and unhurriedly down the stone steps with a serene, pure expression, completely unaware of the camera. [26.7s–28.4s] Backing smoothly in a gentle arc push-in to a 50mm exquisite side profile as she descends, reaching low-hanging snow-white magnolia boughs, she pauses, tilts her head up softly, and slowly raises the glowing washi lantern to illuminate the pure-white petals—the lantern's warm [Emissive warm-gold core] naturally triggers a translucent dreamy [360-degree micro-glow diffusion], lifting hundreds and thousands of summer-night-firefly-like [Niagara warm-gold firefly motes, glowing falling white magnolia petals, and fine rose-gold micro-foils] between lantern and branches, trailing ultra-soft [Velocity warm-gold light trails] along her raising hand's arc along with a wisp of warm-gold [horizontal Lens Flare]. [28.4s–30.0s] Amid sky-filling warm-gold firefly glow and falling white petals, the camera pushes steadily into a 56mm poetic side-profile close-up hold. Lantern light softly illuminates her pure delicate profile, dewy eyes, and trembling lashes as she quietly watches a glowing magnolia petal drift past her gaze, a tranquil soft smile surfacing on her lips; firefly motes and micro-foils simultaneously enter [Afterglow soft lingering decay] while countless lights of the distant dusk town dissolve into dreamy Cooke creamy bokeh, bringing the film to a tender close on a peak frame of pure, lucid poetic everyday beauty. Audio: gentle unhurried footsteps on stone steps, twilight breeze through blooming branches, delicate ethereal wind chime, and a Japanese music-box piano closing resonance, fading tenderly at 29.95s."
+    },
+    {
+      "id": "2127717592207143321",
+      "author": "tappyai007",
+      "authorName": "Tappy",
+      "title": "星际太空歌姬",
+      "model": "未注明",
+      "models": [
+        "未注明"
+      ],
+      "note": "作者说图片、视频都可用这段提示词，没写模型；末尾水印要求可改成自己的。",
+      "needsReference": false,
+      "time": "12-01 18:52",
+      "likes": 10,
+      "bookmarks": 1,
+      "url": "https://x.com/tappyai007/status/2127717592207143321",
+      "videos": [
+        {
+          "src": "videos/2026-12-02/tappyai007_2127717592207143321_1.mp4",
+          "poster": "videos/2026-12-02/tappyai007_2127717592207143321_1.jpg",
+          "duration": 15.0,
+          "width": 480,
+          "height": 872
+        }
+      ],
+      "prompt": "Intergalactic Space Diva 🚀\nA stunning adult Brazilian brunette wears a futuristic white-and-gold space couture outfit with a structured neckline, luminous accessories and flowing transparent panels. She plays with a floating holographic star, spins in zero gravity and smiles at the camera. Luxury spaceship interior, panoramic galaxy windows, cinematic camera rotation.\nAspect ratio 9:16. Give video watermark at the bottom right corner as 'X: @tappyai007 Art' with attractive fonts and colors."
+    },
+    {
+      "id": "2127778881893716462",
+      "author": "tappyai007",
+      "authorName": "Tappy",
+      "title": "魔法图书馆的塔罗女王",
+      "model": "未注明",
+      "models": [
+        "未注明"
+      ],
+      "note": "作者说视频在 Pollo AI 平台制作，没写具体模型；末尾水印要求可改成自己的。",
+      "needsReference": false,
+      "time": "12-01 22:56",
+      "likes": 9,
+      "bookmarks": 2,
+      "url": "https://x.com/tappyai007/status/2127778881893716462",
+      "videos": [
+        {
+          "src": "videos/2026-12-02/tappyai007_2127778881893716462_1.mp4",
+          "poster": "videos/2026-12-02/tappyai007_2127778881893716462_1.jpg",
+          "duration": 15.0,
+          "width": 480,
+          "height": 840
+        }
+      ],
+      "prompt": "The Enchanted Tarot Queen 🃏\nA captivating adult French brunette with mysterious dark curls wears a surreal tarot-inspired black-and-violet couture gown with a deep neckline and elaborate golden celestial ornaments. She shuffles oversized floating tarot cards, catches one between her fingers and gives the camera a knowing smile. Mystical library, floating candles, cinematic magical realism.\nAspect ratio 9:16. Give watermark at the bottom right corner as \"X: @tappyai007 Art\" with attractive fonts and colors."
+    },
+    {
+      "id": "2127777618254766233",
+      "author": "ZunairaSaeedAi",
+      "authorName": "Zunaira",
+      "title": "僵尸末日中的粉发少女营救",
+      "model": "未注明",
+      "models": [
+        "未注明"
+      ],
+      "note": "27 秒动作片超长提示词在作者回复里；作者只写“Created with AI”。",
+      "needsReference": false,
+      "time": "12-01 22:51",
+      "likes": 9,
+      "bookmarks": 2,
+      "url": "https://x.com/ZunairaSaeedAi/status/2127777618254766233",
+      "videos": [
+        {
+          "src": "videos/2026-12-02/ZunairaSaeedAi_2127777618254766233_1.mp4",
+          "poster": "videos/2026-12-02/ZunairaSaeedAi_2127777618254766233_1.jpg",
+          "duration": 15.0,
+          "width": 480,
+          "height": 270
+        }
+      ],
+      "prompt": "CINEMATIC ZOMBIE APOCALYPSE RESCUE — FULL ACTION RECREATION\n\nDuration: 27 seconds\nAspect Ratio: 16:9\nResolution: 4K\nFrame Rate: 24 FPS\nVisual Style: Ultra-realistic live-action cinematic action movie, photorealistic characters, Hollywood-quality VFX, dramatic survival thriller.\n\nMAIN CHARACTER CONSISTENCY\n\nCharacter 1 — Pink-Haired Rescuer:\n\nA young adult woman with a short, slightly messy pastel-pink bob haircut. She wears a dark navy school-style blazer with thin gold piping, a white collared shirt, a dark red ribbon bow, a red-and-black plaid pleated skirt, black knee-high socks, and black shoes. Maintain exactly the same face, hairstyle, body proportions, clothing and appearance throughout every shot.\n\nCharacter 2 — Little Girl:\n\nA small young girl with straight black hair tied into a low ponytail and short bangs. She wears a soft yellow cardigan, a blue denim pinafore dress, white knee-high socks, and white sneakers. Maintain exactly the same facial features, hairstyle, clothing and proportions throughout the video.\n\nEnemies:\n\nHundreds or thousands of aggressive zombie-like infected people wearing dirty, worn-out grey and brown clothing. Their movements are frantic and threatening. Their appearance remains consistent throughout the sequence.\n\nENVIRONMENT AND LIGHTING\n\nA massive industrial shipping port at sunset. Rows of stacked red, blue, orange and yellow shipping containers, enormous yellow container cranes, steel gantries, concrete docks, a large cargo ship, and deep ocean water.\n\nA huge zombie horde fills the ground between the containers.\n\nGolden-orange sunset light illuminates the entire environment. Warm cinematic highlights, realistic shadows, atmospheric depth, detailed ocean reflections, and natural wind movement.\n\nTIMECODED CINEMATIC STORYBOARD\n\nSHOT 1 — 0:00–0:01.5 | Establishing Action\n\nRear over-the-shoulder camera angle behind the pink-haired woman standing on top of a red shipping container. An infected person reaches from behind and grabs at her shoulder. Ahead, a little girl in a yellow cardigan is trapped on another elevated container near a massive yellow crane. The woman notices the child and prepares to jump.\n\nSHOT 2 — 0:01.5–0:02.5 | Dangerous Leap\n\nWide cinematic side shot. The pink-haired woman launches herself across a large gap between two red shipping containers. Her arms stretch forward, legs extend backward, pink hair and plaid skirt move naturally in the wind. Thousands of infected people move below her.\n\nThe little girl is visible on the opposite container.\n\nSHOT 3 — 0:02.5–0:04 | Reaching the Child\n\nDramatic high-angle shot looking down. The woman catches the side edge of the container with both hands and hangs above the enormous infected crowd. She reaches toward the frightened little girl, who is crouching beside the yellow crane structure.\n\nThe woman struggles to maintain her grip while reaching for the child.\n\nSHOT 4 — 0:04–0:06.5 | Rescue\n\nMedium shot followed by an emotional close-up. The little girl moves toward the woman and reaches over the red container edge. The pink-haired woman grabs her arm and pulls her upward. Both characters struggle, using their hands and body weight to climb onto the container.\n\nShow realistic facial expressions, fear, effort and physical interaction.\n\nSHOT 5 — 0:06.5–0:09.5 | Hanging Escape\n\nSide-angle cinematic shot. The woman holds the little girl tightly against her body while gripping the vertical side of the red shipping container with her other hand. Both are suspended above the enormous zombie crowd.\n\nThe child wraps her arms around the woman. The woman looks upward, searching for a way to escape. Their clothing and hair move naturally in the wind.\n\nSHOT 6 — 0:09.5–0:12.5 | Crane Sequence\n\nCut to an extreme wide aerial shot. A giant industrial yellow container crane lifts the red shipping container above the concrete dock near the ocean.\n\nThe pink-haired woman and the little girl are clinging to the container's side. Hundreds of infected people gather below, reaching upward.\n\nShow the enormous scale of the crane, the suspended container, the harbor, the ship and the ocean. Use a smooth cinematic aerial camera movement.\n\nSHOT 7 — 0:12.5–0:14.5 | Enemies Approach\n\nFront-facing medium-wide shot from the opposite end of the red container roof.\n\nThe woman and the little girl climb onto the container roof. Two infected men appear on the elevated steel structure behind them and jump toward their position.\n\nThe woman immediately grabs the little girl, lifts her into her arms and turns to escape.\n\nSHOT 8 — 0:14.5–0:16 | Desperate Run\n\nDynamic front-facing tracking shot.\n\nThe pink-haired woman runs directly toward the camera while carrying the little girl securely in her arms. Her navy blazer and plaid skirt move naturally. The little girl holds tightly around her shoulders.\n\nTwo infected men chase them from behind, running aggressively across the container roof.\n\nSHOT 9 — 0:16–0:17.5 | Leap Toward the Ship\n\nWide side-tracking shot with the orange sunset behind them.\n\nThe woman reaches the far edge of the container and launches into a powerful long-distance jump toward a large cargo ship positioned across the water.\n\nShe holds the little girl tightly with one arm and extends her other arm forward toward the ship.\n\nThe infected men leap after them but cannot reach the ship.\n\nSHOT 10 — 0:17.5–0:19.5 | Dangerous Landing\n\nHigh-angle overhead shot looking down between the red container and the cargo ship.\n\nThe woman reaches the ship's white metal railing while protecting the child. The infected pursuers miss the landing and fall toward the ocean. Show splashing water, realistic gravity, motion and the dangerous gap.\n\nThe woman securely holds the railing and brings the little girl onto the ship's green-painted deck.\n\nSHOT 11 — 0:19.5–0:22 | Safe Reunion\n\nMedium-wide shot on the cargo ship's deck.\n\nThe pink-haired woman and the little girl reach safety beside the white metal railing. The woman lowers herself to the deck while holding the child tightly.\n\nThey embrace emotionally. The little girl wraps her arms around the woman's neck. Their expressions change from terror to relief.\n\nSHOT 12 — 0:22–0:27 | Emotional Ending\n\nBegin with a cinematic wide shot of the harbor, the sunset, the ocean and the container-filled industrial port.\n\nCut to an intimate medium close-up of the woman holding the little girl in her arms.\n\nThe little girl slowly looks into the woman's eyes. The woman looks back with a relieved, emotional smile. They gently hold each other's shoulders.\n\nFinish with a beautiful close-up of both faces, warm sunset backlighting, natural expressions and subtle movements.\n\nEnd on a peaceful emotional moment.\n\nCAMERA AND CINEMATOGRAPHY\n\nUse professional cinematic filmmaking techniques:\n\n- Dynamic tracking shots during running and jumping.\n- Wide establishing shots for the harbor and zombie horde.\n- High-angle aerial shots for the crane and container sequences.\n- Close-ups for emotional expressions and rescue moments.\n- Natural handheld energy during dangerous action.\n- Smooth motion during aerial and environmental shots.\n- Accurate perspective, realistic depth of field and natural motion blur.\n\nUse cinematic editing with clear, purposeful cuts. Every shot must connect logically to the next.\n\nPHYSICS AND REALISM\n\nAll movements must follow believable physical mechanics:\n\n- Natural jumping arcs and gravity.\n- Realistic body weight and momentum.\n- Correct hand gripping and pulling mechanics.\n- Consistent contact between characters and surfaces.\n- Realistic fabric, hair and clothing physics.\n- Natural ocean waves and water splashes.\n- Consistent lighting and shadows.\n- No floating, teleporting or unexplained character movement.\n\nSTRICT NEGATIVE PROMPT\n\nNo character redesign, no changing faces, no different hairstyles, no clothing changes, no additional main characters, no duplicated people, no extra limbs, no deformed hands, no distorted faces, no unnatural body proportions, no floating characters, no teleportation, no random scene changes, no inconsistent container positions, no incorrect character interactions, no cartoon appearance, no anime style, no plastic skin, no artificial-looking CGI, no low-resolution details, no flickering, no frame glitches, no subtitles, no captions, no logos, no watermarks.\n\nFINAL OBJECTIVE:\n\nRecreate the complete reference video as closely as possible, preserving the exact story progression, character identities, costumes, action choreography, industrial shipping-port environment, sunset atmosphere, camera angles, shot transitions and emotional ending. Prioritize visual continuity and accurate action reproduction over unnecessary creative additions."
+    },
+    {
+      "id": "2127593235941851405",
+      "author": "MaAyyoub",
+      "authorName": "Ayyoub Ai",
+      "title": "钞票雨里的面具王座 MV",
+      "model": "MAGI-2",
+      "models": [
+        "MAGI-2"
+      ],
+      "note": "作者注明视频用 MAGI-2，图片用 Midjourney v7；中文提示词在作者回复里，需配 @Image 1 参考图。",
+      "needsReference": true,
+      "time": "12-01 10:38",
+      "likes": 5,
+      "bookmarks": 0,
+      "url": "https://x.com/MaAyyoub/status/2127593235941851405",
+      "videos": [
+        {
+          "src": "videos/2026-12-02/MaAyyoub_2127593235941851405_1.mp4",
+          "poster": "videos/2026-12-02/MaAyyoub_2127593235941851405_1.jpg",
+          "duration": 15.0,
+          "width": 480,
+          "height": 854
+        }
+      ],
+      "prompt": "Images: Midjourney v7\n\n# global_caption\n\ncore_caption:一段30秒、由八个镜头组成的音乐录影带片段：戴银色双角面具的男人坐在被钞票淹没、粉色灯光笼罩的房间里的红色天鹅绒王座上，起身后又重新坐下；钞票从天花板不断落下，水晶吊灯随节拍脉动；情绪从冰冷、不祥的静止，转为缓慢的权力展示，再回到冷峻、加冕般的静止。\nformat_and_structure:30秒，9:16，实时运动。八个镜头，在4.0秒、7.0秒、10.5秒、13.5秒、17.5秒、21.5秒和26.0秒处以卡点硬切连接。\nnarrative_and_emotional_design:钞票房间里一动不动的王者，然后是面具特写，然后从上方展现他财富的规模，然后一个小小的手势就能指挥灯光，然后是他在镜中的双重影像，然后钞票服从他的脚，然后他第一次站起来，最后他若无其事地重新坐下；权力感来自他的静止与飞舞的钞票和灯光之间的对比，情绪由节拍、吊灯的脉动和摄影机承载，绝不依靠被遮住的脸。\nvisual_design:真人实拍，35毫米胶片质感，即@Image 1的风格：增感冲洗的Kodak Portra 800，颗粒粗重，每个光源周围都有温暖的光晕，黑位略微提亮，吊灯投下品红粉色与深绯红色调，钞票上带暖绿金色，房间左侧边缘有冷青色溢光；近处物体呈机顶闪光灯质感，柔和地衰减进黑暗；房间镜头用18-24毫米广角镜头，特写用50毫米微距质感；特写浅景深，大全景深焦；空气中漂浮着灰尘和纸屑；时尚大片般的音乐录影带质感。\naudio_design:一段140 BPM的黑暗半速陷阱（trap）纯音乐，厚重滑音808低音、清脆拍手声和低沉的合唱铺底，每一次硬切都落在底鼓上；拟音包括钞票的沙沙声和飘落声、吊灯水晶的叮当声、皮手套手指的轻敲和一次响指；No dialogue，无演唱。\n\ncontinuity_requirements:戴银色双角面具的男人在每个镜头中都保持@Image 1中的样子：雕花银色面具带两只高耸的尖角和漆黑的眼洞，黑色西装，白衬衫，小小的金色翻领别针，黑色皮手套，白色袜子和黑色乐福鞋；面具从不摘下，脸从不露出 | 房间保持@Image 1的布局：中央是带镀金雕花框架的红色天鹅绒王座，左侧是高大的镀金镜子，右侧是摆满瓷偶和古玩的架子，上方是水晶吊灯，地面铺满钞票 | 吊灯是主光源，始终保持粉品红色 | 钞票在每个镜头中都只从天花板向下落 | 手、腿和面具在每次运动和切换中保持形状\n\n# reference_bank\n\n## reference_bank1\n\nreference_identifier:ref_masked_man\nreference_type:character\nlabel:Masked Man\nrole:唯一的表演者。@Image 1控制他的面具、西装、手套、袜子、鞋子、体型和坐姿；他完全按照@Image 1中的样子出现。\ndescription:戴银色双角面具的男人\nappearance_or_design:身形修长、腿长的男人；华丽的雕花银色全脸面具，带两只高耸的尖角、雕刻的眉线和漆黑空洞的眼洞；黑色单排扣西装和黑色马甲，白衬衫扣到领口、不打领带，左翻领上有一枚小金别针；黑色皮手套；黑色裤子裤脚较短，露出白色短袜；锃亮的黑色皮质乐福鞋。\n\n## reference_bank2\n\nreference_identifier:ref_money_room\nreference_type:setting\nlabel:Money Room\nrole:唯一的场景。@Image 1控制它的布局、材质和光源。\ndescription:粉色灯光的钞票房间\nappearance_or_design:昏暗的小房间；中央是一把红色天鹅绒高背王座，带镀金雕花顶饰和框架；地面和两侧堆满散落的钞票，深及膝盖；左墙是一面高大的镀金镜子，映出第二盏吊灯；右侧是深红色的架子，挤满瓷偶和古玩；黑暗的天花板上挂着水晶饰物，王座上方有一盏发着粉光的大型水晶吊灯。\n\n## reference_bank3\n\nreference_identifier:ref_chandelier\nreference_type:object\nlabel:Chandelier\nrole:主光源，随节拍脉动。\ndescription:粉色水晶吊灯\nappearance_or_design:大型水晶吊灯，带蜡烛形灯泡和长长的泪滴形水晶，发出粉品红色光芒，在房间里洒下闪烁的光点。\n\n# shot_timeline\n\n## shot_timeline1\n\nshot_identifier:shot_01_throne_reveal\n\ntime_range_seconds:0.0 | 4.0\nscene_reference_identifier:ref_money_room\nshot_caption:戴银色双角面具的男人完全静止地坐在红色天鹅绒王座上，双腿分开，戴手套的双手搭在扶手上，与@Image 1完全一致；第一批钞票开始从黑暗的天花板落下，粉色水晶吊灯随每一下底鼓变亮；他保持姿势直到切换。\ncamera_lighting_and_composition:座椅高度的低角度对称大全景，18毫米质感，开场构图与@Image 1一致；从头到尾缓慢平稳地向王座推进；吊灯光从上方照下，水晶上有粉色光晕，左侧边缘有青色溢光。\nmotion_and_physical_logic:他一动不动；落下的钞票边飘边旋转，这是唯一的主要运动；吊灯亮度在1.0秒、2.0秒和3.0秒时脉动。\n\nreference_identifiers:ref_masked_man | ref_money_room | ref_chandelier\n\naudio_event_identifiers:audio_beat | audio_money\n\n## shot_timeline2\n\nshot_identifier:shot_02_mask_closeup\n\ntime_range_seconds:4.0 | 7.0\nscene_reference_identifier:ref_money_room\nshot_caption:切到戴银色双角面具的男人的银色双角面具大特写；吊灯的粉色反光在雕花金属上滑过，面具缓慢向右倾斜几度后停住；漆黑的眼洞直视镜头。\ncamera_lighting_and_composition:正面平视大特写，50毫米微距质感，极浅景深，焦点在面具眉部；固定机位；上方的吊灯光在银面上形成炽亮的高光条纹，背景融化成红黑色的焦外光斑。\nmotion_and_physical_logic:4.6秒至5.8秒之间缓慢歪头，之后完全静止；几张钞票在他身后虚焦处飘落。\n\nreference_identifiers:ref_masked_man | ref_chandelier\n\naudio_event_identifiers:audio_beat | audio_crystal\n\n## shot_timeline3\n\nshot_identifier:shot_03_top_down_hoard\n\ntime_range_seconds:7.0 | 10.5\nscene_reference_identifier:ref_money_room\nshot_caption:切到真正的垂直俯拍：坐在红色王座上的戴银色双角面具的男人，像一座孤岛，被铺满整个地面的钞票海洋包围；钞票继续从镜头旁向他落下。\ncamera_lighting_and_composition:90度顶拍，18毫米质感，深焦，王座居中；摄影机绕垂直轴缓慢顺时针旋转；粉色光聚在王座周围，向画面边缘渐暗为深绿金色。\nmotion_and_physical_logic:钞票向远离镜头的方向落下，轻轻落在钞票堆上；他保持坐姿静止；9.2秒时一张钞票落在他的膝盖上。\n\nreference_identifiers:ref_masked_man | ref_money_room\n\naudio_event_identifiers:audio_beat | audio_money\n\n## shot_timeline4\n\nshot_identifier:shot_04_glove_snap\n\ntime_range_seconds:10.5 | 13.5\nscene_reference_identifier:ref_money_room\nshot_caption:切到戴银色双角面具的男人搭在镀金扶手上的黑色皮手套特写；手指随节拍在木头上敲三下，然后打一个响指，响指瞬间粉色水晶吊灯闪到最亮再回落。\ncamera_lighting_and_composition:扶手高度的侧面特写，50毫米质感，浅景深对焦在手指上，背后的红色天鹅绒和金色雕花虚化；固定机位；响指时一次强烈闪光。\nmotion_and_physical_logic:敲击在10.9秒、11.4秒和11.9秒；响指在12.5秒，闪光持续约0.2秒；之后手套平放静止。\n\nreference_identifiers:ref_masked_man | ref_chandelier\n\naudio_event_identifiers:audio_beat | audio_tap\n\n## shot_timeline5\n\nshot_identifier:shot_05_mirror_double\n\ntime_range_seconds:13.5 | 17.5\nscene_reference_identifier:ref_money_room\nshot_caption:切到左墙上高大的镀金镜子：摄影机滑过镜框，镜中映出坐在王座上的戴银色双角面具的男人，被金色镜框和镜中倍增的粉色水晶吊灯双重框住。\ncamera_lighting_and_composition:中远景，24毫米质感，在胸部高度沿镜子从左向右平稳横移；结尾时真实的王座从画面右侧进入，镜中影像留在左侧；粉色与绯红色光，镀金镜框上有青色轮廓光。\nmotion_and_physical_logic:他在镜中和房间里都保持静止；两处都有钞票持续落下；吊灯水晶轻轻摇晃。\n\nreference_identifiers:ref_masked_man | ref_money_room | ref_chandelier\n\naudio_event_identifiers:audio_beat | audio_crystal\n\n## shot_timeline6\n\nshot_identifier:shot_06_floor_stomp\n\ntime_range_seconds:17.5 | 21.5\nscene_reference_identifier:ref_money_room\nshot_caption:切到钞票中的地面高度：戴银色双角面具的男人的黑色乐福鞋和白袜占满前景；他随节拍用右脚跺地一次，一团钞票向镜头飞起，然后缓缓落下。\ncamera_lighting_and_composition:贴地超低角度广角，18毫米质感，镜头几乎贴着钞票，鞋子在前景很大，王座和吊灯在后方升起；固定机位；强烈的粉色逆光穿过飞舞的钞票。\nmotion_and_physical_logic:18.6秒跺脚；钞票作为一个整体向上向外炸开、旋转，然后飘落至21.0秒；脚保持踩地不动。\n\nreference_identifiers:ref_masked_man | ref_money_room | ref_chandelier\n\naudio_event_identifiers:audio_beat | audio_money\n\n## shot_timeline7\n\nshot_identifier:shot_07_he_rises\n\ntime_range_seconds:21.5 | 26.0\nscene_reference_identifier:ref_money_room\nshot_caption:切到中景：戴银色双角面具的男人第一次从红色王座上站起来，挺直站立，用戴手套的双手缓慢整理西装外套，钞票在他周围的空中盘旋；他面向镜头静立。\ncamera_lighting_and_composition:从中景过渡到全景，24毫米质感，胸部高度从右前方到左前方的手持半环绕，缓慢平稳；吊灯光在头顶，面具双角和肩膀上有粉色轮廓光。\nmotion_and_physical_logic:21.9秒身体前倾，23.0秒完全站直；23.4秒至24.6秒拉整外套；之后静止到切换；钞票在他周围缓缓盘旋成一个环。\n\nreference_identifiers:ref_masked_man | ref_money_room | ref_chandelier\n\naudio_event_identifiers:audio_beat | audio_money\n\n## shot_timeline8\n\nshot_identifier:shot_08_final_crown\n\ntime_range_seconds:26.0 | 30.0\nscene_reference_identifier:ref_money_room\nshot_caption:切回开场的对称大全景：戴银色双角面具的男人重新坐回红色王座，右腿搭在左腿上；钞票停止落下，房间灯光暗到全黑，只剩粉色水晶吊灯亮着；最后一秒画面完全静止。\ncamera_lighting_and_composition:座椅高度的低角度对称大全景，18毫米质感，与shot_01构图相同；固定机位；结尾时只有吊灯照亮场景，面具捕捉到最后一丝粉色反光。\nmotion_and_physical_logic:26.6秒坐下，27.6秒跷腿；最后的钞票在28.4秒前落定；房间灯光在28.4秒至29.0秒之间暗下；29.0秒起完全静止。\n\nreference_identifiers:ref_masked_man | ref_money_room | ref_chandelier\n\naudio_event_identifiers:audio_beat | audio_crystal\n\n# audio_event_timeline\n\n## audio_event_timeline1\n\naudio_event_identifier:audio_beat\nevent_type:music\n\ntime_range_seconds:0.0 | 30.0\naudio_caption:140 BPM的黑暗半速陷阱纯音乐：0.0秒起是低沉的合唱铺底和稀疏的底鼓，7.0秒带滑音808低音和拍手的完整节拍落下，13.5秒起是一段短暂的滤波间奏，17.5秒完整节拍回归，26.0秒最后一记808重击，混响尾音在30.0秒淡出至静音；无人声。\nsynchronization_note:每一次硬切都落在底鼓上；节拍爆发落在shot_03。\n\n## audio_event_timeline2\n\naudio_event_identifier:audio_money\nevent_type:foley\n\ntime_range_seconds:0.0 | 21.5\nsource_reference_identifier:ref_money_room\naudio_caption:钞票飘落时轻柔的纸张沙沙声，跺脚时钞票向上炸开的密集呼啸与摩擦声，然后是飘落声。\nsynchronization_note:炸开声在18.6秒落在跺脚上；在shot_01、shot_03、shot_06和shot_07中出现。\n\n## audio_event_timeline3\n\naudio_event_identifier:audio_tap\nevent_type:foley\n\ntime_range_seconds:10.9 | 12.7\nsource_reference_identifier:ref_masked_man\naudio_caption:皮革手指在木头上干脆的三下轻敲，然后一个清脆的响指。\nsynchronization_note:轻敲对应三次手指接触，响指对应12.5秒的闪光。\n\n## audio_event_timeline4\n\naudio_event_identifier:audio_crystal\nevent_type:sound effect\n\ntime_range_seconds:4.0 | 30.0\nsource_reference_identifier:ref_chandelier\naudio_caption:吊灯水晶纤细的玻璃叮当声，近距离、通透。\nsynchronization_note:在shot_02、shot_05和shot_08中出现；随吊灯每次脉动增强。\n\ngeneration_requirements:Cuts: seven，分别在4.0秒、7.0秒、10.5秒、13.5秒、17.5秒、21.5秒、26.0秒，每次都卡在节拍上 | Spoken lines: none. Singing: none | 只有一个戴面具的男人；面具从不摘下，脸从不露出 | @Image 1控制人物、房间、灯光和胶片质感 | 真人实拍35毫米胶片质感，有颗粒和光晕，无CGI光泽 | 无屏幕文字，无标志，钞票上无可辨认的文字"
+    },
+    {
+      "id": "2127892803409805555",
+      "author": "SSSS_CRYPTOMAN",
+      "authorName": "SSSS.CRYPTOMAN⚡️AI",
+      "title": "原创女高中生篮球动画宣传片",
+      "model": "Grok Imagine",
+      "models": [
+        "Grok Imagine"
+      ],
+      "note": "作者注明 Grok Imagine；日文短提示词，带日语台词和字幕。",
+      "needsReference": false,
+      "time": "12-02 06:29",
+      "likes": 2,
+      "bookmarks": 0,
+      "url": "https://x.com/SSSS_CRYPTOMAN/status/2127892803409805555",
+      "videos": [
+        {
+          "src": "videos/2026-12-02/SSSS_CRYPTOMAN_2127892803409805555_1.mp4",
+          "poster": "videos/2026-12-02/SSSS_CRYPTOMAN_2127892803409805555_1.jpg",
+          "duration": 10.1,
+          "width": 480,
+          "height": 264
+        }
+      ],
+      "prompt": "日本の劇場版アニメスタイル。オリジナルの女子高生バスケアニメをテーマにした10秒のプロモーションムービーを作って。日本語台詞、テロップ付きでマルチカット"
+    },
+    {
+      "id": "2127876771077132353",
+      "author": "DavidLi36143625",
+      "authorName": "David Liang",
+      "title": "冰川上的对决",
+      "model": "Grok Imagine",
+      "models": [
+        "Grok Imagine"
+      ],
+      "note": "作者用 Grok Imagine 出图和视频，提示词由 Gemini 4 Hydrogen + DeepSeek 设计；整套提示词在作者回复里。",
+      "needsReference": false,
+      "time": "12-02 05:25",
+      "likes": 1,
+      "bookmarks": 1,
+      "url": "https://x.com/DavidLi36143625/status/2127876771077132353",
+      "videos": [
+        {
+          "src": "videos/2026-12-02/DavidLi36143625_2127876771077132353_1.mp4",
+          "poster": "videos/2026-12-02/DavidLi36143625_2127876771077132353_1.jpg",
+          "duration": 15.0,
+          "width": 480,
+          "height": 480
+        }
+      ],
+      "prompt": "TITLE\nDuel on the Glacier\n\nIMAGE PROMPT\nA crisp dynamic shot in a 1:1 square composition inside a jagged frozen glacier canyon swept by blowing snow. A slender female warrior in a black bodysuit wields twin glowing orange energy blades, facing a bulky male warrior in heavy white fur and jagged pale-blue frost armor, gripping a long curved pale-blue ice blade. Pale blue glacial ice walls reflect bright arctic daylight, razor-sharp cold mood.\n\nVIDEO PROMPT\nThe two fighters exchange fast slashes on slick ice in howling wind: a slender female in a black bodysuit with twin orange energy blades against a bulky male in white fur and jagged pale-blue frost armor wielding a single long curved pale-blue ice blade in both hands. He swings the ice blade in a heavy two-handed overhead arc; she sidesteps, the blade cracks the ice where she stood. She rebounds off the icy canyon wall, spins past his follow-up swing, and lands a cross-slash that shatters his frost armor and blasts him unconscious into a snowdrift, his ice blade skidding away across the ice. The slender female in the black bodysuit remains standing, blades glowing. Howling wind, blade chimes, shattering ice. High-speed sweeping tracking shot. Do not include music track."
+    }
+  ]
+}
