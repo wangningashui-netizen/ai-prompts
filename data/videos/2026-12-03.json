@@ -1,0 +1,393 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "timezone": "Asia/Shanghai",
+  "entries": [
+    {
+      "id": "2127898999416045731",
+      "author": "simonecanciello",
+      "authorName": "Simone Canc",
+      "title": "15 秒话痨 AI 网红竖屏自拍视频",
+      "model": "Wan 3.0 Prime",
+      "models": [
+        "Wan 3.0 Prime"
+      ],
+      "note": "作者注明 wan 3.0 prime；需上传人物参考图 {image1}。",
+      "needsReference": true,
+      "time": "12-02 06:53",
+      "likes": 1357,
+      "bookmarks": 3179,
+      "url": "https://x.com/simonecanciello/status/2127898999416045731",
+      "videos": [
+        {
+          "src": "videos/2026-12-03/simonecanciello_2127898999416045731_1.mp4",
+          "poster": "videos/2026-12-03/simonecanciello_2127898999416045731_1.jpg",
+          "duration": 15.0,
+          "width": 480,
+          "height": 854
+        }
+      ],
+      "prompt": "Create a hyper-realistic 15-second vertical iPhone video featuring the woman from {image1}.\n\nUse {image1} as the exclusive character identity reference. Strictly preserve her facial features, hairstyle, skin tone and physical characteristics throughout the entire video.\n\nSCENE & BACKGROUND:\n\nShe is casually sitting in a textured beige armchair with one knee raised toward her chest, wearing an oversized knitted sweater and comfortable trousers.\n\nThe room features floor-to-ceiling gray curtains, dark wooden wall paneling and warm amber LED lighting. The atmosphere is cozy, intimate and slightly dim.\n\nShe holds a small white wired earphone microphone close to her mouth, with the cable naturally hanging across her sweater.\n\nPERFORMANCE:\n\nShe speaks naturally, as if sharing something interesting with a close friend. Her personality is expressive, charismatic, confident and slightly playful.\n\nInclude frequent eyebrow movements, natural blinking, subtle eye widening, spontaneous smiles, head tilts, small nods and occasional glances away from the camera.\n\nWith her free hand, she makes natural pinching gestures, open-palm movements, subtle pointing and expressive hand movements synchronized with her words.\n\nHer head, shoulders and upper body remain naturally animated. Avoid static posture, repetitive gestures and robotic movements.\n\nCAMERA & LIGHTING:\n\nAuthentic iPhone front-camera recording, vertical 9:16, medium-wide seated framing showing her head, upper body, hands and raised knee.\n\nPosition the camera slightly below eye level, with generous negative space above her head.\n\nUse warm indoor lighting, realistic skin texture, visible pores, natural shadows, subtle low-light noise, smartphone compression and realistic motion blur.\n\nEXACT SCRIPT:\n\n“{script}”\n\nVOICE & DELIVERY:\n\nGenerate a new, realistic female voice with natural conversational pacing, dynamic intonation, subtle breaths and spontaneous pitch variations.\n\nShe must sound like she’s casually talking to a friend, not reading a script or recording an advertisement.\n\nSynchronize facial expressions, eyebrow movements, hand gestures and emotional intensity with the meaning of the script.\n\nSTRICT REQUIREMENTS:\n\nExactly 15 seconds.\nSpeak only the provided script, word for word.\nStart speaking immediately.\nAccurate lip sync.\nNo invented, repeated or skipped words.\nNo on-screen text, subtitles or captions.\nNo cuts, transitions, graphics or B-roll.\nNo background music.\nNo beauty filters or artificial skin smoothing.\nNo identity drift or distorted hands.\nNo exaggerated acting.\n\nThe result must feel like an authentic, spontaneous Instagram Reel recorded by a real influencer casually talking to a friend from her armchair at night.\n\nPrioritize natural expressiveness, spontaneous gestures, realistic facial movements and imperfect smartphone recording quality."
+    },
+    {
+      "id": "2128030104047727102",
+      "author": "whizz_xD",
+      "authorName": "whizz",
+      "title": "时代广场机甲武士大战",
+      "model": "Seedance 2.5",
+      "models": [
+        "Seedance 2.5"
+      ],
+      "note": "作者写 opus 5.5 + seedance 2.5；提示词在作者回复里。",
+      "needsReference": false,
+      "time": "12-02 15:34",
+      "likes": 133,
+      "bookmarks": 18,
+      "url": "https://x.com/whizz_xD/status/2128030104047727102",
+      "videos": [
+        {
+          "src": "videos/2026-12-03/whizz_xD_2128030104047727102_1.mp4",
+          "poster": "videos/2026-12-03/whizz_xD_2128030104047727102_1.jpg",
+          "duration": 15.0,
+          "width": 480,
+          "height": 270
+        }
+      ],
+      "prompt": "High octane live action VFX battle in a bustling times Square style city plaza surrounded by tall skyscrapers and glowing digital billboards under daylight on one side is a heavily armored cybernetic mech warrior with blue and red plating, a katana strapped across its back, dreadlock-like cabling, and a heavy rotary minigun; on the other is a towering horned skull-masked mech-reaper clad in a tattered crimson robe wielding a long curved scythe. The blue and red mech fires its minigun in a bright muzzle flash with thick dark smoke and flying debris as the crimson robed reaper leaps high past building facades trailing dark smoke, then charges and dashes across the plaza in a blur of speed the mech sprints up a tilted concrete ramp and launches mid-air while firing, then lands and slides across the pavement with its katana drawn as the reaper sweeps down with its scythe in close quarters combat finally the blue and red mech plants its stance and blasts the reaper at point-blank range with its minigun, shattering the enemy into flying armor pieces, debris, and billowing red cloak fragments across the smoke-filled street Dynamic tracking and whip-pan action camera angles, intense motion blur, sparks, dust, realistic metallic reflections, cinematic blockbuster VFX."
+    },
+    {
+      "id": "2128004171182096522",
+      "author": "RiyaKonho",
+      "authorName": "Riya",
+      "title": "巨龙与小蹦床",
+      "model": "Seedance 2.5",
+      "models": [
+        "Seedance 2.5"
+      ],
+      "note": "作者注明 Seedance 2.5；提示词在作者回复里。",
+      "needsReference": false,
+      "time": "12-02 13:51",
+      "likes": 76,
+      "bookmarks": 2,
+      "url": "https://x.com/RiyaKonho/status/2128004171182096522",
+      "videos": [
+        {
+          "src": "videos/2026-12-03/RiyaKonho_2128004171182096522_1.mp4",
+          "poster": "videos/2026-12-03/RiyaKonho_2128004171182096522_1.jpg",
+          "duration": 7.9,
+          "width": 480,
+          "height": 270
+        }
+      ],
+      "prompt": "Photorealistic Hollywood fantasy comedy, 16:9, 4K, shot on ARRI Alexa 65 with 35mm anamorphic lenses, 24fps cinematic film look, bright warm morning sunlight, clean low-noise image, creamy shallow depth of field with oval anamorphic bokeh, ultra-sharp detail, natural film grain, rich warm color grade, smooth stable camera, fast comedic hard cuts. Setting stays the same in every shot: a sunny village dirt lane that slopes gently downhill between stone cottages and a wooden fence, with one big muddy puddle in the middle of the lane, a stack of hay bales at the bottom of the hill, and soft green hills behind. Match Daisy and giant dragon references. The dragon is the same size in every shot, about as big as an elephant, roughly three times taller than Daisy; show its full body, wings, legs and tail in wide shots. The dragon is eager, clumsy and sweet. Daisy wears her usual dress with only an added leather cap. The dragon rides a handmade giant wooden balance bike (two big wooden wheels taller than Daisy, a long wooden seat, wide handlebars with a brass bell and one hand brake lever), built to match the dragon's size. Natural English dialogue for Daisy only, accurate lip-sync. The dragon NEVER speaks; it only makes giggles, huffs, whimpers, gulps and purrs. Only Daisy and the dragon appear: no animals, no insects, no extra characters, and nothing stuck on the dragon's face.\n\n0-3s: Hook, slow dolly-in at eye level: Daisy tightens the last bolt on the giant wooden balance bike and pats the seat. The dragon sits opposite her with huge sparkling eyes, tail wagging. \"Rule number one: look ahead, not at your feet.\"\n\n3-6s: Macro close-up with shallow focus: the dragon wraps two claw tips around the handlebar grip like a jewel. Cut to a medium shot: it settles onto the seat with its feet barely touching the ground, wobbling slightly, and looks at Daisy with huge proud eyes. She gives a thumbs-up. \"Perfect!\"\n\n6-9s: Low tracking shot at ground level: Daisy runs behind and holds the back of the seat as the dragon rolls forward slowly, wobbling from side to side with its wings spread for balance, its tail swinging behind it like a pendulum. Daisy, panting: \"That's it! Keep going!\"\n\n9-12s: Wide static shot: Daisy lets go and stops, waving. The dragon, tongue out in concentration, keeps rolling straight and does not notice. Daisy cups her hands around her mouth. \"You're doing it by yourself!\" The dragon looks back, sees she is far behind, gasps with wide eyes and wobbles wildly.\n\n12-15s: Medium shot, camera slightly low: the dragon rolls toward the muddy puddle. Daisy shouts. \"Brake!\" The dragon squeezes the brake lever with its claw, the bike stops dead, but the dragon keeps going over the handlebars and lands sitting in the middle of the puddle with a huge splash of mud.\n\n15-18s: Close shot: the dragon sits in the puddle with mud on its belly, whimpering, the bike lying beside it with one wheel slowly spinning. Daisy walks up, wipes a mud splash from her cheek, and holds out her hand. \"Again?\" The dragon nods, eyes shining.\n\n18-21s: Smooth side-tracking shot: second try, the dragon rolls along the lane in a perfectly straight line, wings folded, eyes closed, smiling with serene pride while Daisy walks proudly beside it. The lane begins to slope, and the bike gradually speeds up. The dragon opens its eyes, and its smile fades.\n\n21-24s: Low tracking shot in front of the bike: the bike speeds downhill, the dragon's wings spread wide like sails. Daisy runs behind. \"Brake! The brake!\" The dragon pulls the wrong lever and instead rings the brass bell over and over: ding ding ding ding.\n\n24-27s: Wide static shot at the bottom of the hill: the bike plows straight through the hay bales and a huge explosion of hay bursts out. The dragon ends up sitting on a pile of hay, wheels spinning slowly, hay on its horns but nothing on its face. Daisy arrives out of breath and stops beside it, holding her knees."
+    },
+    {
+      "id": "2127958717798981721",
+      "author": "AiWithSania",
+      "authorName": "Sania",
+      "title": "巨龙和修鞋匠",
+      "model": "Seedance 2.5",
+      "models": [
+        "Seedance 2.5"
+      ],
+      "note": "作者注明 Seedance 2.5；原片 28 秒，这里截前 15 秒；提示词在作者回复里。",
+      "needsReference": false,
+      "time": "12-02 10:51",
+      "likes": 65,
+      "bookmarks": 4,
+      "url": "https://x.com/AiWithSania/status/2127958717798981721",
+      "videos": [
+        {
+          "src": "videos/2026-12-03/AiWithSania_2127958717798981721_1.mp4",
+          "poster": "videos/2026-12-03/AiWithSania_2127958717798981721_1.jpg",
+          "duration": 15.0,
+          "width": 480,
+          "height": 270
+        }
+      ],
+      "prompt": "Cinematic live-action teen drama, 28 seconds, 16:9, golden autumn afternoon, warm natural sunlight, orange and red fall foliage, shallow depth of field, realistic film look.\n\nShot 1: Close-up of a blonde teenage girl with a messy bun, off-shoulder grey sweatshirt, black backpack strap, gold necklace. She stands at the edge of a school parking lot, looking away with a sad, serious expression. Behind her, three teens sit on the hood of a cream Volkswagen New Beetle, laughing and filming her on a phone. A girl in a beige cardigan holds a red slushie and a straw. A boy in a light blue hoodie and a girl in a striped navy sweater laugh at her.\n\nShot 2: Close-up of the three laughing teens, the red slushie in the foreground, the phone raised to film.\n\nShot 3: Low-angle shot of a large white box truck rolling slowly down a hill beside the road, with no driver visible. Autumn trees in the background. Dry leaves on the grass.\n\nShot 4: Wide shot of the truck rolling downhill while the teens stay unaware in the distance.\n\nShot 5: School entrance with red brick walls and glass doors. A pink-red magical energy streak blasts across the frame in a fast motion blur and hits the concrete steps. Leaves fly up.\n\nShot 6: A girl in a striped sweater sits on the curb. Two blurred teens run past in a glowing pink-red light trail, with a speed-streak effect.\n\nShot 7: The girl in the beige cardigan and black dress sits on the roof of the cream Beetle with her hair blowing in the wind. Other students walk in the background of the parking lot.\n\nShot 8: The Beetle is parked next to the white truck in the lot.\n\nShot 9: Close-up of three shocked teens sitting on the curb: a boy in a grey hoodie, a girl in a striped sweater with braids, and a girl with long red-brown hair. Their hair blows in the wind as they stare in disbelief.\n\nShot 10: Wide shot. The blonde girl stands in the foreground with her back to the camera. In the distance the cream Beetle is crushed and smashed, with broken glass on the ground and dust and smoke rising next to the white truck. Students crowd around.\n\nShot 11: Medium close-up of the blonde girl in front of a blurred background of dust and the truck. She looks down with a cold, emotionless face, then slowly lets out a breath.\n\nShot 12: Wide shot. The three teens sit on the curb while the blonde girl walks calmly away toward the school stairs.\n\nShot 13: Low-angle close-up of her black Converse sneakers walking up the concrete steps.\n\nStyle: cinematic color grading, wa"
+    },
+    {
+      "id": "2127961942119891014",
+      "author": "ZunairaSaeedAi",
+      "authorName": "Zunaira",
+      "title": "冰龙救主（第 11 集）",
+      "model": "Seedance 2.5",
+      "models": [
+        "Seedance 2.5"
+      ],
+      "note": "作者注明 Seedance 2.5；原片 30 秒，这里截前 15 秒；提示词在作者回复里。",
+      "needsReference": false,
+      "time": "12-02 11:03",
+      "likes": 45,
+      "bookmarks": 7,
+      "url": "https://x.com/ZunairaSaeedAi/status/2127961942119891014",
+      "videos": [
+        {
+          "src": "videos/2026-12-03/ZunairaSaeedAi_2127961942119891014_1.mp4",
+          "poster": "videos/2026-12-03/ZunairaSaeedAi_2127961942119891014_1.jpg",
+          "duration": 15.0,
+          "width": 480,
+          "height": 854
+        }
+      ],
+      "prompt": "TITLE: MY DRAGON SAVED MY LIFE — CINEMATIC ICE DRAGON RESCUE\n\nCreate a 30-second, ultra-realistic, photorealistic cinematic fantasy video in vertical 9:16 format, 30fps, with emotionally powerful storytelling, realistic physics, consistent character appearance, detailed environmental textures, and seamless cinematic transitions.\n\nSCENE ENVIRONMENT:\n\nA breathtaking frozen alpine lake surrounded by snow-covered mountains, dense pine forests, and a beautiful winter sunset. The sky has soft golden, pink, and pale blue tones. The frozen lake reflects the surrounding mountains and warm sunset light. A traditional glowing lantern sits on the ice near the lakeshore.\n\nMAIN HUMAN CHARACTER:\n\nA young adult woman with pale natural skin, long silver-white braided hair, expressive blue eyes, and delicate facial features. She wears a traditional cream-colored embroidered blouse with puffed sleeves, a dark brown fitted bodice, a long dusty-rose layered skirt, and dark leather boots. Maintain exactly the same face, hairstyle, body proportions, and clothing throughout the entire video.\n\nMAIN DRAGON CHARACTER:\n\nA magnificent large ice dragon with icy blue and pale white scales, sharp crystalline blue horns and dorsal spikes, luminous blue eyes, enormous blue feather-like wings, a long muscular tail, and powerful but gentle claws. Its chest and throat contain glowing warm orange energy that becomes visible when it prepares to breathe fire. Maintain the exact same dragon design, colors, proportions, and facial features throughout.\n\nTIMECODED STORYBOARD:\n\nSHOT 1 — 0–3 SECONDS: THE FROZEN LAKE\n\nBegin with a cinematic wide establishing shot of the frozen lake at sunset. The young woman kneels near a glowing lantern, holding a small wooden bucket. Show the beautiful snowy mountains and pine forest in the background. Slowly move the camera closer to her, capturing her concerned facial expression and the warm lantern light reflecting on the icy surface.\n\nSHOT 2 — 3–5 SECONDS: THE CRACKING ICE\n\nShow the woman stepping onto the frozen lake. Cut to a low-angle close-up of her leather boots touching the glossy ice. Thin cracks suddenly spread outward beneath her feet. The camera follows the cracks as they rapidly travel across the frozen surface. Maintain realistic ice fractures and reflections.\n\nSHOT 3 — 5–7 SECONDS: FALLING INTO THE WATER\n\nThe ice suddenly breaks beneath her. She falls into the freezing dark water with a realistic splash. Show her desperately grabbing the broken ice edge with both hands. Her face expresses shock, fear, and desperation. Use a dramatic close-up of her wet face and trembling hands.\n\nSHOT 4 — 7–10 SECONDS: THE DRAGON ARRIVES\n\nCut to the snowy lakeshore. The enormous blue ice dragon suddenly rushes toward the lake from the snowy forest. Its powerful legs crush the snow, sending powdery snow into the air. Its wings move naturally for balance. Use a dramatic low-angle tracking shot that emphasizes its enormous size and urgency.\n\nSHOT 5 — 10–13 SECONDS: THE DRAGON'S POWER\n\nShow the woman struggling in the freezing water, reaching toward the dragon. The dragon approaches the broken ice edge and spreads its enormous wings. Its chest and throat begin glowing with intense orange light beneath its icy scales. Use a dramatic medium close-up of the dragon's face and glowing chest.\n\nSHOT 6 — 13–16 SECONDS: THE FIRE BREATH\n\nThe dragon opens its mouth and releases a powerful stream of bright orange fire across the icy lake surface. The flames illuminate the surrounding snow, mountains, and water with warm golden reflections, creating a dramatic contrast between ice-blue surroundings and orange fire. Capture the action from a cinematic side angle, showing the dragon and the glowing lake.\n\nSHOT 7 — 16–21 SECONDS: THE RESCUE\n\nThe dragon carefully reaches toward the woman with its enormous clawed forelimb. It gently supports her body and lifts her out of the freezing water. Show water dripping naturally from her clothes and hair. Her arms rest against the dragon's protective claws. Use a close-up of the careful rescue followed by a medium tracking shot as the dragon moves toward the snowy shore.\n\nSHOT 8 — 21–25 SECONDS: SAFE ON THE SNOW\n\nThe dragon gently lowers the rescued woman onto the snow-covered lakeshore. She is exhausted, frightened, and visibly emotional. The dragon lowers its enormous head toward her. Capture their interaction from a cinematic medium shot with soft sunset light illuminating their faces.\n\nSHOT 9 — 25–30 SECONDS: AN UNBREAKABLE BOND\n\nThe woman gently places both hands against the dragon's enormous blue face. She looks into its luminous blue eyes with overwhelming gratitude and emotion. She embraces its head affectionately. Show an intimate close-up of her emotional expression and the dragon's gentle face. End with a cinematic wide shot of the dragon resting protectively beside the woman on the snowy shore, with the golden sunset reflecting across the frozen lake.\n\nCAMERA DIRECTION:\n\nUse cinematic wide establishing shots, low-angle tracking shots, detailed close-ups, dramatic medium shots, smooth dolly movements, realistic follow-camera movement, and emotionally intimate close-ups. Camera movements must be physically coherent and connected to the action. Avoid random camera shaking, unnecessary zooming, and abrupt scene changes.\n\nLIGHTING AND VISUAL QUALITY:\n\nPhotorealistic cinematic lighting, golden-hour sunset, realistic icy reflections, volumetric snow particles, detailed water splashes, physically accurate fire illumination, realistic wet clothing, highly detailed dragon scales, natural skin textures, atmospheric depth, professional fantasy film cinematography, and rich cinematic color grading.\n\nAUDIO DIRECTION:\n\nNatural winter wind, subtle ice cracking, water splashes, heavy dragon footsteps, powerful wing movement, deep dragon breathing, dramatic fire sound, and emotional orchestral background music. No spoken dialogue.\n\nSTRICT CONSISTENCY AND NEGATIVE INSTRUCTIONS:\n\nMaintain the same woman and dragon throughout every shot. Do not change their faces, hairstyles, outfits, colors, body proportions, or anatomy. The dragon must remain blue and white, with the same wings, horns, and glowing orange chest. The woman must remain in the same cream blouse, brown bodice, and dusty-rose skirt.\n\nNo additional characters, no extra dragons, no character duplication, no sudden outfit changes, no morphing, no distorted hands, no extra limbs, no deformed dragon anatomy, no floating objects, no unrealistic movements, no cartoon appearance, no anime style, no text, no subtitles, no logos, and no watermarks.\n\nFINAL RESULT: A visually coherent, emotionally engaging, ultra-realistic cinematic fantasy rescue story showing a young woman falling through a frozen lake, an ice dragon rushing to save her, carefully rescuing her from the water, and their emotional reunion on the snowy shore."
+    },
+    {
+      "id": "2128093722747474222",
+      "author": "AiWithSania",
+      "authorName": "Sania",
+      "title": "日落游乐园的龙与少女（第 19 集）",
+      "model": "Seedance 2.5",
+      "models": [
+        "Seedance 2.5"
+      ],
+      "note": "作者注明 Seedance 2.5；原片 30 秒，这里截前 15 秒；提示词在作者回复里。",
+      "needsReference": false,
+      "time": "12-02 19:47",
+      "likes": 35,
+      "bookmarks": 10,
+      "url": "https://x.com/AiWithSania/status/2128093722747474222",
+      "videos": [
+        {
+          "src": "videos/2026-12-03/AiWithSania_2128093722747474222_1.mp4",
+          "poster": "videos/2026-12-03/AiWithSania_2128093722747474222_1.jpg",
+          "duration": 15.0,
+          "width": 480,
+          "height": 270
+        }
+      ],
+      "prompt": "Cinematic 30-second live-action sequence, 16:9, golden-hour sunset, warm pink-orange sky, shallow depth of field, handheld camera with dynamic motion, anime-style live-action drama look, high emotional intensity.\n\nSetting: a crowded amusement park at sunset with a giant white Ferris wheel with pastel gondolas (mint green, pink, yellow), a white roller coaster, carnival tents, string lights, bunting flags, and colorful balloons floating in the sky.\n\nShot 1 (0-3s): Over-the-shoulder shot of a long-haired girl in a dark school blazer and grey skirt running along a metal walkway toward the Ferris wheel. Blurred pink object in the foreground, a mint gondola ahead, a huge crowd below.\n\nShot 2 (3-6s): She grabs the open door frame of a mint-green gondola and climbs up, a second girl in a uniform and tan skirt already hanging on the gondola. Sunset glowing behind them.\n\nShot 3 (6-9s): Low-angle shot, the two schoolgirls clinging to the outside of the swinging gondola, legs dangling, the whole park behind them in warm light.\n\nShot 4 (9-12s): Top-down POV from the gondola: a massive crowd of hundreds of people on the ground below, all running and looking up, motion blur, a girl's hand gripping the metal ledge.\n\nShot 5 (12-18s): Wide shot of the two girls in school uniforms running and leaping along the white rail structure in front of the huge illuminated Ferris wheel and roller coaster, a dramatic desperate escape.\n\nShot 6 (18-21s): Side tracking shot, the girls mid-jump across a railing, hugging each other, with the carousel and string lights in the background, strong sunset rim light.\n\nShot 7 (21-25s): Vertigo shot looking straight down from the platform edge, a girl's hand gripping the diamond-plate steel edge, her hair covering the frame, crowd running below.\n\nShot 8 (25-30s): Calm, emotional ending inside a mint-green gondola. A tall teenage girl with long black hair, white shirt, maroon tie and dark blazer hugs a small young girl with a bob haircut in a dark green blazer with gold trim and a bow tie. The small girl cries into her chest, then looks up at her. Soft lens flare from the setting sun, tender, b"
+    },
+    {
+      "id": "2128247104590233610",
+      "author": "masako_3d",
+      "authorName": "Masako Kaga",
+      "title": "赛博朋克短发女孩电影感镜头",
+      "model": "未注明",
+      "models": [
+        "未注明"
+      ],
+      "note": "图生视频提示词，从原图出发；作者没写模型；提示词在作者回复里。",
+      "needsReference": true,
+      "time": "12-03 05:57",
+      "likes": 15,
+      "bookmarks": 1,
+      "url": "https://x.com/masako_3d/status/2128247104590233610",
+      "videos": [
+        {
+          "src": "videos/2026-12-03/masako_3d_2128247104590233610_1.mp4",
+          "poster": "videos/2026-12-03/masako_3d_2128247104590233610_1.jpg",
+          "duration": 10.0,
+          "width": 480,
+          "height": 320
+        },
+        {
+          "src": "videos/2026-12-03/masako_3d_2128247104590233610_2.mp4",
+          "poster": "videos/2026-12-03/masako_3d_2128247104590233610_2.jpg",
+          "duration": 10.0,
+          "width": 480,
+          "height": 320
+        },
+        {
+          "src": "videos/2026-12-03/masako_3d_2128247104590233610_3.mp4",
+          "poster": "videos/2026-12-03/masako_3d_2128247104590233610_3.jpg",
+          "duration": 10.0,
+          "width": 480,
+          "height": 320
+        },
+        {
+          "src": "videos/2026-12-03/masako_3d_2128247104590233610_4.mp4",
+          "poster": "videos/2026-12-03/masako_3d_2128247104590233610_4.jpg",
+          "duration": 10.0,
+          "width": 480,
+          "height": 320
+        }
+      ],
+      "prompt": "2-1\n\nCreate a 10-second breathtaking cinematic sequence from the original image.\n\nPRIORITY 1 — CHARACTER APPEARANCE LOCK\n\nPreserve the woman's exact original face, hairstyle, hair length, rounded bob silhouette, fringe, hair volume, and original dark brunette hair color throughout every frame.\n\nHer hairstyle and hair color must remain identical from the first frame to the final frame.\n\nNo haircut changes, no color changes, no hair transformation.\n\nBlue and pink environmental reflections may gently appear on the hair surface, but the original dark brunette base color must always remain clearly visible.\n\nThe existing electronic circuitry inside her hair may glow subtly without changing the actual hair.\n\nPRIORITY 2 — SEQUENTIAL TIMING\n\nIMPORTANT: The following events MUST happen progressively, in the exact order specified.\n\nDo NOT activate all visual effects simultaneously.\nDo NOT compress the entire sequence into one continuous effect.\nEach new effect must begin only at its assigned time.\n0–2 SECONDS — ORIGINAL ATMOSPHERE\nThe woman remains elegantly still, holding the cigarette near her lips.\n\nSubtle natural breathing and one gentle blink.\n\nThe cigarette ember glows softly.\n\nThe original blue and pink neon background shimmers gently.\n\nNo holograms or additional visual effects yet.\n\n2–4 SECONDS — CIRCUIT ACTIVATION\n\nOnly now, the existing electronic circuitry embedded within her hair and transparent clothing begins to illuminate gradually.\n\nTiny cyan and icy-blue lights travel slowly through the existing circuit pathways.\n\nThe actual hair remains dark brunette, physically unchanged.\n\nThe smoke continues rising naturally.\n\n4–6 SECONDS — SMOKE TRANSFORMATION\n\nOnly after the circuitry has begun glowing, the cigarette smoke gradually develops delicate luminous particles.\n\nThe smoke forms elegant flowing curves, illuminated by subtle violet, cyan, and soft pink reflections.\n\nThe effect develops slowly and organically.\n\n6–8 SECONDS — HOLOGRAPHIC FORMATION\n\nThe luminous smoke now transforms into delicate three-dimensional holographic ribbons.\n\nFine geometric light filaments emerge gradually within the smoke.\n\nThe ribbons gently intertwine and float through the air.\n\nThe holographic elements must remain translucent and weightless, never becoming solid physical objects.\n\n8–10 SECONDS — CINEMATIC FINALE\n\nThe holographic ribbons expand gracefully.\n\nThousands of tiny luminous particles slowly separate from the smoke and drift upward.\n\nThe particles gradually fade into the surrounding blue atmosphere.\n\nThe existing circuitry continues its subtle glow.\n\nEnd with a beautiful, quiet, sophisticated cinematic image.\n\nCAMERA AND COMPOSITION\n\nCompletely static camera.\nPreserve the original framing and perspective.\nNo zoom, no panning, no cuts.\n\nVISUAL STYLE\n\nUltra-photorealistic, high-budget Hollywood science fiction cinematography, exquisite micro-details, realistic smoke physics, sophisticated volumetric lighting, delicate particle simulations, premium 8K HDR appearance.\nDeep sapphire blue, electric cyan, violet, neon magenta, and subtle champagne highlights.\nFINAL RULES\n\nThe woman's original appearance must remain unchanged throughout the entire video.\n\nOnly the existing circuitry, cigarette smoke, light reflections, holographic effects, and atmospheric particles may animate.\n\nPreserve the distinct timing and gradual development of every event.\n\nThe final scene should feel like a beautifully choreographed sequence, not a collection of effects appearing all at once.\n\n2-2\n\nCreate a breathtaking 10-second cinematic sequence inspired by a high-budget futuristic science fantasy film.\n\nPRESERVE THE ORIGINAL IMAGE:\n\nKeep the original woman, her facial features, hairstyle, clothing, pose, proportions, and the entire composition unchanged. Preserve the original laboratory environment and all existing objects. Do not redesign the character or replace the background.\n\nCAMERA:\n\nStatic cinematic camera. No zoom, no panning, no cuts. Maintain the original framing throughout the entire sequence.\n\nTIMELINE AND MOTION:\n\n0–2 seconds:\n\nThe woman remains focused on the small instrument held delicately near her face. Subtle natural breathing, a gentle blink, and minimal finger movement. The enormous golden circular mechanism in the background glows softly, with delicate rotational movement. Blue laboratory glassware emits a beautiful crystalline glow.\n\n2–3 seconds:\n\nTiny luminous cyan particles begin appearing above and around her hair. They float gently through the air like microscopic digital stars.\n\n3–4 seconds:\n\nA delicate blue-white digital scanning effect travels slowly from above her head down across her shoulders. Thousands of extremely fine luminous points briefly illuminate the surface of her clothing.\n\n4–5 seconds:\n\nGlowing turquoise particles flow gently across her upper body, creating an elegant holographic transformation effect. Keep her physical appearance completely realistic.\n\n5–6 seconds:\n\nA sophisticated circular cyan holographic interface materializes near her raised hand. Thin concentric rings form gradually, rotating at different speeds with intricate luminous markings.\n\n6–7 seconds:\n\nThe holographic rings expand and rotate gracefully. Delicate geometric symbols and fine technical lines appear in three-dimensional space.\n\n7–8 seconds:\n\nA translucent floating geometric wireframe structure materializes to the right of the woman. Its delicate edges glow cyan, slowly rotating as if suspended in zero gravity.\n\n8–10 seconds:\n\nA beautiful soft white vapor emerges naturally from the small instrument near her hand. The vapor expands into delicate swirling clouds, catching the blue and golden ambient light. The holographic elements continue their subtle movement as the scene concludes with an elegant cinematic atmosphere.\n\nVISUAL QUALITY:\n\nUltra-photorealistic, extraordinary cinematic detail, premium Hollywood science fantasy production, 8K HDR appearance, physically realistic lighting, intricate holographic technology, volumetric illumination, sophisticated particle simulations, realistic atmospheric depth.\n\nCOLOR PALETTE:\n\nLuminous electric cyan, icy blue, turquoise, and warm antique gold. Maintain the original balance of cool and warm lighting.\n\nIMPORTANT:\n\nAll movements must be smooth, subtle, physically coherent, and beautifully synchronized.\n\nNo exaggerated body movements.\nNo facial distortion.\nNo character morphing.\nNo additional people.\nNo random objects.\nNo sudden camera movements.\nNo cartoon aesthetics.\nNo artificial plastic appearance.\nNo text, subtitles, logos, or watermarks.\n\nThe result should feel like a breathtaking moment from a prestigious, visually sophisticated futuristic fantasy film."
+    },
+    {
+      "id": "2128122582755115289",
+      "author": "ZunairaSaeedAi",
+      "authorName": "Zunaira",
+      "title": "有鬼魂撑腰的女孩",
+      "model": "Seedance 2.5",
+      "models": [
+        "Seedance 2.5"
+      ],
+      "note": "作者注明 Seedance 2.5；超长提示词在作者回复里；原片 30 秒，这里截前 15 秒。",
+      "needsReference": false,
+      "time": "12-02 21:42",
+      "likes": 6,
+      "bookmarks": 2,
+      "url": "https://x.com/ZunairaSaeedAi/status/2128122582755115289",
+      "videos": [
+        {
+          "src": "videos/2026-12-03/ZunairaSaeedAi_2128122582755115289_1.mp4",
+          "poster": "videos/2026-12-03/ZunairaSaeedAi_2128122582755115289_1.jpg",
+          "duration": 15.0,
+          "width": 480,
+          "height": 270
+        }
+      ],
+      "prompt": "NEVER MESS WITH THE GIRL WHO HAS A GHOST WATCHING HER BACK\n\nCreate a highly realistic, cinematic supernatural comedy-action video, approximately 30 seconds long, in 16:9 widescreen format, 4K quality, with consistent characters, realistic human movements, accurate physics, detailed facial expressions, and professional cinematic camera work.\n\nMAIN CHARACTER CONSISTENCY\n\nGirl: A beautiful teenage schoolgirl with pale skin, delicate facial features, expressive dark eyes, and long dark brown to black hair styled loosely with soft face-framing strands. She wears a black-and-cream varsity school jacket with a large white letter \"S\" on the chest and sleeve, a white collared shirt, a dark pleated skirt, white socks, and black shoes. She has a calm, confident, emotionless expression throughout most of the action.\n\nGhost: A mysterious female ghost standing directly behind the girl throughout the entire sequence. She has long messy black hair, extremely pale gray skin, dark sunken eye sockets, a haunting expression, and a semi-transparent smoky body. Her appearance must remain consistent. She silently follows the girl without drawing attention away from the main action.\n\nBoy: A teenage male student with fair skin, short light-brown hair, and an athletic build. He wears a navy-and-cream varsity jacket with a large white letter \"S\", a cream sweater, white shirt, and dark trousers. His facial expressions change naturally from a mischievous smile to shock, anger, and finally embarrassment.\n\nEnvironment: A large American high-school cafeteria with long wooden tables, students sitting on both sides, fluorescent ceiling lights, beige walls, and a crowded school lunchroom atmosphere. Many students are watching the unfolding incident.\n\nLunch tray: A bright blue rectangular cafeteria tray containing spaghetti, tomato sauce, French fries, a round bread roll, mashed potatoes, and small food portions. Maintain the same tray and food arrangement throughout the sequence.\n\nCOMPLETE SHOT-BY-SHOT STORYBOARD\n\nSHOT 1 — 00:00–00:02 | ESTABLISHING SHOT\n\nCamera: Eye-level frontal medium-wide shot with a slightly cinematic perspective.\n\nThe girl walks slowly through the center aisle of a busy school cafeteria, holding a bright blue lunch tray with both hands at waist level. Her posture is straight and confident. A terrifying, semi-transparent female ghost silently follows directly behind her, slightly to her left.\n\nStudents sit at cafeteria tables on both sides. Several students casually look toward her.\n\nThe camera gently tracks backward, keeping the girl centered in the frame. The ghost remains clearly visible over her shoulder.\n\nSHOT 2 — 00:02–00:04 | LOW-ANGLE FOOT CLOSE-UP\n\nCamera: Extreme low-angle close-up positioned just above the cafeteria floor.\n\nShow the boy's white sneaker suddenly extending into the girl's walking path. His foot deliberately catches her shoe as she takes her next step.\n\nCapture the precise moment of contact between their shoes. The girl's forward movement is interrupted, and her body begins losing balance.\n\nKeep the shot focused on the feet, with the cafeteria background softly blurred.\n\nSHOT 3 — 00:04–00:07 | SUPERNATURAL BALANCE RECOVERY\n\nCamera: Medium side-profile tracking shot.\n\nInstead of falling, the girl suddenly bends dramatically backward in an almost impossible but visually believable supernatural movement.\n\nHer long dark hair flows backward with realistic motion. She keeps her arms extended to maintain balance while the blue lunch tray tilts upward.\n\nThe ghost remains directly behind her, maintaining its position with an eerie, expressionless face.\n\nThe tray rises above her chest, and the food begins flying upward.\n\nUse a brief cinematic slow-motion effect during the most dramatic part of the movement.\n\nSHOT 4 — 00:07–00:09 | FOOD AND TRAY ACTION\n\nCamera: Dynamic low-angle action shot transitioning into a direct overhead shot.\n\nThe blue tray rotates upward above the girl's body. French fries, spaghetti, bread, and small food pieces fly through the air in a dramatic arc.\n\nShow the food suspended momentarily in midair with realistic gravity and natural motion.\n\nCut to a perfectly centered overhead view of the blue tray as the food settles back into it in a visually surprising, controlled manner.\n\nThe girl successfully regains her balance without falling.\n\nSHOT 5 — 00:09–00:12 | BOY'S REACTION\n\nCamera: Frontal medium close-up of the boy seated nearby.\n\nThe boy initially smiles with excitement, believing his prank has succeeded. His expression then changes dramatically as he realizes the girl has not fallen.\n\nHis eyes widen, his mouth opens, and his face shows complete disbelief.\n\nThe students behind him react with surprised expressions.\n\nUse shallow depth of field, keeping the boy's facial expression sharply focused.\n\nSHOT 6 — 00:12–00:14 | GIRL AND GHOST CLOSE-UP\n\nCamera: Tight frontal close-up with a subtle cinematic push-in.\n\nThe girl slowly returns to an upright position, looking directly forward with a cold, completely calm expression.\n\nThe ghost appears immediately behind her shoulder. Its pale face, dark eyes, and messy black hair are clearly visible.\n\nThe girl does not look frightened or surprised. She appears completely aware of the supernatural presence behind her.\n\nMaintain precise facial identity and realistic eye movements.\n\nSHOT 7 — 00:14–00:16 | THE BOY CHARGES\n\nCamera: Tight close-up of the boy, followed by a quick transition to a medium-wide shot.\n\nThe boy becomes angry and suddenly lunges forward toward the girl.\n\nHis upper body moves aggressively, his arms extend outward, and his face shows frustration.\n\nThe girl remains calm and does not panic.\n\nSHOT 8 — 00:16–00:19 | THE PERFECT DODGE\n\nCamera: Wide side-angle tracking shot.\n\nAs the boy rushes toward her, the girl smoothly lowers her upper body and ducks beneath his forward movement.\n\nThe boy misses her completely and loses his balance. His momentum carries him forward toward the cafeteria table.\n\nThe girl remains standing beside him, holding her blue tray steadily.\n\nThe ghost stays directly behind the girl, watching silently.\n\nShow the boy bending forward uncontrollably as the girl effortlessly avoids him.\n\nSHOT 9 — 00:19–00:22 | COMEDIC FOOD COLLISION\n\nCamera: Direct overhead close-up looking down at the cafeteria table.\n\nThe boy's face lands directly into a plate of spaghetti covered with thick red tomato sauce.\n\nHis face is surrounded by noodles and food on the blue lunch tray.\n\nCut to a close overhead view of his face covered in spaghetti and tomato sauce, his eyes wide open and mouth open in exaggerated shock.\n\nThe food collision should be comedic and harmless, with realistic food physics and no injuries.\n\nSHOT 10 — 00:22–00:25 | EMBARRASSING AFTERMATH\n\nCamera: Medium close-up from the front, slightly below eye level.\n\nThe boy slowly raises his head. His entire face is covered in red tomato sauce and spaghetti noodles.\n\nOne or two spaghetti strands hang from his mouth.\n\nThe girl stands beside him, holding her blue lunch tray, looking at him with a cool, unimpressed expression.\n\nThe ghost remains visible over the girl's shoulder.\n\nStudents in the background stare in disbelief.\n\nSHOT 11 — 00:25–00:28 | WIDE CAFETERIA REVEAL\n\nCamera: Wide symmetrical establishing shot from the cafeteria aisle.\n\nThe girl calmly continues walking forward through the center aisle, holding her lunch tray.\n\nBehind her, the boy remains bent over the cafeteria table with his face covered in food.\n\nStudents on both sides watch the incident, some looking shocked and others struggling not to laugh.\n\nThe ghost follows the girl at the same distance, maintaining its supernatural presence.\n\nThe camera gently pulls backward, revealing the entire cafeteria.\n\nSHOT 12 — 00:28–00:30 | FINAL SUPERNATURAL CLOSE-UP\n\nCamera: Frontal close-up with a very subtle cinematic push-in.\n\nThe girl looks forward with her signature calm expression.\n\nThe ghost slowly leans closer over her shoulder, its pale face appearing beside hers.\n\nThe girl finally gives a tiny, confident smile, suggesting she was never alone.\n\nEnd on the girl's face and the ghost's haunting presence in the same frame.\n\nHold the final composition briefly for a memorable cinematic ending.\n\nCINEMATOGRAPHY AND VISUAL STYLE\n\nUltra-realistic cinematic photography, natural human anatomy, realistic skin texture, authentic facial expressions, physically accurate hair movement, detailed food textures, realistic gravity, smooth camera tracking, controlled slow motion, professional focus transitions, cinematic depth of field, consistent indoor fluorescent lighting, and natural background reactions.\n\nUse a combination of:\n\n- Frontal medium-wide establishing shots.\n- Extreme low-angle foot close-ups.\n- Side-profile tracking shots.\n- Dynamic action shots.\n- Direct overhead food and table shots.\n- Tight facial reaction close-ups.\n- Wide symmetrical cafeteria compositions.\n\nMaintain smooth, logical transitions between every shot.\n\nSTRICT CONTINUITY AND NEGATIVE INSTRUCTIONS\n\nKeep the same girl's face, hairstyle, school uniform, and body proportions in every shot.\n\nKeep the same ghost's face, pale gray skin, dark eyes, transparent appearance, and position behind the girl.\n\nKeep the same boy's face, hairstyle, varsity jacket, and clothing throughout.\n\nKeep the cafeteria layout, background students, lighting, blue lunch tray, and food items consistent.\n\nDo not change character identities between shots.\n\nDo not add extra main characters.\n\nDo not make the girl fall to the floor.\n\nDo not remove the ghost from the sequence.\n\nDo not turn the ghost into a fully solid human.\n\nDo not create random camera movements, distorted hands, extra fingers, duplicate faces, floating bodies, unnatural facial expressions, disappearing objects, changing clothing, inconsistent food, or broken physics.\n\nNo subtitles, no captions, no logos, no watermarks, and no on-screen text.\n\nThe final result must feel like one continuous, professionally directed supernatural school-comedy scene with precise action timing and consistent visual storytelling."
+    },
+    {
+      "id": "2128162940905992213",
+      "author": "AIWithRaza",
+      "authorName": "Raza",
+      "title": "餐馆打工少年的催泪短片",
+      "model": "Seedance 2.5",
+      "models": [
+        "Seedance 2.5"
+      ],
+      "note": "作者注明在 @makeugc 上用 Seedance 2.5；原片 30 秒，这里截前 15 秒；提示词在作者回复里。",
+      "needsReference": false,
+      "time": "12-03 00:22",
+      "likes": 7,
+      "bookmarks": 1,
+      "url": "https://x.com/AIWithRaza/status/2128162940905992213",
+      "videos": [
+        {
+          "src": "videos/2026-12-03/AIWithRaza_2128162940905992213_1.mp4",
+          "poster": "videos/2026-12-03/AIWithRaza_2128162940905992213_1.jpg",
+          "duration": 15.0,
+          "width": 480,
+          "height": 270
+        }
+      ],
+      "prompt": "Create a heartbreaking cinematic, realistic live-action short. A 16-year-old boy in worn clothes cleans tables in a small local restaurant. 0–7s: He wipes a table while a loving mother and father sit directly in front of him on another table, feeding their child. Use a side/over-shoulder angle so the family is clearly in the direction he is looking. The camera then moves close to the boy’s face. He watches the child for less than a second and gives a tiny, genuine smile, as if remembering his own parents. His smile suddenly collapses. His face becomes deeply painful and grief-stricken; his lips tremble, eyes fill rapidly with tears. Hold on his face and emotional breakdown for a moment. He struggles to control himself, looks down, wipes his tears quickly, regains a serious work face and resumes cleaning. 7–10s: The harsh owner orders him to hurry and hits his shoulder; he lowers his head and works. 10–14s: He finds untouched bread on a table, looks around and secretly saves it. 14–20s: Through the window he sees a hungry 7-year-old orphan in torn clothes outside. He looks at the bread, walks outside the hotel, then gives it to the child. The child smiles; he smiles warmly. 20–24s: The owner calls him back angrily; he returns inside. 24–30s: Through the window the younger boy smiles at him. He smiles back, then looks down and continues cleaning alone as the restaurant lights switch off. End on his silent tearful face."
+    },
+    {
+      "id": "2127908105186943386",
+      "author": "iamzvai",
+      "authorName": "iamzv",
+      "title": "抱着 DeepSeek 小鲸鱼的晨间俯拍",
+      "model": "Midjourney 8.2 / Seedance 2.5 Flash",
+      "models": [
+        "Midjourney 8.2",
+        "Seedance 2.5 Flash"
+      ],
+      "note": "作者注明图片用 Midjourney 8.2、视频用 Seedance 2.5 Flash 720p；需以首帧图为参考。",
+      "needsReference": true,
+      "time": "12-02 07:30",
+      "likes": 4,
+      "bookmarks": 1,
+      "url": "https://x.com/iamzvai/status/2127908105186943386",
+      "videos": [
+        {
+          "src": "videos/2026-12-03/iamzvai_2127908105186943386_1.mp4",
+          "poster": "videos/2026-12-03/iamzvai_2127908105186943386_1.jpg",
+          "duration": 14.2,
+          "width": 480,
+          "height": 854
+        }
+      ],
+      "prompt": "[Art Style & Character Consistency Lock] Strictly maintain the Japanese 2D anime illustration style of the first-frame reference image, featuring delicate warm-brown hand-drawn lineart, translucent flat watercolor texture, high-key morning daylight atmospheric bloom, and crisp ground shadows. Strictly lock all facial features, hairstyle, outfit, accessories, and body proportions of both the girl and the little whale in her arms from the first frame, with zero deformation, identity drift, or style shift throughout. The entire video is a 15-second continuous single take with zero cuts or transitions, shot from an ultra-high-angle wide top-down first-person perspective (POV), featuring strong wide-angle foreshortening depth perspective and natural handheld breathing micro-sway, with scattered sparkling transparent little water bubbles drifting diagonally across the foreground in the morning breeze throughout.\n[Second-by-Second Camera Movement, Leaning-In Actions, Character-Pet Interaction & Audio-Visual Choreography] 0.0s–1.8s (Jogging In Holding the Whale to a Sudden Stop + Looking Up into Focus): The shot opens swiftly from a slightly elevated top-down view of the ground with subtle motion blur. Holding the little whale securely in both arms, the girl jogs briskly two steps up from the bottom center into the middle of the frame and brakes to an abrupt stop; her hair strands, skirt hem, and tail behind her bounce and sway lightly from momentum, while the chubby little whale in her arms jiggles with a bouncy squish and playfully twitches both tiny pectoral fins. The camera simultaneously dips slightly downward to lock focus. She abruptly tilts her little face straight up at the overhead lens, her eyes snapping wide open—round and sparkling—with a delighted expression as if spotting her target. Accompanied by two brisk footsteps, bright and breezy coastal morning acoustic guitar and crisp wind-chime BGM begins.\n\n1.8s–3.8s (Bright Energetic Smile + Gently Bouncing the Little Whale to Say Good Morning): The camera holds its high-angle top-down perspective, floating gently with a subtle breathing motion. She instantly breaks into a radiant, sweet open-mouthed grin, the corners of her eyes lifting and soft peach blush blooming across her cheeks. Lightly bouncing on her tiptoes in place, she cradles the little whale in both hands and bobs it cheerily up and down in time with her intonation, speaking in a crisp, sweet, lively, energetic young female Mandarin voice (with exact syllable-by-syllable lip sync): “早上好呀！太阳都晒屁股啦！” The little whale in her arms happily curls and wags its little tail.\n3.8s–7.0s (First Strong Wide-Angle Lean-In Close to Lens + Half-Squinting Scrutinizing Eyes): She suddenly rises high onto her tiptoes and lunges her upper body sharply forward and upward toward the overhead lens while holding the little whale, playfully tilting her little head about 15 degrees to the left; the camera dips slightly downward and tilts subtly right in response, creating an intense first-person interactive proximity. Under the strong wide-angle top-down perspective, her face and the front half of the little whale in her arms magnify dramatically in an instant (the girl's head rapidly expanding from roughly 45% to over 70% of the vertical frame, filling the upper half right against the lens), while her skirt hem, feet, and wooden boardwalk below compress and recede sharply into the distance. Her expression shifts cleanly into a mischievous \"both eyes half-squinting in scrutiny\" look (both upper eyelids lowering slightly in sync—strictly never a single-eye wink—eyebrows playfully furrowed slightly, lips pouting slightly before moving expressively as she speaks), leaning in closer with a teasing, drawn-out tone: “嗯——让我看看，是不是还在装睡偷懒呀？” Playing along, the little whale tilts its round head up slightly, staring unblinkingly at the lens with big shiny dark round eyes.\n7.0s–9.5s (Nimble Side-Step + Second Diagonal Lean-In from the Right to Catch You): The instant she finishes speaking, she hops lightly half a step backward, then nimbly springs half a step toward the bottom-right of the frame and immediately leans diagonally upward back into the center of the wide-angle lens from the right side with the little whale in her arms, the camera panning subtly down-right to track her. Her eyes instantly flash with a sly glint, her nose tip scrunches playfully, and a smug, mischievous \"caught you red-handed\" grin spreads across her face as she calls out crisply and cheekily: “抓到你眼睛在偷偷眨咯！” Her hair and skirt hem whip naturally with the sideways lean-in, while the little whale excitedly flaps its tiny pectoral fins twice and pops two sparkling little bubbles out of the blowhole atop its head.\n\n9.5s–11.8s (Springy Bounce Back to Center + Wide Round Eyes Cheering You On): She springs lightly back to stand right at the center of the frame as the camera lifts slightly back to level, rapidly shrinking her head-to-body ratio back to a standard top-down full shot for a crisp sense of spatial depth rebound. Her expression instantly switches from her mischievous grin to wide, round sparkling eyes with eyebrows raised high; cradling the little whale and swaying cheerfully side to side in rhythm with her words, she urges brightly with full energy: “快起床啦，今天也要元气满满地出发哦！” Both the girl's tail behind her and the little whale's tail in her arms wag happily in sync.\n11.8s–13.2s (Closed-Eye Crescent Giggle + Slightly Lowered Head Plotting Mischief): Suddenly curving both eyes shut into soft, adorable crescent smiles, the blush on her cheeks deepens; drawing her shoulders slightly inward and swaying side to side to a crisp, playful giggle, she first lets out a lively chuckle: “嘻嘻……” Immediately after, she dips her forehead slightly and peeks slyly upward at the lens through half-open smiling eyes beneath her bangs, the corners of her lips curling into a playful little devilish smirk as she drops her voice slightly into a teasing, mysterious warning: “再不起床的话，小家伙可要过来叫你咯——”\n\n13.2s–15.0s (Ultimate Climax: Lifting the Little Whale Straight into the Lens + Point-Blank Bubble Attack): Before the last syllable fades, her eyes glint triumphantly with a bright mischievous grin; gripping the little whale securely under its belly with both hands, she abruptly hoists it straight vertically upward right into the overhead lens. Within a mere 0.8 seconds, the round chubby little whale rockets along the wide-angle depth straight into the center of the screen, its big head and sparkling round eyes instantly filling over 85% of the frame and completely blocking and blurring the girl behind it (leaving only her raised hands and the faint top of her head visible in the background). The final 0.9 seconds hold on an ultra-healing extreme close-up of the little whale pressed right against the lens: its round chubby cheeks nearly touch the screen as its tiny pectoral fins give a playful pat and its little blowhole lets out a sparkling stream of iridescent rainbow water bubbles sweeping across the lens, paired with a soft, adorable cartoon bubbly whale chirp and the girl's crisp, sweet playful closing voice from behind the camera: “早安！” holding cleanly to end.\n[Voiceover & Audio Design] Throughout the entire video, feature a crisp, sweet, lively young female Mandarin voiceover blending bright energy with playful, slightly coquettish charm, with natural pauses, giggling breaths, and realistic tonal inflection, accurately lip-synced to every spoken Chinese line. Background music consists of breezy, healing Japanese coastal acoustic guitar, ukulele, and crisp wind chimes at a gentle volume that never overpowers the voice; the finale highlights crisp bubbling water-pop SFX and a soft, adorable cartoon whale chirp."
+    },
+    {
+      "id": "2127951395286593653",
+      "author": "DavidLi36143625",
+      "authorName": "David Liang",
+      "title": "午夜街市徒手格斗",
+      "model": "Grok Imagine",
+      "models": [
+        "Grok Imagine"
+      ],
+      "note": "作者用 Grok Imagine 出图和视频，提示词由 Gemini 4 Hydrogen 设计；整套提示词在作者回复里。",
+      "needsReference": false,
+      "time": "12-02 10:22",
+      "likes": 3,
+      "bookmarks": 1,
+      "url": "https://x.com/DavidLi36143625/status/2127951395286593653",
+      "videos": [
+        {
+          "src": "videos/2026-12-03/DavidLi36143625_2127951395286593653_1.mp4",
+          "poster": "videos/2026-12-03/DavidLi36143625_2127951395286593653_1.jpg",
+          "duration": 15.0,
+          "width": 480,
+          "height": 480
+        }
+      ],
+      "prompt": "Video created with @Grok @Imagine\n#GrokImaginePromptShare\n\nTITLE\nFight at the Wet Market\n\nIMAGE PROMPT\nA square 1:1 cinematic still frame in a cramped, glistening Hong Kong wet market aisle at midnight, two fighters squared off in empty-handed martial arts stances. On the left, a wiry Wing Chun practitioner in a rolled-up white dress shirt holds open-palm centerline guard; on the right, a tattooed street fighter in a dark sleeveless tank top raises tense, taped fists in a brawler's stance. Vivid sodium-vapor yellow bulbs and red plastic market lanterns illuminate wet concrete, hanging tarps, and metallic fish stalls. Vibrant neo-noir Hong Kong cinema palette, tight 1:1 medium-wide framing down the narrow aisle.\n\nVIDEO PROMPT\nThe brawler explodes forward with wild, heavy hooks, only for the Wing Chun fighter to trap his wrists and unleash a blindingly fast barrage of centerline chain punches to his chest and chin. Knocked into stacked plastic crates, the brawler snatches a wooden crate lid as a shield and swings back furiously, grazing the martial artist's cheek. Stepping inside the arc, the Wing Chun fighter shatters the wooden lid with a vicious side kick, sweeps the brawler off balance, and lands a crisp spinning heel strike that drops the brawler slumped motionless against the metal stalls, standing poised and victorious. Whip-fast dynamic camera follows every rapid hand trap and kick, snapping tight on the final knockdown. Sound effects of sloshing water, clattering plastic crates, rapid crisp palm slaps, splintering wood, sharp cloth snaps, and heavy grunts.\nDo not include music track"
+    },
+    {
+      "id": "2128244930388586958",
+      "author": "david_onchain_",
+      "authorName": "DAVID 👑",
+      "title": "Q 版武者一打三十",
+      "model": "Grok Imagine",
+      "models": [
+        "Grok Imagine"
+      ],
+      "note": "作者注明 Grok Imagine；提示词在作者回复里。",
+      "needsReference": false,
+      "time": "12-03 05:48",
+      "likes": 3,
+      "bookmarks": 1,
+      "url": "https://x.com/david_onchain_/status/2128244930388586958",
+      "videos": [
+        {
+          "src": "videos/2026-12-03/david_onchain__2128244930388586958_1.mp4",
+          "poster": "videos/2026-12-03/david_onchain__2128244930388586958_1.jpg",
+          "duration": 12.1,
+          "width": 480,
+          "height": 272
+        }
+      ],
+      "prompt": "Create an exactly 15-second, 16:9, 24fps, breathtaking high-budget 2D chibi fantasy action animation featuring one exceptionally powerful martial arts warrior battling thirty enemy soldiers before confronting a colossal final boss during the last five seconds.\n\nVISUAL IDENTITY:\n\nExquisite Japanese chibi fantasy illustration brought to life through premium hand-drawn animation. Adorable super-deformed adult characters, oversized expressive eyes, rounded faces, compact body proportions, delicate thin outlines, beautifully layered pastel cel shading, soft painterly textures, sophisticated environmental artwork and exceptional animated facial expressions.\n\nUse a harmonious palette of sage green, mint cyan, ivory white, peach, soft golden yellow, moss green and deep charcoal forest shadows. Beautifully illustrated abandoned fantasy architecture reclaimed by nature, enormous tree roots, hanging vines, moss-covered stone ruins, shallow reflective streams, luminous floating particles, wildflowers and shafts of sunlight filtering through dense foliage.\n\nMaintain this adorable, beautifully illustrated fantasy aesthetic even during the most destructive action sequences. The visual contrast between cute characters and extraordinarily powerful combat is essential.\n\nMAIN CHARACTER:\n\nA fearless adult chibi martial arts warrior with tousled silver-mint hair, expressive amber eyes, a flowing ivory combat jacket, dark teal trousers, wrapped forearms and a short emerald scarf. Distinctive silhouette, consistent facial features and identical costume throughout the entire animation.\n\nHe fights exclusively with supernatural martial arts, using his fists, palms, kicks, evasive movements and spiritual elemental techniques.\n\nSPECIAL ABILITY — VERDANT PULSE:\n\nEvery martial arts movement generates a physically motivated elemental VFX response.\n\nPunches create compressed emerald energy shockwaves.\nPalm strikes generate expanding golden spiritual seals.\nSpinning kicks produce curved cyan wind blades.\nRapid dashes leave mint-colored afterimages and displaced leaves.\nFoot impacts create concentric ripples through water and stone.\nDefensive movements generate translucent petal-shaped energy shields.\nPowerful attacks combine luminous botanical patterns, swirling roots, wind pressure, water ribbons and explosive spiritual particles.\n\nEvery effect must follow the direction, velocity and force of the warrior's actual body movement.\n\nENEMIES:\n\nThirty compact masked spirit soldiers wearing charcoal armor, dark purple scarves and wooden oni-inspired masks. They attack in coordinated waves from multiple directions, using swords, spears and supernatural projectiles.\n\nFINAL BOSS:\n\nA gigantic eight-meter-tall forest guardian corrupted by violet spiritual energy. Massive stone armor, twisted ancient roots, enormous armored fists, glowing violet eyes and a crown of broken branches. Its movements possess tremendous weight, momentum and destructive force.\n\nNegative Prompt \nPhotorealism, realistic human proportions, glossy 3D CGI, plastic textures, generic mobile game graphics, dark horror aesthetic, excessive visual clutter, washed-out colors, permanent energy aura obscuring characters, random magical explosions, disconnected VFX, repetitive attack animations, passive enemies, static slideshow, prolonged slow motion, meaningless posing, teleportation, floating weapons, duplicated protagonist, inconsistent costume, deformed anatomy, extra limbs, attacks passing through bodies, blood, gore, text, subtitles, logos, watermark."
+    },
+    {
+      "id": "2128108591177683409",
+      "author": "NightcafeStudio",
+      "authorName": "NightCafe",
+      "title": "画画太投入，圣诞树倒了",
+      "model": "Seedance 2.5",
+      "models": [
+        "Seedance 2.5"
+      ],
+      "note": "作者注明在 NightCafe 上用 Seedance 2.5；提示词在作者回复里。",
+      "needsReference": false,
+      "time": "12-02 20:46",
+      "likes": 2,
+      "bookmarks": 1,
+      "url": "https://x.com/NightcafeStudio/status/2128108591177683409",
+      "videos": [
+        {
+          "src": "videos/2026-12-03/NightcafeStudio_2128108591177683409_1.mp4",
+          "poster": "videos/2026-12-03/NightcafeStudio_2128108591177683409_1.jpg",
+          "duration": 15.0,
+          "width": 480,
+          "height": 270
+        }
+      ],
+      "prompt": "15 seconds, 16:9, 24fps. One continuous take, no cuts.\n\n[STYLE + CAMERA + ATMOSPHERE]\nWarm photoreal domestic comedy, shot like a quiet observational film scene. Natural handheld-free stability, locked tripod framing with one very slow push-in across the whole shot. Late-afternoon December light through a kitchen window, soft and low, mixing with warm tungsten from a pendant lamp and the small glow of Christmas tree lights in the background. Light wraps gently around her face from the laptop in front of her, a cool soft fill against the warm room. Shallow-to-medium depth of field: she is sharp, the background is readable but slightly soft. Subtle 35mm grain, Kodak Portra warmth, no heavy grade.\nPalette: cranberry red, warm cream, pine green, soft amber, brushed brass, pale winter blue from the window.\n\n[IMAGE REFERENCES]\nNo reference images. Create original:\nGRANDMA: a woman in her mid-sixties, silver chin-length bob, tortoiseshell reading glasses, cranberry cardigan over a cream blouse, small gold stud earrings. She sits at a wooden kitchen table, facing three-quarters toward camera, an open laptop in front of her with the screen facing AWAY from camera so only its glow on her face is seen. A cup of tea steams beside her.\nGRANDAD: a man in his late sixties, white hair, short white beard, pine-green knitted sweater, brown corduroy trousers, slippers, carrying a mug. He does not appear until the final beat.\nLocked identities. Faces, hair, glasses and outfits consistent throughout.\nBACKGROUND, across the open-plan room behind her: a decorated Christmas tree, a doorway to the hall on the right, a small vintage radio on the kitchen counter, a tabby cat, and a golden retriever lying on a rug.\n\n[AUDIO]\nA soft, cozy instrumental Christmas tune plays quietly from the small radio in the background, slightly tinny and warm, like an old kitchen radio: gentle sleigh bells, soft piano and brushed drums. Quiet room tone, soft laptop key taps. The cat is completely SILENT while it climbs: only branches rustling and baubles tinkling. Then, exactly as the tree tips over, one very LOUD, long, panicked cat yowl that lasts the length of the fall and cuts off with a soft cushioned thump. Dog paws padding on floorboards, tinsel dragging. Slipper footsteps, a sharp gasp from grandad. Ends on one contented little \"hm\" from grandma and a single key tap.\n\n[TIMELINE]\n0-2s: THE HOOK. Medium shot, locked off. Grandma is already absorbed, eyes on the laptop, a small private smile, fingers on the trackpad. Tea steams. Behind her everything is calm: tree lit, cat sitting at the base of the tree looking up, dog asleep. Nobody else in the room.\n2-4s: Very slow push-in begins. She leans a little closer to the screen, delighted, eyebrows lifting. Behind her the cat crouches and springs silently into the lower branches. Baubles swing.\n4-6s: Push-in continues. She tilts her head, considering, and taps a key. Behind her the cat climbs higher without a sound, the whole tree shivering, one bauble dropping onto the rug and rolling. The dog lifts its head.\n6-9s: BIG SLOW MOMENT. She takes a sip of tea without looking away from the screen. Behind her the tree leans and tips all the way over onto the sofa cushions in a soft shower of needles and tinsel. The cat, clinging near the top, lets out one very loud, long yowl for the whole fall. Grandma does not react at all.\n9-12s: Push-in continues. She smiles wider at the screen, completely unaware. Behind her the cat hops off the fallen tree unharmed and sits, washing a paw as if nothing happened. The dog stands, picks up one end of a string of tinsel and trots out of frame with it trailing behind.\n12-15s: Push-in settles into a medium close-up on grandma and holds. Grandad walks in through the doorway behind her holding his mug, stops dead and stares at the fallen tree, mouth dropping open, free hand rising to his head, soft-focus in the background. Grandma gives a small satisfied nod at the screen, says a quiet \"hm\", and taps one key. The fallen tree twinkles on the sofa, lights still on. Hold on her happy face. End.\n\nNEGATIVE: NO cuts, NO camera shake, NO whip pans, NO text, NO subtitles, NO logos, NO watermarks, NO visible laptop screen content, NO cat sounds before the tree falls, NO grandad before the final beat, NO grandma looking up or turning around, NO looking at the camera, NO fire, NO broken glass, NO injury to animals or people, NO extra limbs, NO cat or dog morphing, NO costume or face changes, NO extra people, NO real or recognizable songs, NO vocals, NO loud music."
+    },
+    {
+      "id": "2128042379898970273",
+      "author": "DavidLi36143625",
+      "authorName": "David Liang",
+      "title": "黑曜石展馆概念跑车",
+      "model": "Grok Imagine",
+      "models": [
+        "Grok Imagine"
+      ],
+      "note": "作者用 Grok Imagine 出图和视频，提示词由 Gemini 4 Hydrogen 设计；整套提示词在作者回复里。",
+      "needsReference": false,
+      "time": "12-02 16:23",
+      "likes": 1,
+      "bookmarks": 1,
+      "url": "https://x.com/DavidLi36143625/status/2128042379898970273",
+      "videos": [
+        {
+          "src": "videos/2026-12-03/DavidLi36143625_2128042379898970273_1.mp4",
+          "poster": "videos/2026-12-03/DavidLi36143625_2128042379898970273_1.jpg",
+          "duration": 15.0,
+          "width": 480,
+          "height": 480
+        }
+      ],
+      "prompt": "Video created with @Grok @Imagine\n#GrokImaginePromptShare\n\nTITLE\nObsidian Pavilion Concept Coupe\n\nCOLOR THEME\nTitanium Slate (#6E7B85), Basalt Obsidian (#1D2024), Kinetic Amber (#E87A24)\n\nCOLOR THEORY\nCool metallic Titanium Slate and deep neutral Basalt Obsidian establish a sleek, low-key foundation that intensifies the warm complementary tension of Kinetic Amber. This sharp temperature and saturation contrast draws the eye directly to the sculpted edges and luminous architectural reflections.\n\nIMAGE PROMPT (Theme)\nA 1:1 square studio flat-lay photograph presenting three rectangular Glazed Ceramic Tiles arranged side by side on a soft matte stone surface with realistic glossy glaze, subtle kiln-fired edge texture, and natural specular highlights. Each glazed tile displays one palette hue with its exact color name cleanly and legibly printed in minimalist sans-serif lettering centered on the tile surface: the cool grey-blue tile is labeled \"Titanium Slate\" in crisp white text, the deep charcoal-black tile is labeled \"Basalt Obsidian\" in crisp white text, and the vibrant burnt-orange tile is labeled \"Kinetic Amber\" in crisp off-white text.\n\nIMAGE PROMPT (Scene)\nA 1:1 square editorial architectural photograph of a monolithic brutalist concrete pavilion at twilight, featuring walls and a polished terrazzo floor in deep Basalt Obsidian. Centered inside is a sleek, low-slung futuristic concept coupe finished in satin Titanium Slate metallic paint with razor-sharp aerodynamic creases. A glowing horizontal ceiling light strip and the vehicle's minimalist LED light blade cast warm Kinetic Amber light across the dark concrete and brushed metal curves. Crisp directional lighting, dramatic shadows, rich material textures, photorealistic automotive architectural photography, no text or watermarks.\n\nIMAGE TO VIDEO PROMPT (Scene, 15s)\nOver 15 seconds, the camera performs a slow, smooth dolly-in toward the concept coupe as glowing Kinetic Amber light glides gently across the Titanium Slate bodywork and reflects over the wet-look terrazzo floor. Thin wisps of evening mist drift subtly past the Basalt Obsidian concrete columns. Include a sleek, warm ambient electronic backing track."
+    }
+  ]
+}
