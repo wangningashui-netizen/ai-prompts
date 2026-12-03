@@ -1211,6 +1211,57 @@
         }
       ],
       "prompt": "把照片里的人物放进一部电影里：保持人物的五官、发型、身材和服装完全一致，把场景换成雨夜的霓虹街道，地面湿漉漉反着光。人物站在画面右侧三分之一处，侧身望向街道尽头，像被抓拍到的电影瞬间，不要正对镜头摆拍。好莱坞电影剧照质感：2.39:1宽银幕构图，青橙色调，胶片颗粒，浅景深，背景行人虚化。画面下方加一条白色中文字幕：\"有些路，只能一个人走。\"，上下黑边留白。不要美颜磨皮，保留真实质感。"
+    },
+    {
+      "id": "2128293195129966643",
+      "author": "DeepBlueX0",
+      "title": "极限角度镜头：真人化游戏动漫女角色",
+      "model": "GPT Image 2.6",
+      "group": "GPT Image",
+      "note": "作者注明 GPT image 2.6；提示词很短，n=9。",
+      "needsReference": false,
+      "time": "12-03 09:00",
+      "likes": 8,
+      "bookmarks": 1,
+      "images": [
+        {
+          "local": "images/2026-12-03/DeepBlueX0_2128293195129966643_1.jpg",
+          "remote": "https://pbs.twimg.com/media/HYk3US1aMAA_EXA.jpg",
+          "width": 480,
+          "height": 720
+        },
+        {
+          "local": "images/2026-12-03/DeepBlueX0_2128293195129966643_2.jpg",
+          "remote": "https://pbs.twimg.com/media/HYk3SNpaoAAZAJk.jpg",
+          "width": 480,
+          "height": 720
+        },
+        {
+          "local": "images/2026-12-03/DeepBlueX0_2128293195129966643_3.jpg",
+          "remote": "https://pbs.twimg.com/media/HYk3SMlaUAABlWG.jpg",
+          "width": 480,
+          "height": 720
+        },
+        {
+          "local": "images/2026-12-03/DeepBlueX0_2128293195129966643_4.jpg",
+          "remote": "https://pbs.twimg.com/media/HYk3SE8boAAG0z6.jpg",
+          "width": 480,
+          "height": 720
+        },
+        {
+          "local": "images/2026-12-03/DeepBlueX0_2128293195129966643_5.jpg",
+          "remote": "https://pbs.twimg.com/media/HYk3SMjbsAAo8gT.jpg",
+          "width": 480,
+          "height": 720
+        },
+        {
+          "local": "images/2026-12-03/DeepBlueX0_2128293195129966643_6.jpg",
+          "remote": "https://pbs.twimg.com/media/HYk3SMhbUAA5Ff9.jpg",
+          "width": 480,
+          "height": 720
+        }
+      ],
+      "prompt": "极限角度镜头，非常规构图，真人化动漫游戏女角色，暧昧私密氛围，其他随机抽卡，竖版2:3，n=9"
     }
   ]
 }

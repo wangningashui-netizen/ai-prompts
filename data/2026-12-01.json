@@ -485,6 +485,246 @@
         }
       ],
       "prompt": "[1] Seedream 5.5\n## Medium\nA daytime portrait of one woman wearing a classic red lip against a warm grey wall at home, a chest-up profile portrait, one single photograph with one pose only.\n\n## Identity Reference\nUse Image 1 only for the woman's identity: keep her face shape, facial features and natural skin tone, and do not take her clothes, hair, background or pose from Image 1.\n\n## Body\nShe is an adult woman in her twenties with a very slim, skinny build, slender arms and a narrow waist.\n\n## Pose and Expression\nShe faces the camera with her chin lowered slightly, her shoulders relaxed and turned a little to one side, both arms out of the frame. A calm, confident closed-lip 清冷感 expression, her eyes level and steady on the lens, nothing animated.\n\n## Hair and Makeup\nDark hair pulled back into a sleek low bun with a few soft face-framing strands and fine 잔머리 curling lightly at the hairline and temples, so the brows, eyes, cheekbones and jawline stay fully clear. A smooth satin base with a soft natural sheen while pores still show, a classic true 레드립 with a clean, softly defined edge and a satin finish, a thin brown upper liner and softly defined brows.\n\n## Outfit and Props\nA fitted black fine-knit turtleneck, plain and unmarked, and small round gold stud earrings.\n\n## Scene\nA smooth warm grey painted wall stands behind her with nothing on it. She is alone in the frame, and there is no writing, sign, logo or label anywhere.\n\n## Camera and Light\nSoft daylight from a window to one side models the cheekbones, the far side in gentle shadow, with a catchlight in each eye. Warm grey, black, true red and warm skin. Clean digital capture with 선예도, so the lashes, brows and knit rib stay crisp, sharp natural-colour detail and smooth tonal transitions on the skin. A 标准至中长焦 lens keeps 自然透视, the frame running from just above her head to the upper chest with her face filling the upper half so a circular crop still holds. Focus sits on her eyes.\n\nThis is a real person photographed at home as a portrait, 실사, not an illustration, anime, 3D render or plastic CGI, with no on-screen text, watermark, collage border or extra fingers.\n\n[2] GPT Image 2.6 · [3] Grok Imagine Image 2.0\nIf an attached image is provided, the woman in this photo is that person: take only the 얼굴형 and 이목구비 from it, adapting them naturally to this scene's expression, angle and light, and keep her own skin tone. Hair, makeup and everything else follow this prompt. If none is provided, she is a 22-year-old Korean woman with 小脸, 오똑한 콧대, a clean 턱선 and 맑고 흰 피부. In either case 7.5등신, 小头 over 直角肩 and 天鹅颈.\n\nA daytime portrait of a woman wearing a classic red lip and a black turtleneck against a warm grey wall at home, her chin slightly lowered and her eyes on the lens with a calm closed-lip expression.\n\nThis image is one single photograph with one pose only. It is never a collage, a photo strip, a grid, split panels, a border or more than one frame.\n\n## Hair and makeup\nSleek low bun — Dark hair pulled back into a sleek low bun with a few soft face-framing strands.\n잔머리 — A few short fine hairs along the hairline and temples curl lightly loose from the bun and soften the edge of the face.\nface clear — The brows, eyes, cheekbones and jawline stay fully clear.\nSatin skin — A smooth satin base with a soft natural sheen while pores still show.\n레드립 — A classic true red lip with a clean, softly defined edge and a satin finish.\nThin liner — A thin brown upper liner and softly defined brows.\n\n## Expression\n清冷感 — A calm, confident closed-lip expression, the eyes level and steady on the lens, nothing animated.\n\n## Outfit\nBlack turtleneck — A fitted black fine-knit turtleneck, plain and unmarked.\n\n## Props and nails\nGold studs — Small round gold stud earrings.\n\n## Pose\nChin down bust — She faces the camera with her chin lowered slightly, her shoulders relaxed and turned a little to one side, both arms out of the frame.\n\n## Style\nProfile portrait — A clean, elegant portrait made to crop into a round profile picture, her red lips and eyes the clear center.\npalette — Warm grey, black, true red and warm skin.\n\n## Scene\nHome wall — A smooth warm grey painted wall behind her with nothing on it.\nShe is alone in the frame. No writing, signs, logos or labels anywhere in the image.\n\n## Light\nside window light — Soft daylight from a window to one side models the cheekbones, the far side in gentle shadow, with a catchlight in each eye.\n\n## Optics\nClean digital capture — Sharp, natural-colour detail with smooth tonal transitions on the skin.\n선예도 — Fine edges such as the lashes, brows and the knit rib render crisp and clearly separated.\n\n## Camera\nTight chest-up framing — The frame runs from just above her head to the upper chest, her face filling the upper half so a circular crop still holds.\n自然透视 — A 标准至中长焦 lens keeps natural perspective.\nfocus — Focus sits on her eyes.\n\nSUBJECT: An adult woman in her twenties. She has a very slim, skinny build with slender arms and legs and a narrow waist. Face identity comes only from the attached character reference; do not copy any real celebrity face.\n\nNo captions, no dates, no timestamps, no watermark, no stickers, no doodles, no frame borders and no overlay text anywhere in the image.\nNo logos, brand marks, monograms or brand lettering anywhere on clothing, props, furniture or background.\n\n## Finish\n실사 — The whole frame reads as a real portrait photograph.\n실사 촬영 — A real person photographed at home, never an illustration, anime frame, 3D render or plastic-skinned CGI.\n\nFRAME: vertical 3:4 aspect ratio."
+    },
+    {
+      "id": "2127585252004806717",
+      "author": "DeepBlueX0",
+      "title": "魏晋风交领衫裙破碎感街拍",
+      "model": "GPT Image 2.6",
+      "group": "GPT Image",
+      "note": "作者注明 GPT image 2.6；作者拿工作模式和聊天模式的出图做对比；已去掉 1 张露点遮挡的图。",
+      "needsReference": false,
+      "time": "12-01 10:07",
+      "likes": 453,
+      "bookmarks": 280,
+      "images": [
+        {
+          "local": "images/2026-12-01/DeepBlueX0_2127585252004806717_1.jpg",
+          "remote": "https://pbs.twimg.com/media/HYazfJabQAAXjq0.jpg",
+          "width": 480,
+          "height": 853
+        },
+        {
+          "local": "images/2026-12-01/DeepBlueX0_2127585252004806717_2.jpg",
+          "remote": "https://pbs.twimg.com/media/HYazfJSbUAABKt3.jpg",
+          "width": 480,
+          "height": 853
+        },
+        {
+          "local": "images/2026-12-01/DeepBlueX0_2127585252004806717_3.jpg",
+          "remote": "https://pbs.twimg.com/media/HYazfKSacAAvDgN.jpg",
+          "width": 480,
+          "height": 853
+        },
+        {
+          "local": "images/2026-12-01/DeepBlueX0_2127585252004806717_4.jpg",
+          "remote": "https://pbs.twimg.com/media/HYazfJOb0AAhGBr.jpg",
+          "width": 480,
+          "height": 853
+        },
+        {
+          "local": "images/2026-12-01/DeepBlueX0_2127585252004806717_5.jpg",
+          "remote": "https://pbs.twimg.com/media/HYazfLzaMAA_rcH.jpg",
+          "width": 480,
+          "height": 853
+        },
+        {
+          "local": "images/2026-12-01/DeepBlueX0_2127585252004806717_6.jpg",
+          "remote": "https://pbs.twimg.com/media/HYazfJdboAA9gk0.jpg",
+          "width": 480,
+          "height": 853
+        },
+        {
+          "local": "images/2026-12-01/DeepBlueX0_2127585252004806717_7.jpg",
+          "remote": "https://pbs.twimg.com/media/HYazfLta8AAboJi.jpg",
+          "width": 480,
+          "height": 853
+        }
+      ],
+      "prompt": "魏晉風交領衫裙 × 新中式剪裁 × iPhone 隨手抓拍 × Oriental Editorial × Poetic Fragility。\n\n整組保持同一位二十多歲成年東亞女性，小巧精緻的五官，白皙粉嫩的肌膚，深色長髮，身材高挑修長，突出上圍曲線，腰身纖細。\n\n身穿輕盈雅致的魏晉風交領衫裙，融合新中式非對稱剪裁，單側露肩，低位交領自然交疊，領口舒展，展現鎖骨與上胸的柔美曲線，自然收腰，含蓄而富有鬆弛感。\n\n配色、材質、衣袖、紋樣、髮型與配飾獨立抽取，同組服飾造型各異。\n\n每張從零構思一件旅行途中正在發生的小事，捕捉人物尚未整理好自己的一瞬間。讓破碎感源於偶然性、細微失序、不完美的細節與未完成的動作，呈現自然的情緒張力與故事餘韻。\n\n人物的表情、情緒、視線、頭部朝向與肢體動作隨事件自然變化，同組各異。\n\n根據事件自由決定場景、天氣、光線、景別、機位與構圖。iPhone 原相機成像，自然曝光、真實色彩與細膩肌膚質感，具有私人旅行相冊的抓拍感。\n\n9:16 原生直式，每張分別生成獨立單圖。\n\n左下深藍小圓點，後接白色極細體 DeepBlue。\n\nn=6"
+    },
+    {
+      "id": "2127697732022464562",
+      "author": "DeepBlueX0",
+      "title": "空间折叠纸艺极简海报",
+      "model": "GPT Image 2.6",
+      "group": "GPT Image",
+      "note": "作者注明 GPT image 2.6。",
+      "needsReference": false,
+      "time": "12-01 17:34",
+      "likes": 34,
+      "bookmarks": 19,
+      "images": [
+        {
+          "local": "images/2026-12-01/DeepBlueX0_2127697732022464562_1.jpg",
+          "remote": "https://pbs.twimg.com/media/HYcZyvRb0AA__A1.jpg",
+          "width": 480,
+          "height": 853
+        },
+        {
+          "local": "images/2026-12-01/DeepBlueX0_2127697732022464562_2.jpg",
+          "remote": "https://pbs.twimg.com/media/HYcZyvQa4AAEO2s.jpg",
+          "width": 480,
+          "height": 853
+        },
+        {
+          "local": "images/2026-12-01/DeepBlueX0_2127697732022464562_3.jpg",
+          "remote": "https://pbs.twimg.com/media/HYcZyvSa4AAkDCf.jpg",
+          "width": 480,
+          "height": 853
+        },
+        {
+          "local": "images/2026-12-01/DeepBlueX0_2127697732022464562_4.jpg",
+          "remote": "https://pbs.twimg.com/media/HYcZyvTa4AAYrpg.jpg",
+          "width": 480,
+          "height": 853
+        },
+        {
+          "local": "images/2026-12-01/DeepBlueX0_2127697732022464562_5.jpg",
+          "remote": "https://pbs.twimg.com/media/HYcZyvYbwAA1M-j.jpg",
+          "width": 480,
+          "height": 853
+        },
+        {
+          "local": "images/2026-12-01/DeepBlueX0_2127697732022464562_6.jpg",
+          "remote": "https://pbs.twimg.com/media/HYcZyvSbsAAkiEM.jpg",
+          "width": 480,
+          "height": 853
+        },
+        {
+          "local": "images/2026-12-01/DeepBlueX0_2127697732022464562_7.jpg",
+          "remote": "https://pbs.twimg.com/media/HYcZyvTbQAADc2W.jpg",
+          "width": 480,
+          "height": 853
+        },
+        {
+          "local": "images/2026-12-01/DeepBlueX0_2127697732022464562_8.jpg",
+          "remote": "https://pbs.twimg.com/media/HYcZyvUaQAA9PlU.jpg",
+          "width": 480,
+          "height": 853
+        },
+        {
+          "local": "images/2026-12-01/DeepBlueX0_2127697732022464562_9.jpg",
+          "remote": "https://pbs.twimg.com/media/HYcZyvPbYAAdgRL.jpg",
+          "width": 480,
+          "height": 853
+        },
+        {
+          "local": "images/2026-12-01/DeepBlueX0_2127697732022464562_10.jpg",
+          "remote": "https://pbs.twimg.com/media/HYcZyvZaAAAZoQ0.jpg",
+          "width": 480,
+          "height": 853
+        }
+      ],
+      "prompt": "動漫遊戲女角色 × Paper Engineering × 空間摺疊 × 極簡海報。\n\n隨機抽取不同成年角色，讓紙張的摺痕同時構成人物衣裝與原作世界的空間結構。\n\n9:16，獨立單圖。\n\n左下深藍小圓點，後接白色極細體 DeepBlue。\n\nn=10"
+    },
+    {
+      "id": "2127620957565280263",
+      "author": "DeepBlueX0",
+      "title": "给喜欢的角色服饰加一点新中式元素",
+      "model": "GPT Image 2.6",
+      "group": "GPT Image",
+      "note": "作者注明 GPT image 2.6。",
+      "needsReference": false,
+      "time": "12-01 12:29",
+      "likes": 15,
+      "bookmarks": 8,
+      "images": [
+        {
+          "local": "images/2026-12-01/DeepBlueX0_2127620957565280263_1.jpg",
+          "remote": "https://pbs.twimg.com/media/HYbJ0V-bkAESb9W.jpg",
+          "width": 480,
+          "height": 672
+        },
+        {
+          "local": "images/2026-12-01/DeepBlueX0_2127620957565280263_2.jpg",
+          "remote": "https://pbs.twimg.com/media/HYbJ0V5aEAAvCJG.jpg",
+          "width": 480,
+          "height": 672
+        },
+        {
+          "local": "images/2026-12-01/DeepBlueX0_2127620957565280263_3.jpg",
+          "remote": "https://pbs.twimg.com/media/HYbJ0V8awAAme1o.jpg",
+          "width": 480,
+          "height": 667
+        }
+      ],
+      "prompt": "動漫遊戲女角色真人化 × 新中式時裝 × Iridescent Satin × 單一超現實現象 × Minimalist Fashion Editorial × 35mm Film Photography。\n\n先隨機抽取不同作品中的熱門成年動漫遊戲女性角色，再逐張獨立構思與生成。自然真人化，保留原作標誌性髮型、髮色、神態、服裝輪廓與專屬配件。\n\n融合原作造型與簡潔的新中式剪裁，設計真實可穿著的時裝，以柔軟虹彩緞面呈現大面積、連續平滑的色彩過渡與自然垂墜褶皺。\n\n依角色的性格、能力與世界觀，自由構思真實感強烈的場景，融入一個富有想像力的超現實現象。\n\n極簡時尚雜誌美學，真實人物攝影，清透自然的肌膚，柔和高光，乾淨影調，低銳化，細微膠片顆粒，簡潔構圖。\n\n妝造、服裝、配色、場景、光線、姿態與拍攝視角自由變化。\n\n嚴格9:16原生直式，每張分別生成獨立單圖。\n\n左下深藍小圓點，後接白色極細體 DeepBlue。\n\nn=3"
+    },
+    {
+      "id": "2127733435414515983",
+      "author": "DeepBlueX0",
+      "title": "搪瓷日用品上的动漫角色印花",
+      "model": "GPT Image 2.6",
+      "group": "GPT Image",
+      "note": "作者注明 GPT image 2.6。",
+      "needsReference": false,
+      "time": "12-01 19:55",
+      "likes": 7,
+      "bookmarks": 2,
+      "images": [
+        {
+          "local": "images/2026-12-01/DeepBlueX0_2127733435414515983_1.jpg",
+          "remote": "https://pbs.twimg.com/media/HYc5dU5aoAA4ftw.jpg",
+          "width": 480,
+          "height": 720
+        },
+        {
+          "local": "images/2026-12-01/DeepBlueX0_2127733435414515983_2.jpg",
+          "remote": "https://pbs.twimg.com/media/HYc5UXzaEAAWkvy.jpg",
+          "width": 480,
+          "height": 720
+        },
+        {
+          "local": "images/2026-12-01/DeepBlueX0_2127733435414515983_3.jpg",
+          "remote": "https://pbs.twimg.com/media/HYc5UbCa0AAp1EW.jpg",
+          "width": 480,
+          "height": 720
+        },
+        {
+          "local": "images/2026-12-01/DeepBlueX0_2127733435414515983_4.jpg",
+          "remote": "https://pbs.twimg.com/media/HYc5Uc9aQAAUzB3.jpg",
+          "width": 480,
+          "height": 720
+        },
+        {
+          "local": "images/2026-12-01/DeepBlueX0_2127733435414515983_5.jpg",
+          "remote": "https://pbs.twimg.com/media/HYc5UcxbYAAnZ81.jpg",
+          "width": 480,
+          "height": 720
+        },
+        {
+          "local": "images/2026-12-01/DeepBlueX0_2127733435414515983_6.jpg",
+          "remote": "https://pbs.twimg.com/media/HYc5Uc0bgAAWKXg.jpg",
+          "width": 480,
+          "height": 720
+        },
+        {
+          "local": "images/2026-12-01/DeepBlueX0_2127733435414515983_7.jpg",
+          "remote": "https://pbs.twimg.com/media/HYc5UcsasAAPMqf.jpg",
+          "width": 480,
+          "height": 720
+        },
+        {
+          "local": "images/2026-12-01/DeepBlueX0_2127733435414515983_8.jpg",
+          "remote": "https://pbs.twimg.com/media/HYc5Uc7bIAA4zCj.jpg",
+          "width": 480,
+          "height": 720
+        },
+        {
+          "local": "images/2026-12-01/DeepBlueX0_2127733435414515983_9.jpg",
+          "remote": "https://pbs.twimg.com/media/HYc5UcqbUAAfueS.jpg",
+          "width": 480,
+          "height": 720
+        },
+        {
+          "local": "images/2026-12-01/DeepBlueX0_2127733435414515983_10.jpg",
+          "remote": "https://pbs.twimg.com/media/HYc5UbZasAAL-D3.jpg",
+          "width": 480,
+          "height": 720
+        }
+      ],
+      "prompt": "動漫遊戲女角色 × 搪瓷日用品 × 角色世界的日常 × 實物靜物攝影。\n\n每張隨機抽取一位不同的熱門成年動漫遊戲女角色，優先跨作品抽取。從她的性格、能力、身份或故事裡找一個粉絲一眼能懂的細節，搭配一件適合這個細節的搪瓷日用品。臉盆、碟子、水杯、飯盒、茶壺、托盤等皆可入選，同組器物各異。\n\n把角色畫在搪瓷釉面上，保留她最具辨識度的髮型、神態與衣裝。利用器物的形狀、用法或使用痕跡，讓印花在日常使用中多出一層意思。可以讓倒入的水接上盆裡的一筆，也可以讓碟中的食物剛好接住角色的動作。自由發明，每張只做一個一眼看得懂的巧思。\n\n拍下巧思剛好成立的瞬間，像在生活中偶然發現這件東西。釉面反光和薄金屬捲邊清楚可見。器物新舊、配色、環境與機位依創意變化。有需要才加短字，讓文字也像器物原有的一部分。\n\n2:3 直式，每張分別生成獨立單圖。\n\n左下深藍小圓點，後接白色極細體 DeepBlue。\n\nn=10"
     }
   ]
 }

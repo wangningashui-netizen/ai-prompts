@@ -680,6 +680,318 @@
         }
       ],
       "prompt": "【主体设定】20 岁成年东方女生，一眼就是大二学生的青春感，脸颊饱满有胶原蛋白，皮肤紧致有光泽，脸部线条圆润柔和；脸型柔和略带苹果肌，眼睛清澈明亮，笑起来弯弯的，眉形自然平直，唇色水润淡粉，淡妆；个子 175cm，沙漏体型，上身线条优美，腰臀落差明显，一双长腿笔直纤细；黑发低丸子头，耳边垂几缕碎发；樱桃红 V 领修身长袖针织上衣，露出锁骨和肩颈线，不穿外套；黑色百褶短裙到大腿中部，肤色薄款哑光丝袜，亮橙色漆皮玛丽珍厚底鞋；手部放松垂落，五指齐全、比例自然。\n【场景动作】高级餐厅的暖光卡座，她一手拿着一杯气泡水，另一手自然垂在桌边，被对面的人逗笑的瞬间，目光落在镜头旁。\n【视觉风格】iPhone 随手直出的抓拍质感。\n【构图镜头】竖构图 2:3，中景到半身，平视，35mm，f/1.8，轻微胶片颗粒。\n【光影色彩】餐厅暖黄吊灯从侧前方打来，发丝有浅亮边，暗部保留黑位；主色樱桃红与黑，跳色亮橙，整体色温 3200K 左右。\n【材质细节】皮肤保留毛孔与细小绒毛，颊边浅浅泛红，两侧脸不完全对称，瞳孔里映着灯光，唇面带细纹，针织罗纹肌理分明，杯壁挂水珠，桌面映出倒影。\n【负面约束】文字、水印、外套、手指多余或缺失、手部变形、3D 渲染感、网红脸、过度磨皮、塑料皮肤、法令纹、显老、成熟感。"
+    },
+    {
+      "id": "2127419437469008153",
+      "author": "DeepBlueX0",
+      "title": "钉线绕线肖像艺术",
+      "model": "GPT Image 2.6",
+      "group": "GPT Image",
+      "note": "作者注明 GPT image 2.6。",
+      "needsReference": false,
+      "time": "11-30 23:08",
+      "likes": 25,
+      "bookmarks": 16,
+      "images": [
+        {
+          "local": "images/2026-11-30/DeepBlueX0_2127419437469008153_1.jpg",
+          "remote": "https://pbs.twimg.com/media/HYYcXOJa0AASxaw.jpg",
+          "width": 480,
+          "height": 720
+        },
+        {
+          "local": "images/2026-11-30/DeepBlueX0_2127419437469008153_2.jpg",
+          "remote": "https://pbs.twimg.com/media/HYYcbY3aMAEGoR4.jpg",
+          "width": 480,
+          "height": 720
+        },
+        {
+          "local": "images/2026-11-30/DeepBlueX0_2127419437469008153_3.jpg",
+          "remote": "https://pbs.twimg.com/media/HYYcbd-acAAcRoX.jpg",
+          "width": 480,
+          "height": 720
+        },
+        {
+          "local": "images/2026-11-30/DeepBlueX0_2127419437469008153_4.jpg",
+          "remote": "https://pbs.twimg.com/media/HYYcbcqbgAAhA2P.jpg",
+          "width": 480,
+          "height": 720
+        },
+        {
+          "local": "images/2026-11-30/DeepBlueX0_2127419437469008153_5.jpg",
+          "remote": "https://pbs.twimg.com/media/HYYcbcrbwAA1QAf.jpg",
+          "width": 480,
+          "height": 720
+        },
+        {
+          "local": "images/2026-11-30/DeepBlueX0_2127419437469008153_6.jpg",
+          "remote": "https://pbs.twimg.com/media/HYYcbcvbIAAGXMt.jpg",
+          "width": 480,
+          "height": 720
+        },
+        {
+          "local": "images/2026-11-30/DeepBlueX0_2127419437469008153_7.jpg",
+          "remote": "https://pbs.twimg.com/media/HYYcbcebkAErTeV.jpg",
+          "width": 480,
+          "height": 720
+        },
+        {
+          "local": "images/2026-11-30/DeepBlueX0_2127419437469008153_8.jpg",
+          "remote": "https://pbs.twimg.com/media/HYYcbcqaoAAWb1Q.jpg",
+          "width": 480,
+          "height": 720
+        },
+        {
+          "local": "images/2026-11-30/DeepBlueX0_2127419437469008153_9.jpg",
+          "remote": "https://pbs.twimg.com/media/HYYcbckbgAAn4LS.jpg",
+          "width": 480,
+          "height": 720
+        },
+        {
+          "local": "images/2026-11-30/DeepBlueX0_2127419437469008153_10.jpg",
+          "remote": "https://pbs.twimg.com/media/HYYcbcqaIAApTBW.jpg",
+          "width": 480,
+          "height": 720
+        }
+      ],
+      "prompt": "動漫遊戲女性角色 × String Art × 直線包絡曲線 × 數學肖像。\n\n每張獨立隨機抽取一位不同的熱門成年動漫遊戲女性角色，保留最具辨識度的髮型、五官神態、服裝輪廓與標誌性配件。\n\n將角色重構為精緻的實體繞線藝術作品，沿人物的關鍵輪廓設置細小釘陣，纖細彩線在不同釘點之間依循幾何規律跳接，以大量繃緊的直線形成流暢的包絡曲線。利用線條的疏密、交疊與色彩構成人物的五官、髮絲、衣裝及明暗層次。\n\n保留清晰的釘帽、線材紋理與細微接觸陰影，構圖、底板材質、釘陣形狀及色彩依角色氣質自由變化，具有大面積留白與精緻藝術海報排版。\n\n2:3直式，每張分別生成獨立單圖。\n\n左下深藍小圓點，後接白色極細體 DeepBlue。\n\nn=10"
+    },
+    {
+      "id": "2127305953813176754",
+      "author": "DeepBlueX0",
+      "title": "俄国构成主义宣传海报风角色",
+      "model": "GPT Image 2.6",
+      "group": "GPT Image",
+      "note": "作者注明 GPT image 2.6。",
+      "needsReference": false,
+      "time": "11-30 15:37",
+      "likes": 20,
+      "bookmarks": 21,
+      "images": [
+        {
+          "local": "images/2026-11-30/DeepBlueX0_2127305953813176754_1.jpg",
+          "remote": "https://pbs.twimg.com/media/HYW1em0aoAAkc7Q.jpg",
+          "width": 480,
+          "height": 720
+        },
+        {
+          "local": "images/2026-11-30/DeepBlueX0_2127305953813176754_2.jpg",
+          "remote": "https://pbs.twimg.com/media/HYW1emobIAAUg4o.jpg",
+          "width": 480,
+          "height": 720
+        },
+        {
+          "local": "images/2026-11-30/DeepBlueX0_2127305953813176754_3.jpg",
+          "remote": "https://pbs.twimg.com/media/HYW1emsbYAAk3z5.jpg",
+          "width": 480,
+          "height": 720
+        },
+        {
+          "local": "images/2026-11-30/DeepBlueX0_2127305953813176754_4.jpg",
+          "remote": "https://pbs.twimg.com/media/HYW1emvaoAAKRXf.jpg",
+          "width": 480,
+          "height": 720
+        },
+        {
+          "local": "images/2026-11-30/DeepBlueX0_2127305953813176754_5.jpg",
+          "remote": "https://pbs.twimg.com/media/HYW1emuagAERO8V.jpg",
+          "width": 480,
+          "height": 720
+        },
+        {
+          "local": "images/2026-11-30/DeepBlueX0_2127305953813176754_6.jpg",
+          "remote": "https://pbs.twimg.com/media/HYW1empaYAABr62.jpg",
+          "width": 480,
+          "height": 720
+        }
+      ],
+      "prompt": "动漫遊戲女角色 × 銅版蝕刻 × 俄國構成主義 × 絲網印刷 × 硬邊繪畫。\n\n每張獨立隨機抽取一位不同的熱門成年動漫遊戲女角色，優先跨作品選取，保留角色最具辨識度的髮型、神態、服裝輪廓、代表色及標誌性配件。\n\n根據角色的身份、能力、故事背景與世界觀，選取一個具有高度辨識度的專屬元素，將其重構為具有強烈視覺張力的前景形體。\n\n以銅版蝕刻呈現形體的精密結構、黑色細線、疏密排線與細微擦痕。從形體中提取具有方向性的結構刻線，讓刻線越過物體邊界，保持原有的方向與視覺連續性，逐漸延伸為絲網印刷的硬邊幾何色塊。\n\n從角色的代表色、衣裝色彩、能力特徵及原作世界觀中，選取一至三種主題色進行絲網印刷，依照構圖需要建立色彩主次關係。局部保留自然的套色偏移、油墨疊印、紙面露底及細微印刷痕跡。\n\n讓部分幾何色塊自然接入人物的服裝、髮束、配件或其他標誌性形態，使蝕刻線條、平面色塊與角色造型形成連續且富有巧思的視覺關係。\n\n運用俄國構成主義的方向性、非對稱構圖、尺度反差與幾何秩序，結合硬邊繪畫的精準色塊邊界，在精密蝕刻與簡潔平面之間形成鮮明反差。\n\n每張從零構圖，人物姿態、視角、前景形體、刻線方向、幾何形態、主題色、紙張底色及留白關係自由變化。保持疏密有致的大面積留白與高級版畫藝術質感。\n\n直式 2:3，每張分別生成獨立單圖。\n\n左下深藍小圓點，後接白色極細體 DeepBlue。\n\nn=6"
+    },
+    {
+      "id": "2127280068103966768",
+      "author": "DeepBlueX0",
+      "title": "白凝（凡人修仙传）真人 COS 七连拍",
+      "model": "Seedream 5.0 Pro",
+      "group": "Seedream",
+      "note": "作者注明 Seedream 5.0 Pro 出图；提示词和效果图在作者自己的回复里，需配白凝建模截图作参考图。",
+      "needsReference": true,
+      "time": "11-30 13:54",
+      "likes": 28,
+      "bookmarks": 9,
+      "images": [
+        {
+          "local": "images/2026-11-30/DeepBlueX0_2127280068103966768_1.jpg",
+          "remote": "https://pbs.twimg.com/media/HYWd9gYbEAALr-f.jpg",
+          "width": 480,
+          "height": 640
+        },
+        {
+          "local": "images/2026-11-30/DeepBlueX0_2127280068103966768_2.jpg",
+          "remote": "https://pbs.twimg.com/media/HYWd9gPa0AA6nZ4.jpg",
+          "width": 480,
+          "height": 640
+        },
+        {
+          "local": "images/2026-11-30/DeepBlueX0_2127280068103966768_3.jpg",
+          "remote": "https://pbs.twimg.com/media/HYWd9gTbYAETzAp.jpg",
+          "width": 480,
+          "height": 640
+        },
+        {
+          "local": "images/2026-11-30/DeepBlueX0_2127280068103966768_4.jpg",
+          "remote": "https://pbs.twimg.com/media/HYWd9gSbAAAQEx2.jpg",
+          "width": 480,
+          "height": 640
+        },
+        {
+          "local": "images/2026-11-30/DeepBlueX0_2127280068103966768_5.jpg",
+          "remote": "https://pbs.twimg.com/media/HYWd9gTawAAQCU8.jpg",
+          "width": 480,
+          "height": 640
+        },
+        {
+          "local": "images/2026-11-30/DeepBlueX0_2127280068103966768_6.jpg",
+          "remote": "https://pbs.twimg.com/media/HYWd9gXaYAAeWng.jpg",
+          "width": 480,
+          "height": 640
+        },
+        {
+          "local": "images/2026-11-30/DeepBlueX0_2127280068103966768_7.jpg",
+          "remote": "https://pbs.twimg.com/media/HYWd9gXa0AA85jB.jpg",
+          "width": 480,
+          "height": 640
+        }
+      ],
+      "prompt": "图 01 · 临水广袖\n\n参考图为《凡人修仙传》动画角色白凝的建模画面，仅约束角色身份DNA：成年东亚女性、成熟清冷气质、深色盘发配银质发簪与垂坠耳饰、额间一点朱砂、冰蓝色广袖薄纱外层、深色内裙、胸前银质几何纹饰；不复制3D建模皮肤、不复制原背景、不复制画面上的毛笔字标注。转译为现实世界高质量成年COSER真人摄影，Level 2可识别COS。单张独立竖幅照片，3:4比例，一位24–28岁成年女性，真实皮肤带毛孔、细微汗毛、唇纹与自然皮脂光泽，禁止塑料皮、CGI皮肤、过度美颜。场景为夏日山间水榭临湖石台，脚下浅水与薄雾，远处云海山峦；下午侧逆光在发丝与薄纱边缘形成冷色轮廓光。人物刚从水边回身，一手轻扶披帛，视线落向镜头旁，表情克制清冷，属于自然抓拍的过渡瞬间，不是影楼摆拍。服饰转译为宋制传统服饰体系：冰蓝色轻薄罗纱广袖褙子为外层主体，纱料自然透光、垂坠、被微风带起；内层为深青蓝色交领长裙，腰间银质链饰与玉佩；保留银质发簪、耳坠、额间朱砂等角色标志配件。黑发盘起，鬓边几缕碎发被水汽与风拂动，发梢微湿。摄影媒介为35mm胶片，35mm焦段，胸口高度平视机位，非中心构图，前景有少量虚化柳枝，衣摆与披帛带轻微运动模糊，角落轻微柔化；Friend POV熟人距离感。画面左下角有极小署名“DeepBlue”。避免拼图、九宫格、分镜、角色图鉴、多窗口、商业古装广告、影棚打光、舞台戏服、现代新中式时装、动漫脸、3D模型皮肤、重复肢体、畸形手指、多余文字水印。\n\n图 02 · 雪岭冰湖\n\n延续同一位24–28岁成年东亚女性COSER的身份：黑发高盘配银质发簪与侧垂发辫、垂坠银耳饰、额间一点朱砂，真实皮肤带毛孔唇纹与自然皮脂光泽，禁止CGI塑料皮。雪岭冰湖清晨，人物站在结冰湖岸薄霜石上，双手交叠于身前，低头垂目，冰蓝广袖褙子与深青蓝内裙被寒风轻轻掀起，呼出白汽，远处雪山层叠。35mm胶片，35mm焦段，胸口平视机位，非中心构图，前景虚化冰棱，冷调自然光，Friend POV自然抓拍过渡瞬间。画面左下角极小署名“DeepBlue”。避免拼图、分镜、影楼摆拍、舞台戏服、动漫脸、重复肢体、多余文字水印。\n\n图 03 · 宗门廊下\n\n延续同一位成年女性COSER身份与发型银饰朱砂妆容，冰蓝薄纱广袖褙子、深青蓝交领长裙、腰间银链玉佩。宗门议事堂廊下，人物侧身倚在木柱旁，一手轻搭栏杆，侧脸望向庭院，神情沉静克制；廊柱与木格窗形成纵深，午后树荫碎光落在衣料上。35mm胶片，40mm焦段，腰部高度机位，前景半透纱帘虚化，自然抓拍非摆拍。画面左下角极小署名“DeepBlue”。避免拼图、分镜、商业古装广告、影棚光、现代时装、畸形手指、多余水印文字。\n\n图 04 · 月夜竹溪\n\n延续同一位成年女性COSER身份、盘发银簪耳饰朱砂与冰蓝古装。月夜竹林溪边，人物蹲在浅水石边，指尖轻触水面泛起涟漪，鬓边碎发微湿贴颊，抬头望向镜头方向，表情清冷中带一丝松弛；月光从竹梢斜落，水面反射冷蓝光。35mm胶片，35mm焦段，水面高度低机位，非对称构图，前景竹叶遮挡一角，胶片颗粒与轻微柔边。画面左下角极小署名“DeepBlue”。避免拼图、九宫格、角色图鉴、舞台服、动漫模型皮肤、重复人物肢体。\n\n图 05 · 面部特写\n\n延续同一位成年女性COSER身份与全套银饰发型朱砂、冰蓝广袖纱衣深青内裙。近景面部特写，人物立于水榭薄雾中，肩部以上入镜，发丝被微风拂过面颊，眼神平静看向镜头旁，唇色自然；背景云海山峦虚化成柔和色块，侧逆光勾出发丝轮廓。35mm胶片，50mm焦段，眼平机位，浅景深，真实皮肤纹理可见，自然抓拍瞬间。画面左下角极小署名“DeepBlue”。避免拼图、分镜、美颜磨皮、塑料皮肤、影楼妆容、多余文字Logo。\n\n图 06 · 古桥回身\n\n延续同一位成年女性COSER身份、发型发饰与冰蓝古装配色。人物立于古桥石栏旁，回身提起披帛一角，广袖与裙摆被风扬起呈动态，身体处于转身过渡瞬间，视线回望镜头；桥下流水与岸边柳枝，夏日傍晚暖金余光与衣料冷蓝形成对比。35mm胶片，35mm焦段，微低机位，非中心构图，衣摆带轻微运动模糊，Friend POV抓拍。画面左下角极小署名“DeepBlue”。避免拼图、多窗口、摆拍站姿、新中式时装、舞台戏服、畸形手部、水印字幕。\n\n图 07 · 石阶静坐\n\n延续同一位成年女性COSER身份、盘发银簪耳坠朱砂、冰蓝褙子深青长裙银链玉佩。庭院石阶坐姿，人物侧身坐于青石台阶，一手撑在身侧石面，另一手轻放膝上，裙摆自然垂落铺在阶上，目光落向院中花枝，神情安静；石阶水迹、散落花瓣与竹篮作为生活痕迹。35mm胶片，40mm焦段，坐姿低机位平视，树荫斑驳光影，自然不完美构图。画面左下角极小署名“DeepBlue”。避免拼图、分镜、角色陈列图、商业写真、CG皮肤、重复肢体、多余文字标记。\n\n统一参数（每条都适用）\n\n• 模型：seedream 5.5\n\n• 画幅：1330 × 1773（3:4）\n\n• 署名：左下角 DeepBlue\n\n• 垫图：白凝建模截图（图01）+ 上一张成图做身份延续（图02–07）"
+    },
+    {
+      "id": "2127240850040365559",
+      "author": "DeepBlueX0",
+      "title": "浮世绘融合宋式山水画",
+      "model": "GPT Image 2.6",
+      "group": "GPT Image",
+      "note": "作者注明 GPT image 2.6；前 4 张工作模式，后 3 张聊天模式。",
+      "needsReference": false,
+      "time": "11-30 11:18",
+      "likes": 10,
+      "bookmarks": 15,
+      "images": [
+        {
+          "local": "images/2026-11-30/DeepBlueX0_2127240850040365559_1.jpg",
+          "remote": "https://pbs.twimg.com/media/HYV6RTNbQAAgwzf.jpg",
+          "width": 480,
+          "height": 720
+        },
+        {
+          "local": "images/2026-11-30/DeepBlueX0_2127240850040365559_2.jpg",
+          "remote": "https://pbs.twimg.com/media/HYV6RTKacAAOCi3.jpg",
+          "width": 480,
+          "height": 720
+        },
+        {
+          "local": "images/2026-11-30/DeepBlueX0_2127240850040365559_3.jpg",
+          "remote": "https://pbs.twimg.com/media/HYV6RTXbMAAwmZM.jpg",
+          "width": 480,
+          "height": 720
+        },
+        {
+          "local": "images/2026-11-30/DeepBlueX0_2127240850040365559_4.jpg",
+          "remote": "https://pbs.twimg.com/media/HYV6RTGaUAANPRO.jpg",
+          "width": 480,
+          "height": 720
+        },
+        {
+          "local": "images/2026-11-30/DeepBlueX0_2127240850040365559_5.jpg",
+          "remote": "https://pbs.twimg.com/media/HYV6RTIboAEEk5G.jpg",
+          "width": 480,
+          "height": 853
+        },
+        {
+          "local": "images/2026-11-30/DeepBlueX0_2127240850040365559_6.jpg",
+          "remote": "https://pbs.twimg.com/media/HYV6RTSaQAAUuVI.jpg",
+          "width": 480,
+          "height": 853
+        },
+        {
+          "local": "images/2026-11-30/DeepBlueX0_2127240850040365559_7.jpg",
+          "remote": "https://pbs.twimg.com/media/HYV6RVbaoAEpM_0.jpg",
+          "width": 480,
+          "height": 853
+        }
+      ],
+      "prompt": "動漫遊戲女性角色 × 浮世繪山水 × 宋式美學 × 人景互構。\n\n每張隨機抽取一位不同的成年動漫遊戲女性角色，優先跨作品抽取，保留標誌性髮型、神態、衣裝與配件。\n\n融合浮世繪的清晰刻線、平面套色與宋代山水畫的淡墨、虛實關係及大面積留白，呈現清雅、疏朗的極簡美學。\n\n依角色特徵，自由探索人物、服裝、配件、自然景觀與留白之間相互構成的視覺關係。從形態借用、材質轉換、負形構圖、空間反轉、尺度變化、視覺雙關等機制中自由抽取或發明，每張只呈現一個主要創意，同組機制與構圖各異。\n\n讓留白主導構圖，人物與景觀疏密有致。配色、姿態、景觀尺度及構圖自由變化。色彩清透，套色簡潔，刻線精緻，細節集中於視覺焦點，背景乾淨平滑，紙感極淡。\n\n左下深藍小圓點，後接白色極細體 DeepBlue。\n\n2:3 直式構圖，逐張獨立生成，不拼圖，不裁切。\nn=6"
+    },
+    {
+      "id": "2127379140366221385",
+      "author": "DeepBlueX0",
+      "title": "角色与山水版画意象互构",
+      "model": "GPT Image 2.6",
+      "group": "GPT Image",
+      "note": "作者注明 GPT image 2.6。",
+      "needsReference": false,
+      "time": "11-30 20:28",
+      "likes": 15,
+      "bookmarks": 8,
+      "images": [
+        {
+          "local": "images/2026-11-30/DeepBlueX0_2127379140366221385_1.jpg",
+          "remote": "https://pbs.twimg.com/media/HYX3vutaQAAwHFt.jpg",
+          "width": 480,
+          "height": 640
+        },
+        {
+          "local": "images/2026-11-30/DeepBlueX0_2127379140366221385_2.jpg",
+          "remote": "https://pbs.twimg.com/media/HYX3oJubQAAwbQe.jpg",
+          "width": 480,
+          "height": 640
+        },
+        {
+          "local": "images/2026-11-30/DeepBlueX0_2127379140366221385_3.jpg",
+          "remote": "https://pbs.twimg.com/media/HYX3oMvbEAAugN9.jpg",
+          "width": 480,
+          "height": 640
+        }
+      ],
+      "prompt": "熱門成年動漫遊戲女性角色 × 風景版畫 × 淡墨寫意 × 角色敘事互構。\n\n每張獨立隨機抽取一位不同的熱門成年動漫遊戲女性角色，優先跨作品抽取，同組角色不重複。保留角色最具辨識度的髮型、神態、服裝輪廓、配件與代表色。\n\n根據角色的性格、身份、能力、故事背景與世界觀，自由創作有趣、意外且具有角色專屬性的敘事瞬間。人物動作、姿態、互動對象、道具、人物關係及場景完全開放，讓角色與周遭環境自然發生有趣的聯繫。可以俏皮、奇幻、詩意、幽默或充滿故事感，每張獨立構思，不重複固定套路。\n\n以中國風景版畫為主要視覺語言，融合宋式山水的虛實關係、淡墨寫意的層次，以及傳統木刻版畫的乾刀線、刀痕、套色與紙張肌理。\n\n核心創意：人物所在的真實場景與畫面中的山水意象形成巧妙的視覺互構。\n\n自由探索形態借用、線條延續、負形構圖、尺度轉換、空間反轉、倒影回讀、墨色暈染等視覺機制，也可以自主發明新的創意。讓人物、服裝、自然景觀、建築、器物與畫面留白彼此產生意想不到的關係。\n\n每張只選擇一個主要視覺創意，讓它自然融入角色行為與環境，形成值得細看的視覺巧思。\n\n構圖不設固定模板。人物位置、景觀尺度、視角、疏密、留白與空間層次自由變化。遠景疏朗，近景凝練，以淡墨、留白與刻線共同塑造景深。\n\n色彩依角色代表色、服裝與場景氣氛自由決定，以墨色和紙本色為基礎，可適量加入胭脂、朱砂、石青、赭石等傳統套色，保持清雅、克制且富有層次的版畫美學。\n\n根據畫面留白與視覺重心，自然排版角色名稱及對應作品名稱，字體、方向、大小與位置自由變化，融入整體海報設計。\n\n每張獨立生成原生3:4直式海報，從零重新構思，不拼圖、不分屏。\n\n左下深藍小圓點，後接白色極細體 DeepBlue。"
+    },
+    {
+      "id": "2127333312297378099",
+      "author": "DeepBlueX0",
+      "title": "开裂青瓷工艺品胸像",
+      "model": "GPT Image 2.6",
+      "group": "GPT Image",
+      "note": "作者注明 GPT image 2.6。",
+      "needsReference": false,
+      "time": "11-30 17:26",
+      "likes": 13,
+      "bookmarks": 8,
+      "images": [
+        {
+          "local": "images/2026-11-30/DeepBlueX0_2127333312297378099_1.jpg",
+          "remote": "https://pbs.twimg.com/media/HYXFrQGaUAAkJ5Y.jpg",
+          "width": 480,
+          "height": 720
+        },
+        {
+          "local": "images/2026-11-30/DeepBlueX0_2127333312297378099_2.jpg",
+          "remote": "https://pbs.twimg.com/media/HYXFrQMbcAAoqq5.jpg",
+          "width": 480,
+          "height": 720
+        },
+        {
+          "local": "images/2026-11-30/DeepBlueX0_2127333312297378099_3.jpg",
+          "remote": "https://pbs.twimg.com/media/HYXFrQPbQAA70S6.jpg",
+          "width": 480,
+          "height": 720
+        },
+        {
+          "local": "images/2026-11-30/DeepBlueX0_2127333312297378099_4.jpg",
+          "remote": "https://pbs.twimg.com/media/HYXFrQKaIAEXb3v.jpg",
+          "width": 480,
+          "height": 720
+        }
+      ],
+      "prompt": "熱門動漫遊戲女性角色 × 開片青瓷 × 鏤空陶塑 × 裂紋疏密漸變。\n\n每張獨立隨機抽取一位不同的熱門成年動漫遊戲女性角色，優先跨作品選取，保留其標誌性髮型、五官神態、服裝輪廓、代表色與配件。\n\n將角色重塑為一具具有真實手工質感的開片青瓷胸像。根據角色的造型、身份與氣質，從其原有結構中發掘適合鏤空的部位，使開口形態與人物輪廓自然融合。透過鏤空可見陶體厚度、內壁釉面與後方空間。\n\n細密的釉面開片從鏤空邊緣向相鄰陶體曲面延伸，由密至疏，逐漸過渡至完整光潔的釉面，形成富有節奏感的材質變化。\n\n以溫潤青瓷為主要材質，結合角色代表色自由設計釉色與局部彩釉，呈現細膩的釉面光澤、陶胎質感與手工燒製痕跡。\n\n採用高級陶瓷藝術品實物攝影，光線、背景、展示底座、拍攝角度與構圖依作品自由變化，突出陶塑的立體結構、材質美感與空間關係，四周保留適度留白。\n\n每張重新構思陶塑造型、鏤空位置、開口形態與裂紋走向，形成各具特色的獨立藝術作品。\n\n原生直式 2:3，每張分別生成獨立單圖。\n\n左下深藍小圓點，後接白色極細體 DeepBlue。\n\nn=6"
     }
   ]
 }
