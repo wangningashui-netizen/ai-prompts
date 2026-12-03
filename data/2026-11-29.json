@@ -1043,6 +1043,255 @@
         }
       ],
       "prompt": "Identity lock use uploaded image with all facial and skin tones and features of the image. Scene: create a ultra realistic image of a hip hop scene with a 2000's era,in a warehouse. with paint splashed all over the floor. Subject: a male wearing a baggy orange jumpsuit with cargo pockets and hoody and a silver chain with a X medallion with his hands straight out front kneeling down on one knee with boots."
+    },
+    {
+      "id": "2127053406519128261",
+      "author": "DeepBlueX0",
+      "title": "不同材质纸张叠出的角色侧脸",
+      "model": "GPT Image 2.6",
+      "group": "GPT Image",
+      "note": "作者注明 GPT image 2.6。",
+      "needsReference": false,
+      "time": "11-29 22:53",
+      "likes": 76,
+      "bookmarks": 40,
+      "images": [
+        {
+          "local": "images/2026-11-29/DeepBlueX0_2127053406519128261_1.jpg",
+          "remote": "https://pbs.twimg.com/media/HYTOPWoaEAAiMlu.jpg",
+          "width": 480,
+          "height": 720
+        },
+        {
+          "local": "images/2026-11-29/DeepBlueX0_2127053406519128261_2.jpg",
+          "remote": "https://pbs.twimg.com/media/HYTOS4nbcAA2KjC.jpg",
+          "width": 480,
+          "height": 720
+        },
+        {
+          "local": "images/2026-11-29/DeepBlueX0_2127053406519128261_3.jpg",
+          "remote": "https://pbs.twimg.com/media/HYTOS8WbgAABRk7.jpg",
+          "width": 480,
+          "height": 720
+        },
+        {
+          "local": "images/2026-11-29/DeepBlueX0_2127053406519128261_4.jpg",
+          "remote": "https://pbs.twimg.com/media/HYTOS8dbIAAyIC7.jpg",
+          "width": 480,
+          "height": 720
+        },
+        {
+          "local": "images/2026-11-29/DeepBlueX0_2127053406519128261_5.jpg",
+          "remote": "https://pbs.twimg.com/media/HYTPxkZaUAAvef4.jpg",
+          "width": 480,
+          "height": 720
+        },
+        {
+          "local": "images/2026-11-29/DeepBlueX0_2127053406519128261_6.jpg",
+          "remote": "https://pbs.twimg.com/media/HYTOS8ebQAAjb1c.jpg",
+          "width": 480,
+          "height": 720
+        }
+      ],
+      "prompt": "動漫遊戲女角色 × 雙軸透視交換 × 壓凸描圖紙 × 逆坡補形。\n\n每張獨立生成，2:3 豎式藝術海報，適合手機端瀏覽。隨機抽取不同動漫遊戲女角色，同組不重複。保留角色標誌性髮型、五官神態、服裝與配件。\n\n以半透明紙張構成畫面，從描圖紙、硫酸紙、染色棉紙及纖維紙中選擇一種作為主要媒材，必要時搭配另一種。色彩依角色代表色與氣質決定。\n\n紙面形成一道淺折或窄台階。折階兩側各有一組壓凸透視線，分別朝相反方向消失，並在同一窄台階處交接換位，形成雙軸透視錯位。折面可斜向或縱向穿越畫面，依豎版構圖自由變化。\n\n利用紙張壓凸、折面與透光形成的明暗塑造人物。凸起處接光，凹陷處產生陰影。折階背光側投下反坡陰影，陰影邊緣逐步補出角色的側臉、眉眼、鼻樑、唇線與髮束，讓紙層起伏與陰影共同構成人物肖像，保持清晰的五官辨識度。\n\n以側光或透射光呈現紙張纖維、厚度與半透明層次。人物採近景或上半身構圖，視角與裁切依角色特徵決定，確保手機縮圖仍能辨認。\n\n每張可變化紙材、色彩、折線走向與補形細節，保留雙軸透視交換與逆坡補形，避免重複構圖。\n\n紙面只保留少量與角色相關的銅色或金屬色壓印圖形，其餘區域保持留白。\n\n角色名稱與作品名稱使用精緻字體。字體、大小、方向、分行及位置依構圖自由安排，可結合紙張邊界、折面與留白排版，不固定文字位置。角色名稱為主，作品名稱為輔，保持清晰易讀。\n\n整體呈現真實紙藝質感的實驗性藝術海報，突出透視交換與紙面陰影生成肖像的視覺效果。\n\n左下深藍小圓點，後接白色極細體 DeepBlue。\n\nn=6"
+    },
+    {
+      "id": "2126976208122589295",
+      "author": "DeepBlueX0",
+      "title": "琉璃拼嵌曲面海报",
+      "model": "GPT Image 2.6",
+      "group": "GPT Image",
+      "note": "作者注明 GPT image 2.6。",
+      "needsReference": false,
+      "time": "11-29 17:46",
+      "likes": 38,
+      "bookmarks": 24,
+      "images": [
+        {
+          "local": "images/2026-11-29/DeepBlueX0_2126976208122589295_1.jpg",
+          "remote": "https://pbs.twimg.com/media/HYSJlHfbwAAj4SJ.jpg",
+          "width": 480,
+          "height": 480
+        },
+        {
+          "local": "images/2026-11-29/DeepBlueX0_2126976208122589295_2.jpg",
+          "remote": "https://pbs.twimg.com/media/HYSJlHeaQAAnzzU.jpg",
+          "width": 480,
+          "height": 480
+        },
+        {
+          "local": "images/2026-11-29/DeepBlueX0_2126976208122589295_3.jpg",
+          "remote": "https://pbs.twimg.com/media/HYSJlHfaEAA2A0z.jpg",
+          "width": 480,
+          "height": 480
+        },
+        {
+          "local": "images/2026-11-29/DeepBlueX0_2126976208122589295_4.jpg",
+          "remote": "https://pbs.twimg.com/media/HYSJlHbakAAwhnw.jpg",
+          "width": 480,
+          "height": 480
+        },
+        {
+          "local": "images/2026-11-29/DeepBlueX0_2126976208122589295_5.jpg",
+          "remote": "https://pbs.twimg.com/media/HYSJlHibQAAAO47.jpg",
+          "width": 480,
+          "height": 480
+        },
+        {
+          "local": "images/2026-11-29/DeepBlueX0_2126976208122589295_6.jpg",
+          "remote": "https://pbs.twimg.com/media/HYSJlHdbAAAxm0N.jpg",
+          "width": 480,
+          "height": 480
+        }
+      ],
+      "prompt": "熱門動漫遊戲女性角色 × 牽引曲面測地線 × 琉璃拼嵌 × 同路徑回讀。\n\n從熱門動漫與遊戲中隨機抽取一位成年女性角色，同組角色不重複。\n\n先從角色的代表色或原作場景的環境色中，選一種能襯出琉璃透光的低飽和色，鋪滿整張海報的背景。有色留白從畫面邊緣延續到弧面四周。背景深淺隨角色與場景決定，同組底色各異。\n\n半透明琉璃碎片疏鬆拼嵌成一道在方形中段橫向舒展的波浪弧面，兩端完整入畫。弧面與拼片配色取自角色衣裝和原作場景的光線。從左到右，一條像在曲面上拉緊的奶白細弧，是貫穿整件拼嵌作品的唯一主接縫。\n\n左端的琉璃裡嵌著一幕與角色故事有關、可清楚辨認的微縮場景。從小景中選一道能自然接上衣裝的痕跡，讓奶白細弧順著它原有的走勢延伸，中段正好成為角色一段有辨識度的衣裝外沿。最右端的磨亮琉璃映出同一條細弧的末段與左端同一幕小景的縮影。接縫與倒影在鏡片交界處接成一筆，從右端也能沿著衣緣讀回左端小景。\n\n保留角色標誌性的髮型、神情、衣裝與配飾。依她的姿態及衣裝輪廓決定曲面的起伏，讓人物融入同一件琉璃拼嵌。呈現通透的玻璃厚度、細緻片緣與克制的亮面反光。在較寬的留白處，以寬而細的字體排角色名，下一行小字排作品名。\n\n左下深藍色實心圓點，後接極細字體「DeepBlue」。\n\nn=6"
+    },
+    {
+      "id": "2126860605932085301",
+      "author": "DeepBlueX0",
+      "title": "立体派多重凝视 × 麦秆镶嵌",
+      "model": "GPT Image 2.6",
+      "group": "GPT Image",
+      "note": "作者注明 GPT image 2.6。",
+      "needsReference": false,
+      "time": "11-29 10:07",
+      "likes": 16,
+      "bookmarks": 14,
+      "images": [
+        {
+          "local": "images/2026-11-29/DeepBlueX0_2126860605932085301_1.jpg",
+          "remote": "https://pbs.twimg.com/media/HYQgSGpaEAA4o0J.jpg",
+          "width": 480,
+          "height": 720
+        },
+        {
+          "local": "images/2026-11-29/DeepBlueX0_2126860605932085301_2.jpg",
+          "remote": "https://pbs.twimg.com/media/HYQgO4Va4AAc-Mw.jpg",
+          "width": 480,
+          "height": 720
+        },
+        {
+          "local": "images/2026-11-29/DeepBlueX0_2126860605932085301_3.jpg",
+          "remote": "https://pbs.twimg.com/media/HYQgO71akAApiRK.jpg",
+          "width": 480,
+          "height": 720
+        },
+        {
+          "local": "images/2026-11-29/DeepBlueX0_2126860605932085301_4.jpg",
+          "remote": "https://pbs.twimg.com/media/HYQgO7zb0AAf3J_.jpg",
+          "width": 480,
+          "height": 720
+        },
+        {
+          "local": "images/2026-11-29/DeepBlueX0_2126860605932085301_5.jpg",
+          "remote": "https://pbs.twimg.com/media/HYQgO74bEAAZnA6.jpg",
+          "width": 480,
+          "height": 720
+        }
+      ],
+      "prompt": "熱門動漫遊戲女性角色 × 立體派多重凝視 × 麥稈鑲嵌 × 左界折讀。\n\n每張獨立隨機抽取一位不同的熱門成年動漫遊戲女性角色，保留其最具辨識度的髮型、眉眼、服裝、配飾與人物氣質。\n\n海報左側邊界自然向內折轉，由纖維流向不同的彩色麥稈片拼嵌出唯一一張臉。一隻眼迎向觀眾，另一隻眼以不同視角融入相鄰折面，兩種凝視共用連續的眉線、鼻部與唇部結構，形成巧妙而完整的立體派多視角肖像。\n\n根據角色自身的代表色、造型與氣質，自由設計麥稈色彩、人物姿態、折面形態、幾何分割與構圖。\n\n利用麥稈細密平行的天然纖維與不同鋪貼方向產生的反光差異，使光澤、色彩和幾何切面共同塑造人物形態。\n\n以精緻的手工鑲嵌質感、克制的菱面構成及富有呼吸感的留白，呈現收藏級立體派藝術海報。\n\n根據每張作品的視覺構成，自由排版角色名稱及其對應作品名稱。\n\n嚴格2:3豎版。\n\n左下深藍色實心圓點，後接極細字體「DeepBlue」。\n\n每張分別生成。\n\nn=6"
+    },
+    {
+      "id": "2126718065014608158",
+      "author": "DeepBlueX0",
+      "title": "千禧年手持 DV 质感的角色写真",
+      "model": "GPT Image 2.6",
+      "group": "GPT Image",
+      "note": "作者注明 GPT image 2.6。",
+      "needsReference": false,
+      "time": "11-29 00:41",
+      "likes": 21,
+      "bookmarks": 9,
+      "images": [
+        {
+          "local": "images/2026-11-29/DeepBlueX0_2126718065014608158_1.jpg",
+          "remote": "https://pbs.twimg.com/media/HYOemWdakAAYe5D.jpg",
+          "width": 480,
+          "height": 853
+        },
+        {
+          "local": "images/2026-11-29/DeepBlueX0_2126718065014608158_2.jpg",
+          "remote": "https://pbs.twimg.com/media/HYOeel3aUAAmtHO.jpg",
+          "width": 480,
+          "height": 853
+        },
+        {
+          "local": "images/2026-11-29/DeepBlueX0_2126718065014608158_3.jpg",
+          "remote": "https://pbs.twimg.com/media/HYOeepibQAASCIq.jpg",
+          "width": 480,
+          "height": 767
+        },
+        {
+          "local": "images/2026-11-29/DeepBlueX0_2126718065014608158_4.jpg",
+          "remote": "https://pbs.twimg.com/media/HYOeepdbwAAsALd.jpg",
+          "width": 480,
+          "height": 767
+        },
+        {
+          "local": "images/2026-11-29/DeepBlueX0_2126718065014608158_5.jpg",
+          "remote": "https://pbs.twimg.com/media/HYOeeplboAA_WTD.jpg",
+          "width": 480,
+          "height": 840
+        },
+        {
+          "local": "images/2026-11-29/DeepBlueX0_2126718065014608158_6.jpg",
+          "remote": "https://pbs.twimg.com/media/HYOegeHa8AAaY0a.jpg",
+          "width": 480,
+          "height": 960
+        },
+        {
+          "local": "images/2026-11-29/DeepBlueX0_2126718065014608158_7.jpg",
+          "remote": "https://pbs.twimg.com/media/HYOeghYa0AAdNrR.jpg",
+          "width": 480,
+          "height": 960
+        },
+        {
+          "local": "images/2026-11-29/DeepBlueX0_2126718065014608158_8.jpg",
+          "remote": "https://pbs.twimg.com/media/HYOeghtaEAAb10J.jpg",
+          "width": 480,
+          "height": 853
+        }
+      ],
+      "prompt": "熱門動漫遊戲女性角色真人化 × MiniDV Handheld Camcorder × 私人影像日記 × 錄像截幀。\n\n每張獨立隨機抽取一位不同的熱門成年遊戲動漫女性角色，將她自然真人化。保留最具辨識度的髮型、神態、代表色與服裝特徵，呈現真實的人體比例、肌膚紋理、髮絲與衣料質感。\n\n根據她的性格、身份與原作世界觀，構思一段只有她會以這種方式度過的生活片段。場景、穿搭、動作、情緒及她與拍攝者的關係隨角色自由變化。每張從零構圖，拍攝者的位置和鏡頭朝向由當下正在發生的事決定。\n\n想像拍攝者已經錄了一會兒，在一個變化剛發生、畫面仍留著上一刻痕跡的瞬間截下一格。每張只抓住一個值得記住的細節，讓觀眾從光影、視線、動作或人物與環境的關係，讀出剛才發生了什麼。\n\n以 2000 年代消費級 MiniDV 手持攝影機呈現。保留早期 CCD 的電子成像色彩、標清畫面質感、有限的動態範圍與相對較深的景深。依當張的光線與動作，自然呈現自動曝光或白平衡的短暫變化、暗部細微電子噪點，或手持移動留下的輕微拖影。人物自然入鏡，像一段私人錄像裡恰好被留下的畫格。\n\n嚴格使用原生 9:16 豎版構圖，直接按此畫幅生成，不自動裁切。每張分別生成、逐張輸出，每張只有一個完整畫面。左下角加深藍實心圓點與極細字體「DeepBlue」。\n\nn=9"
+    },
+    {
+      "id": "2126893087490527354",
+      "author": "DeepBlueX0",
+      "title": "未来赛博朋克液态金属仿生机器人",
+      "model": "GPT Image 2.6",
+      "group": "GPT Image",
+      "note": "作者注明 GPT image 2.6。",
+      "needsReference": false,
+      "time": "11-29 12:16",
+      "likes": 14,
+      "bookmarks": 3,
+      "images": [
+        {
+          "local": "images/2026-11-29/DeepBlueX0_2126893087490527354_1.jpg",
+          "remote": "https://pbs.twimg.com/media/HYQ9T4wagAA87Dt.jpg",
+          "width": 480,
+          "height": 853
+        },
+        {
+          "local": "images/2026-11-29/DeepBlueX0_2126893087490527354_2.jpg",
+          "remote": "https://pbs.twimg.com/media/HYQ9-9YaIAAdyS5.jpg",
+          "width": 480,
+          "height": 853
+        },
+        {
+          "local": "images/2026-11-29/DeepBlueX0_2126893087490527354_3.jpg",
+          "remote": "https://pbs.twimg.com/media/HYQ9-92bIAA6i10.jpg",
+          "width": 480,
+          "height": 853
+        },
+        {
+          "local": "images/2026-11-29/DeepBlueX0_2126893087490527354_4.jpg",
+          "remote": "https://pbs.twimg.com/media/HYQ9_AGbEAAegkn.jpg",
+          "width": 480,
+          "height": 853
+        }
+      ],
+      "prompt": "熱門動漫遊戲女性角色 × Sorayama Sexy Robot × Liquid Metal Morphing × 真人化仿生金屬藝術海報。\n\n每張獨立隨機抽取一位不同的熱門成年動漫遊戲女性角色，保留其標誌性髮型、五官神態、服裝輪廓與代表性物件。\n\n臉部保持真人化質感。露出的額頭、眼周、鼻樑、臉頰、嘴唇與下巴呈現自然膚色、細微皮膚紋理與柔和明暗，眼睛保有清晰虹膜與自然反光。鏡面銀色液態金屬沿髮際、鬢角與下顎外輪廓貼合，從下顎下方接入頸部，完整露出五官。\n\n將髮絲、頸肩、四肢與服裝重構為由鏡面銀色液態金屬一體成形的仿生機械形體。融合精密仿生構造、流線型鏡面曲面與流動凝固的形態，讓銀色弧帶沿肩側、身體邊緣或下方前景延伸。\n\n僅在最具角色辨識度的標誌性物件或局部細節保留原始代表色，並透過環境光在銀色金屬曲面上形成自然的有色反射。\n\n根據抽中角色的性格、能力與世界觀，自由設計機械構造、流體形變、人物姿態與空間構成。每張選取一處與該角色對應的原作場景，以具辨識度的建築、地形或道具輪廓交代背景。將場景細節安排在人物肩側與遠景，臉後保留低對比空間，讓背景光色自然映入金屬。\n\n將角色名稱及對應作品名稱融入整體藝術設計，自由運用極細字體、金屬蝕刻、立體字形或具有材質感的極簡排版，使文字與人物、光影及空間形成有機關係。\n\n明亮的未來主義藝術質感，柔和的真人臉部光影，細長清晰的鏡面高光，金屬邊緣微微暈光，優雅的女性仿生形體，克制的色彩與大面積留白。\n\n嚴格 9:16 直式構圖，每張分別生成，角色不重複。\n\n左下深藍小圓點，後接白色極細體 DeepBlue。\n\nn=6"
     }
   ]
 }

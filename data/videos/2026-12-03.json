@@ -388,6 +388,33 @@
         }
       ],
       "prompt": "Video created with @Grok @Imagine\n#GrokImaginePromptShare\n\nTITLE\nObsidian Pavilion Concept Coupe\n\nCOLOR THEME\nTitanium Slate (#6E7B85), Basalt Obsidian (#1D2024), Kinetic Amber (#E87A24)\n\nCOLOR THEORY\nCool metallic Titanium Slate and deep neutral Basalt Obsidian establish a sleek, low-key foundation that intensifies the warm complementary tension of Kinetic Amber. This sharp temperature and saturation contrast draws the eye directly to the sculpted edges and luminous architectural reflections.\n\nIMAGE PROMPT (Theme)\nA 1:1 square studio flat-lay photograph presenting three rectangular Glazed Ceramic Tiles arranged side by side on a soft matte stone surface with realistic glossy glaze, subtle kiln-fired edge texture, and natural specular highlights. Each glazed tile displays one palette hue with its exact color name cleanly and legibly printed in minimalist sans-serif lettering centered on the tile surface: the cool grey-blue tile is labeled \"Titanium Slate\" in crisp white text, the deep charcoal-black tile is labeled \"Basalt Obsidian\" in crisp white text, and the vibrant burnt-orange tile is labeled \"Kinetic Amber\" in crisp off-white text.\n\nIMAGE PROMPT (Scene)\nA 1:1 square editorial architectural photograph of a monolithic brutalist concrete pavilion at twilight, featuring walls and a polished terrazzo floor in deep Basalt Obsidian. Centered inside is a sleek, low-slung futuristic concept coupe finished in satin Titanium Slate metallic paint with razor-sharp aerodynamic creases. A glowing horizontal ceiling light strip and the vehicle's minimalist LED light blade cast warm Kinetic Amber light across the dark concrete and brushed metal curves. Crisp directional lighting, dramatic shadows, rich material textures, photorealistic automotive architectural photography, no text or watermarks.\n\nIMAGE TO VIDEO PROMPT (Scene, 15s)\nOver 15 seconds, the camera performs a slow, smooth dolly-in toward the concept coupe as glowing Kinetic Amber light glides gently across the Titanium Slate bodywork and reflects over the wet-look terrazzo floor. Thin wisps of evening mist drift subtly past the Basalt Obsidian concrete columns. Include a sleek, warm ambient electronic backing track."
+    },
+    {
+      "id": "2128330548066345075",
+      "author": "DeepBlueX0",
+      "authorName": "DeepBlue深藍",
+      "title": "林黛玉怼宝钗：《红楼梦》第八回 60 秒文生音频",
+      "model": "SeedAudio 1.5 / Muse",
+      "models": [
+        "SeedAudio 1.5",
+        "Muse"
+      ],
+      "note": "文生音频提示词（SeedAudio 1.5），封面用 GPT image 2.5，音频和封面由 Muse 合成视频；成片约 60 秒，画面以静态封面为主。",
+      "needsReference": false,
+      "time": "12-03 11:28",
+      "likes": 8,
+      "bookmarks": 1,
+      "url": "https://x.com/DeepBlueX0/status/2128330548066345075",
+      "videos": [
+        {
+          "src": "videos/2026-12-03/DeepBlueX0_2128330548066345075_1.mp4",
+          "poster": "videos/2026-12-03/DeepBlueX0_2128330548066345075_1.jpg",
+          "duration": 59.3,
+          "width": 480,
+          "height": 854
+        }
+      ],
+      "prompt": "總時長 60 秒。《紅樓夢》第八回，冬日午後，梨香院內室。薛寶釵、賈寶玉正在飲酒閒談，林黛玉隨後到來。整體具有古典東方生活劇的真實感，人物表面親切隨和，言語間暗藏醋意、試探、機鋒與微妙的情緒變化。\n\n背景音樂：極輕的古琴散音與簫聲，疏朗克制，留有大量靜默空間。隨人物情緒微妙變化調整力度，對白期間自動壓低，避免用音樂直接強調諷刺或笑點。\n\n環境聲：冬日庭院微風、窗紙輕響、炭火偶爾爆裂、衣袖摩擦、瓷器與酒盞輕碰。保持連續一致的古典室內聲場，人物移動時具有自然的聲音遠近變化。\n\n[0.0s:3.0s] 門簾被輕輕掀起，伴隨細微布料摩擦聲與由遠及近的腳步聲。林黛玉走入室內，腳步突然停住。\n\n[3.0s:5.5s] 說話者 A（林黛玉，年輕女性，聲線清透纖細，吐字靈動，標準普通話）略帶意外，隨即輕笑道：「噯喲，我來的不巧了！」前半句輕微上揚，「不巧」稍加重音，句尾帶一絲若有若無的笑意。\n\n[5.8s:7.8s] 說話者 B（薛寶釵，年輕女性，聲線溫潤圓融，語速從容）自然含笑問道：「這話怎麼說？」\n\n[8.2s:11.0s] 林黛玉輕輕一笑，故作漫不經心地說：「早知他來，我就不來了。」前後兩個「來」形成微妙的語氣對比，句尾輕輕落下。\n\n[11.3s:14.0s] 薛寶釵略帶疑惑，依舊保持溫和語氣：「我更不解這意了。」\n\n[14.4s:28.0s] 林黛玉語速自然加快，帶著幾分俏皮與故作認真的意味，連貫地說：「要來時一群都來，要不來時一個也不來。今兒他來了，明兒我再來，如此間錯開了來著，豈不天天有人來，也不至於太冷落，也不至於太熱鬧了。姐姐如何反不解這意思？」\n\n整段保持清晰吐字、自然換氣與語義重音，情緒由輕微醋意逐漸轉為伶俐狡黠，最後一句帶著溫柔的反問。\n\n[28.0s:30.0s] 短暫沉默，瓷質酒盞輕碰桌面，酒液緩緩注入杯中。\n\n[30.0s:34.0s] 薛寶釵轉向賈寶玉，以溫柔而認真的勸慰語氣說：「寶兄弟，這冷酒吃了，寫字手還打顫兒呢。」\n\n[34.3s:36.2s] 說話者 C（賈寶玉，年輕男性，聲線清朗柔和，略帶少年般的率真）恍然大悟地應道：「既這麼說，便暖了來吃罷。」\n\n[36.2s:38.0s] 林黛玉發出一聲極輕的鼻音冷笑。門外傳來急促而輕巧的腳步聲，門簾再次被掀起。\n\n[38.0s:39.5s] 說話者 D（雪雁，年輕女性，聲線稍稚嫩，語氣恭敬自然）從稍遠處走近：「姑娘，手爐來了。」\n\n[39.8s:45.3s] 林黛玉接過手爐，伴隨輕微金屬與衣料接觸聲。她故意提高一點聲音，似笑非笑地說：「誰叫你送來的？難為他費心，哪裡就冷死了我！」\n\n[45.6s:48.0s] 雪雁略帶不解，小聲回答：「紫鵑姐姐怕姑娘冷，使我送來的。」\n\n[48.4s:57.5s] 林黛玉先發出一聲短促輕笑，隨後以極其自然、含蓄而尖銳的反諷語氣說：「也虧你倒聽他的話。我平日和你說的，全當耳旁風；怎麼他說了你就依，比聖旨還快些！」\n\n「倒」字輕挑，「耳旁風」略帶抱怨，中間自然停頓，「比聖旨還快些」語速稍慢，咬字清楚，句尾帶著意味深長的笑意。既像在責怪雪雁，又能讓聽者感受到她真正諷刺的是旁邊的賈寶玉。\n\n[57.5s:60.0s] 全場短暫安靜。賈寶玉略顯尷尬地輕輕吸氣，薛寶釵發出一聲克制的淺笑。炭火微響，古琴餘音自然消散。\n\n要求：四位人物保持獨立且高度一致的聲線、年齡感、語言習慣及情緒特徵。精確遵循時間軸與說話者分配，完整保留指定台詞。人物接話自然，呼吸、停頓、輕笑與冷笑符合真實表演邏輯。情緒變化細膩，具有言外之意。人聲清楚居前，環境聲具有真實空間定位，背景音樂克制。全程無旁白、無播音腔、無額外台詞、無角色串音，60秒準確結束。"
     }
   ]
 }
