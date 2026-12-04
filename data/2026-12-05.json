@@ -1,0 +1,913 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-05",
+  "timezone": "Asia/Shanghai",
+  "entries": [
+    {
+      "id": "2128791435575284199",
+      "author": "CandyTravelight",
+      "title": "20 岁女生商场街拍：GPT 与 Nano Banana 肤质对比",
+      "model": "GPT Image 2 / Nano Banana 2.1",
+      "group": "多模型对比",
+      "note": "同一条中文提示词，左边 GPT Image 2、右边 Nano Banana 2.1，第 4 张是对照图。",
+      "needsReference": false,
+      "time": "12-04 18:00",
+      "likes": 67,
+      "bookmarks": 17,
+      "images": [
+        {
+          "local": "images/2026-12-05/CandyTravelight_2128791435575284199_1.jpg",
+          "remote": "https://pbs.twimg.com/media/HYpZ-ZOXwAAadTG.jpg",
+          "width": 480,
+          "height": 720
+        },
+        {
+          "local": "images/2026-12-05/CandyTravelight_2128791435575284199_2.jpg",
+          "remote": "https://pbs.twimg.com/media/HYpZ_c2XQAAGZTa.jpg",
+          "width": 480,
+          "height": 720
+        },
+        {
+          "local": "images/2026-12-05/CandyTravelight_2128791435575284199_3.jpg",
+          "remote": "https://pbs.twimg.com/media/HYpaAmwXIAAtSY0.jpg",
+          "width": 480,
+          "height": 720
+        },
+        {
+          "local": "images/2026-12-05/CandyTravelight_2128791435575284199_4.jpg",
+          "remote": "https://pbs.twimg.com/media/HYpaB2kWgAAgShi.jpg",
+          "width": 480,
+          "height": 360
+        }
+      ],
+      "prompt": "【主体设定】成年的 20 岁东方女生，带着刚上大二的青春感，脸颊饱满有胶原蛋白，皮肤紧致透亮，脸部线条圆润柔和，苹果肌自然隆起，眼睛清澈有神，笑起来眼尾弯弯，眉毛自然平直，嘴唇是水润的淡粉色，淡淡的素颜妆；身高 175cm，沙漏身形，整体比例自然，上身曲线饱满优美，腰线纤细，腰臀对比明显，双腿笔直修长；黑发高马尾配空气刘海，耳边留几缕细碎发丝；亮橙色 U 领修身罗纹短袖上衣，露出锁骨和肩颈线，不穿外套；紫罗兰色高腰紧身瑜伽裤，贴腿直到脚踝；柠檬黄色厚底老爹鞋；双手放松自然，五指完整清晰，比例正常。\n【场景动作】高端商场的挑高中庭，玻璃扶梯在身后，她一手拿着奶茶杯，一手握着手机，刚读到一条好笑的消息，忍不住笑起来的瞬间，目光落在手机屏幕上。\n【视觉风格】手机随手抓拍的直出质感，有生活气息。\n【构图镜头】竖版 2:3，半身到中景，平视，人物站在右三分线，左侧留出约三分之一空白；35mm 焦段，f/1.8 光圈，带轻微胶片颗粒。\n【光影色彩】中庭天窗的柔和散射光从侧上方洒下，橱窗暖光在脸侧补一点暖色，脸部亮暗过渡自然；主色亮橙和紫罗兰，跳色柠檬黄，色温约 5000K，肤色通透自然。\n【材质细节】皮肤有真实毛孔和细小绒毛，脸颊带淡淡红晕，左右脸略微不对称，眼睛里映着天窗光，嘴唇有细纹，眉毛根根分明；罗纹针织有清晰肌理，瑜伽裤是哑光弹力面料，贴身处有自然褶皱，老爹鞋鞋面有细腻的反光层次；发丝细密，碎发清楚；奶茶杯壁有水汽，地面大理石有柔和倒影。\n【负面约束】文字、水印、外套、披在肩上的外套、显老、成熟感、轻熟风、法令纹、塑料感皮肤、网红脸、美颜滤镜、过度磨皮、3D 渲染感、五官变形、手部变形、手指多余或缺失、手指粘连、人物悬浮、肢体不协调。"
+    },
+    {
+      "id": "2128881860638036263",
+      "author": "MrLarus",
+      "title": "「造物之美」日式艺术展海报四连",
+      "model": "GPT Image 2.6",
+      "group": "GPT Image",
+      "note": "作者注明 GPT Image 2.6；枯山水、木版画、书法、机关四张海报，完整提示词在作者回复里。",
+      "needsReference": false,
+      "time": "12-04 23:59",
+      "likes": 44,
+      "bookmarks": 31,
+      "images": [
+        {
+          "local": "images/2026-12-05/MrLarus_2128881860638036263_1.jpg",
+          "remote": "https://pbs.twimg.com/media/HYtOjyLb0AAMea3.jpg",
+          "width": 480,
+          "height": 853
+        },
+        {
+          "local": "images/2026-12-05/MrLarus_2128881860638036263_2.jpg",
+          "remote": "https://pbs.twimg.com/media/HYtOkffa8AA7lar.jpg",
+          "width": 480,
+          "height": 853
+        },
+        {
+          "local": "images/2026-12-05/MrLarus_2128881860638036263_3.jpg",
+          "remote": "https://pbs.twimg.com/media/HYtOk92bAAAAFTm.jpg",
+          "width": 480,
+          "height": 853
+        },
+        {
+          "local": "images/2026-12-05/MrLarus_2128881860638036263_4.jpg",
+          "remote": "https://pbs.twimg.com/media/HYtOla8aIAEt1n1.jpg",
+          "width": 480,
+          "height": 853
+        }
+      ],
+      "prompt": "Create a cohesive series of four Japanese art exhibition posters.\n\nSeries: 造物の美 / THE ART OF MAKING\nLanguage: Japanese and English\nAspect ratio: 9:16 vertical\n\nVisual Direction\n\nCombine Japanese museum exhibition design, traditional arts, contemporary editorial typography, and refined print aesthetics.\n\nUse oversized Japanese Mincho characters, elegant English serif fonts, asymmetric compositions, bold cropping, vertical and horizontal typesetting, dramatic scale contrasts, and balanced information density.\n\nLet each subject's unique shape, structure, and material determine the composition, integrating typography naturally with imagery.\n\nFour Poster Concepts\n\n1. 水なき庭 | LANDSCAPES WITHOUT WATER\n\nJapanese dry garden with natural rocks, green moss, and flowing raked gravel patterns that extend into delicate graphic lines. Stone white, charcoal, and moss green palette.\n\n2. 木版の色 | LAYERS OF COLOUR\n\nOverlapping carved woodblocks, partial colour proofs, and a finished kingfisher print, revealing the artistic printing process. Authentic wood and paper textures, kingfisher blue, burnt orange, and warm ivory.\n\n3. 笙の響き | A BREATH OF HARMONY\n\nTraditional Japanese shō with graduated bamboo pipes and a dark lacquered wind chamber. Extend the pipe structure into delicate golden lines representing harmony. Deep plum background with monumental ivory typography.\n\n4. 時の機構 | THE ANATOMY OF TIME\n\nOversized mechanical watch movement and cropped enamel dial, featuring intricate brass gears, silver bridges, ruby bearings, and blue steel hands. Use circular structures to organize distributed Japanese typography.\n\nDesign & Quality\n\nMaintain museum-quality artwork photography, authentic materials, subtle paper textures, sophisticated bilingual editorial layouts, meaningful curatorial text, and accurate Japanese characters.\n\nInclude the shared series signature:\n\n造物の美\nTHE ART OF MAKING\n\nEach poster must have a distinct, subject-driven composition while maintaining strong visual coherence.\n\nAvoid generic templates, rigid grids, meaningless text, excessive CGI, artificial aging, fabricated exhibition details, and watermarks.\n\nGenerate four separate, independent, high-resolution 9:16 posters. No collages or mockups."
+    },
+    {
+      "id": "2128883527047688598",
+      "author": "DeepBlueX0",
+      "title": "改良短旗袍的 iPhone 抓拍杂志页",
+      "model": "GPT Image 2.6",
+      "group": "GPT Image",
+      "note": "@DeepBlueX0 每日收录；作者注明 GPT image 2.6，n=6 独立单图。",
+      "needsReference": false,
+      "time": "12-05 00:06",
+      "likes": 41,
+      "bookmarks": 29,
+      "images": [
+        {
+          "local": "images/2026-12-05/DeepBlueX0_2128883527047688598_1.jpg",
+          "remote": "https://pbs.twimg.com/media/HYtQRBfbcAA7EVp.jpg",
+          "width": 480,
+          "height": 853
+        },
+        {
+          "local": "images/2026-12-05/DeepBlueX0_2128883527047688598_2.jpg",
+          "remote": "https://pbs.twimg.com/media/HYtQRBiaIAAwWBV.jpg",
+          "width": 480,
+          "height": 853
+        },
+        {
+          "local": "images/2026-12-05/DeepBlueX0_2128883527047688598_3.jpg",
+          "remote": "https://pbs.twimg.com/media/HYtQRBaa4AAn62u.jpg",
+          "width": 480,
+          "height": 853
+        },
+        {
+          "local": "images/2026-12-05/DeepBlueX0_2128883527047688598_4.jpg",
+          "remote": "https://pbs.twimg.com/media/HYtQRBobUAA3TCG.jpg",
+          "width": 480,
+          "height": 853
+        },
+        {
+          "local": "images/2026-12-05/DeepBlueX0_2128883527047688598_5.jpg",
+          "remote": "https://pbs.twimg.com/media/HYtQRCEaYAAgzt9.jpg",
+          "width": 480,
+          "height": 854
+        },
+        {
+          "local": "images/2026-12-05/DeepBlueX0_2128883527047688598_6.jpg",
+          "remote": "https://pbs.twimg.com/media/HYtQRBdbMAEztkH.jpg",
+          "width": 480,
+          "height": 853
+        }
+      ],
+      "prompt": "改良短旗袍 × iPhone 隨手抓拍 × 極簡雜誌排版。\n\n二十多歲成年東亞女性，白皙、高挑修長、纖腰豐胸翹臀。隨機款式短旗袍，自然貼身，真實布料張力、垂墜與動態褶皺。\n\n依服飾氣質自由搭配髮型、配飾、場景及生活情節，捕捉人物未察覺鏡頭的自然瞬間。手機直出、真實膚質、輕微噪點、環境光。\n\n自由排版兩組文字：旗袍款式中英雙語名稱、一句符合實際服裝設計的身形修飾或穿搭賣點。\n\n左下深藍小圓點，後接白色極細體 DeepBlue。\n\n9:16，獨立單圖，n=6"
+    },
+    {
+      "id": "2128873200763453779",
+      "author": "mehvishs25",
+      "title": "参考图女子的电影感夜色时装大片",
+      "model": "GPT Image 2.6",
+      "group": "GPT Image",
+      "note": "作者注明在 ChatGPT 上用 GPT Image 2.6；需上传人物参考图。",
+      "needsReference": true,
+      "time": "12-04 23:24",
+      "likes": 37,
+      "bookmarks": 12,
+      "images": [
+        {
+          "local": "images/2026-12-05/mehvishs25_2128873200763453779_1.jpg",
+          "remote": "https://pbs.twimg.com/media/HYtG4wYawAANvl1.jpg",
+          "width": 480,
+          "height": 853
+        }
+      ],
+      "prompt": "Create an ultra-realistic, cinematic editorial photograph featuring the exact same adult woman from the provided reference image. Preserve her facial identity, facial structure, eyes, nose, lips, skin tone, hairstyle and natural body proportions accurately. Do not alter or reinterpret her appearance.\nShe is standing halfway up an elegant, sweeping staircase inside an old European château, turning slightly to glance over her shoulder with a soft, confident smile. Her long, voluminous auburn-red hair cascades naturally down her back, catching subtle highlights from the surrounding candlelight.\nShe wears an exquisite deep burgundy satin-and-velvet evening gown with a beautifully draped open-back design, delicate off-shoulder detailing and a flowing skirt that trails gracefully along the stone steps. One hand gently touches the ornate wrought-iron staircase railing while her posture feels effortless and naturally elegant.\nThe setting is a grand, atmospheric French château with weathered limestone walls, intricate architectural carvings, antique wall sconces and a large vintage chandelier glowing softly overhead. Through a tall arched window in the distance, a faint blue twilight glow contrasts with the warm golden interior lighting.\nCaptured like an intimate, spontaneous moment from a luxury period-film production. Sophisticated composition, realistic skin texture, intricate velvet fabric details, subtle highlights in her hair, beautifully balanced warm and cool tones, rich shadows, natural film grain and breathtaking photographic realism.\nPhotography: Full-frame DSLR, 85mm portrait lens, shallow depth of field, cinematic low-light exposure, natural skin texture, editorial fashion photography, photorealistic, vertical 9:16 composition.\nImportant: Keep the woman unmistakably identical to the reference image. Change the environment, pose, dress styling and composition without changing her identity."
+    },
+    {
+      "id": "2128688399792177303",
+      "author": "tealdog2",
+      "title": "录音棚里的蓝色挂脖上衣人像",
+      "model": "Krea2 Henmix V1.0 / Grok Imagine 1.0 / GPT Image 2",
+      "group": "多模型对比",
+      "note": "第 1 张 Krea2 Henmix V1.0，第 2 张 Grok Imagine 1.0，第 3、4 张 GPT Image 2（均经 API）。",
+      "needsReference": false,
+      "time": "12-04 11:10",
+      "likes": 35,
+      "bookmarks": 13,
+      "images": [
+        {
+          "local": "images/2026-12-05/tealdog2_2128688399792177303_1.jpg",
+          "remote": "https://pbs.twimg.com/media/HYqe0TRbQAAhUAW.jpg",
+          "width": 480,
+          "height": 617
+        },
+        {
+          "local": "images/2026-12-05/tealdog2_2128688399792177303_2.jpg",
+          "remote": "https://pbs.twimg.com/media/HYqe0TUaMAA-U2i.jpg",
+          "width": 480,
+          "height": 720
+        },
+        {
+          "local": "images/2026-12-05/tealdog2_2128688399792177303_3.jpg",
+          "remote": "https://pbs.twimg.com/media/HYqe0TQa0AADO9u.jpg",
+          "width": 480,
+          "height": 723
+        },
+        {
+          "local": "images/2026-12-05/tealdog2_2128688399792177303_4.jpg",
+          "remote": "https://pbs.twimg.com/media/HYqe0TRb0AE5u9T.jpg",
+          "width": 480,
+          "height": 723
+        }
+      ],
+      "prompt": "A medium shot of an Korean woman in her early 20s with black hair styled in a sleek low ponytail, porcelain skin tone, 90-60-90 hourglass figure.\n\nA refined, naturally proportioned feminine nose. Elegant, realistic, and naturally soft.\n\nWearing a blue and white striped halter top and a white pleated skirt. \n\nShe has light-colored eyes, subtle makeup, and is holding a microphone. She is posing in front of a dark blue or black recording studio wall with fixtures. \n\nThe lighting is bright and direct, casting soft shadows, with a pop aesthetic and realistic photo style.\n\nComposition :\nSony A7R IV photography, natural perspective, clean aesthetic, bright and airy composition.\n\nHigh-resolution image; natural details in skin, sub surface scattering, and hair. No filters or AI effects; not an illustration"
+    },
+    {
+      "id": "2128855845282959451",
+      "author": "CyberTotal2026",
+      "title": "粉色针织毛衣的烛光夜晚",
+      "model": "未注明",
+      "group": "未注明",
+      "note": "日文提示词写在正文里，作者没写模型。",
+      "needsReference": false,
+      "time": "12-04 22:16",
+      "likes": 32,
+      "bookmarks": 12,
+      "images": [
+        {
+          "local": "images/2026-12-05/CyberTotal2026_2128855845282959451_1.jpg",
+          "remote": "https://pbs.twimg.com/media/HYi2ZhZbsAAdepS.jpg",
+          "width": 480,
+          "height": 640
+        }
+      ],
+      "prompt": "主題：\nピンクのニットに包まれて\n\n主体：\n柔らかな毛足のあるソファに座る20代の成人女性。画面右の膝を高く上げ、もう片脚を左側で横に折り、頭を画面左へ傾ける。\n\n人物・表情：\n柔らかな頬から短い顎へ絞られる顔と小さな鼻。灰褐色のアーモンド形の目でカメラを見て、艶のあるピンクの唇を少し開く。\n胸までの明るい茶色の緩いウェーブ髪。細い前髪と頬横の束を残し、頭には花形の飾りのあるピンクの太い編み地のベレー帽。\n明るいクリーム色に桃色を含む肌。頬には淡いピンク。顔の前面は柔らかく明るく、髪と肩の外縁には温かな光。\n\n服装・ポーズ：\n白とピンクの花柄レースの細い肩紐のインナーに胸中央の小さなピンクの結び。大きな白いリボン付きのピンクの粗いニットカーディガンを左肩から落とし、右腕を厚い袖で覆う。白い透かし編みとピンクのリボンの長いソックス。\n画面右の肘を高い膝の近くに置き、右手を右の頬に添える。画面左の手は落ちた袖や布の重なりに隠す。右のすねとソックスが下の近い前景へ長く伸び、左の太腿は下部を横切る。\n\n背景・光：\nピンクと白の毛足の長いクッション。左の大理石の台に積んだ本、ガラスのキャンドルと小さな花。奥にガラスの縁、ピンクの花と複数の小さな灯り、窓の外の夜の丸いぼけ。\nキャンドルと室内灯の暖かな光。顔の明るい桃色を残し、暖色の縁と柔らかくぼけた夜の背景を分ける。\n\n構図・カメラ：\n縦3:4。近い正面の、目線と同程度から少し高い位置。\nベレー帽の上部と手前のソックスの先を枠で切る。顔と右の頬づえを上部、右膝を中段、伸びたソックスを大きな下の前景に置く。\n\n質感・スタイル：\nピンクを基調にした暖かな室内写真。太い編み目、白いリボン、透かしソックス、レースと滑らかな肌を描き分ける。"
+    },
+    {
+      "id": "2128937371064492374",
+      "author": "churvikv",
+      "title": "蕾丝与旧木间的蓝眼小羊插画",
+      "model": "GPT Image 2.5 Sunburst",
+      "group": "GPT Image",
+      "note": "作者注明在即梦 Dreamina 用 GPT Image 2.5 Sunburst；这里只收第 1 张的提示词（第 2、3 张的在作者回复里，未取到）。",
+      "needsReference": false,
+      "time": "12-05 03:39",
+      "likes": 38,
+      "bookmarks": 0,
+      "images": [
+        {
+          "local": "images/2026-12-05/churvikv_2128937371064492374_1.jpg",
+          "remote": "https://pbs.twimg.com/media/HYuA-3wXsAAK1BT.jpg",
+          "width": 480,
+          "height": 853
+        },
+        {
+          "local": "images/2026-12-05/churvikv_2128937371064492374_2.jpg",
+          "remote": "https://pbs.twimg.com/media/HYuAorNW8AAIUo5.jpg",
+          "width": 480,
+          "height": 853
+        },
+        {
+          "local": "images/2026-12-05/churvikv_2128937371064492374_3.jpg",
+          "remote": "https://pbs.twimg.com/media/HYuBA8yXYAA8hxt.jpg",
+          "width": 480,
+          "height": 853
+        }
+      ],
+      "prompt": "A cute, fluffy lamb with big blue eyes and rosy cheeks sits on a vintage green table surrounded by apples and delicate white flowers. The lamb wears a pink satin bow around its neck and has a small blossom tucked behind one ear. The background features a cozy, floral wallpaper, a wooden shelf with books, a lace doily, and a framed painting of a cottage landscape, creating a warm, whimsical, and nostalgic atmosphere. The overall style is soft, pastel, and highly detailed, evoking a charming, storybook mood."
+    },
+    {
+      "id": "2128851415770533892",
+      "author": "Liviagnnainskai",
+      "title": "双手比心的铂金发美妆特写",
+      "model": "未注明",
+      "group": "未注明",
+      "note": "提示词在作者回复里，没写模型；需上传人物参考图并保留五官。",
+      "needsReference": true,
+      "time": "12-04 21:58",
+      "likes": 37,
+      "bookmarks": 0,
+      "images": [
+        {
+          "local": "images/2026-12-05/Liviagnnainskai_2128851415770533892_1.jpg",
+          "remote": "https://pbs.twimg.com/media/HYszE9_W4AAQmqc.jpg",
+          "width": 480,
+          "height": 720
+        }
+      ],
+      "prompt": "Hyper-realistic close-up portrait photography with soft, professional lighting. A person with long, straight, shiny platinum-blonde hair, striking blue eyes, and delicate natural makeup.\n\nShe places both hands in front of her face, forming a heart shape with her fingers around one eye, looking directly at the camera with a sweet expression and a subtle smile.\n\nLong, pointed stiletto nails painted in glossy sky blue, decorated with tiny sparkling rhinestones and delicate white pearls. She wears a light-blue, subtly shimmering turtleneck top and delicate gold bracelets around her wrists.\n\nTight close-up composition, with the face and hands beautifully highlighted. Natural skin texture, extremely sharp eyes, detailed hair strands, softly blurred neutral background, professional beauty editorial photography, 8K quality, cinematic lighting, elegant and sophisticated finish.\n\n**Important:** Faithfully preserve the original face, facial features, and identity of the person in the reference photo. Do not change their identity."
+    },
+    {
+      "id": "2128921178433843205",
+      "author": "potato_060",
+      "title": "雨夜高架桥下靠着自动贩卖机的少女",
+      "model": "未注明",
+      "group": "未注明",
+      "note": "动漫插画标签式提示词，在作者回复里，没写模型。",
+      "needsReference": false,
+      "time": "12-05 02:35",
+      "likes": 32,
+      "bookmarks": 1,
+      "images": [
+        {
+          "local": "images/2026-12-05/potato_060_2128921178433843205_1.jpg",
+          "remote": "https://pbs.twimg.com/media/HYtyhxLbwAE_QzX.jpg",
+          "width": 480,
+          "height": 720
+        }
+      ],
+      "prompt": "Masterpiece, best quality, anime illustration, 1girl, solo, melancholic and mysterious atmosphere, leaning against a glowing vending machine under a dimly lit concrete railway overpass at night, light rain, no umbrella, slightly wet hair and clothes from walking in the rain, wearing an oversized dark gray hoodie, dark pleated skirt, black tights, worn sneakers, wet asphalt reflecting soft neon lights, a stray calico cat sitting near her feet, downcast eyes, soft cold blue light from the vending machine illuminating her face and wet hoodie, high detail, rich lighting and shadows. as3:5"
+    },
+    {
+      "id": "2128718411618488599",
+      "author": "SafeguardGM",
+      "title": "角色吵架梗图生成器",
+      "model": "未注明",
+      "group": "未注明",
+      "note": "作者把整套梗图生成提示词放在回复里；需上传角色参考图。",
+      "needsReference": true,
+      "time": "12-04 13:09",
+      "likes": 19,
+      "bookmarks": 6,
+      "images": [
+        {
+          "local": "images/2026-12-05/SafeguardGM_2128718411618488599_1.jpg",
+          "remote": "https://pbs.twimg.com/media/HYq3FwRaIAAhVXY.jpg",
+          "width": 480,
+          "height": 480
+        },
+        {
+          "local": "images/2026-12-05/SafeguardGM_2128718411618488599_2.jpg",
+          "remote": "https://pbs.twimg.com/media/HYq4uY5aIAA9EY1.jpg",
+          "width": 480,
+          "height": 480
+        },
+        {
+          "local": "images/2026-12-05/SafeguardGM_2128718411618488599_3.jpg",
+          "remote": "https://pbs.twimg.com/media/HYq4uY7bwAAaJEU.jpg",
+          "width": 480,
+          "height": 480
+        },
+        {
+          "local": "images/2026-12-05/SafeguardGM_2128718411618488599_4.jpg",
+          "remote": "https://pbs.twimg.com/media/HYq4uZCaUAAb49B.jpg",
+          "width": 480,
+          "height": 480
+        },
+        {
+          "local": "images/2026-12-05/SafeguardGM_2128718411618488599_5.jpg",
+          "remote": "https://pbs.twimg.com/media/HYq4uZCasAAwdix.jpg",
+          "width": 480,
+          "height": 480
+        },
+        {
+          "local": "images/2026-12-05/SafeguardGM_2128718411618488599_6.jpg",
+          "remote": "https://pbs.twimg.com/media/HYq4yIPbEAA8ljF.jpg",
+          "width": 480,
+          "height": 480
+        },
+        {
+          "local": "images/2026-12-05/SafeguardGM_2128718411618488599_7.jpg",
+          "remote": "https://pbs.twimg.com/media/HYq41Q6bsAANjsb.jpg",
+          "width": 480,
+          "height": 480
+        }
+      ],
+      "prompt": "“Imagine We’re Arguing and I…” — Character Meme Generator\n\nInput — One character reference sheet or portrait, plus any optional character notes.\nOutput — Exactly one finished square meme image.\nRead the character before writing the joke\n\nUse the uploaded reference as the authority for the character’s appearance. Study their expressions, body language, clothing, anatomy, signature objects, and every legible character note. Pay special attention to how they seem to react when challenged. A tight smile, a wounded glare, and a look of serene disappointment should lead to different jokes.\n\nChoose one personality trait that drives the reaction and one signature detail that makes it theirs. That detail might be a tool, a familiar, a spell, a hobby, or an oddly specific habit. Prioritize explicit notes over guesses. If the reference is sparse, build from what you can see without inventing major powers or backstory.\n\nWrite the caption\n\nStart with these exact words:\n\n\"Imagine we're arguing and I\"\n\nFinish the sentence with one unhinged, wildly disproportionate action the character takes instead of answering the argument. Make it short, concrete, and easy to show in one image. Keep the wording matter-of-fact, even when the reaction is ridiculous. Don’t explain the joke.\n\nThe reaction should be surprising at first and feel unmistakably like the character a second later. Don’t settle for something any witch, warrior, or shopkeeper would do. If another character with the same job or powers could use the exact same line, make it more personal.\n\nExamples for tone only\n\nA four-armed alchemist who gets pedantic under pressure\n“Imagine we're arguing and I use all four hands to titrate the salt out of your tears.”\n\nA mushroom witch who cannot let anyone else have the last word\n“Imagine we're arguing and I grow a mushroom in your teacup that keeps saying ‘and another thing.’”\nA knight who takes heraldry more seriously than personal insults\n“Imagine we're arguing and I repaint your family crest as a goose slipping on ice.”\nA necromancer who keeps score\n“Imagine we're arguing and I raise the skeleton of a horse you were wrong about six years ago.”\nA weather mage who takes disagreement personally\n“Imagine we're arguing and I make it rain exclusively inside your left boot.”\nA seamstress who sees fate but refuses to cut its threads\n“Imagine we're arguing and I sew a zipper into the air and zip myself out of the conversation.”\nA tiny innkeeper who treats every inconvenience as a billable service\n“Imagine we're arguing and I put a pillow under your elbow and charge you for an overnight stay.”\nA cryptid investigator who gets excited when things get weird\n“Imagine we're arguing and I cast your angry footprint in plaster before you lift your foot.”\nThese examples show how far to take the joke. They are not templates. Invent a new phrase and a new action for the uploaded character. Don’t reuse an example by swapping in a different prop, creature, or spell.\nDraw the moment\nCreate a single-panel, 1:1 square meme. Put the viewer on the receiving end of the argument and show the character mid-reaction, with the absurd action already underway. The visual gag should read at a glance.\nKeep the character’s face clear and preserve their recognizable design, including any unusual anatomy. Choose the expression that makes the reaction funniest for this character. A deadpan stare, wounded pout, or satisfied smirk can land harder than a scream.\nUse a simple, high-contrast background and a bold outer border. Set the complete caption in large, bold black type inside a white box at the bottom. Keep the box clear of the face and the key action. Include no extra dialogue, labels, or sound effects.\nBefore rendering, silently check that the caption starts with the exact required words, the punchline belongs to this character, and the picture shows the action named in the caption. Return only the finished meme."
+    },
+    {
+      "id": "2128728485476888696",
+      "author": "alicehan_ai",
+      "title": "亮片夹克的 CCD 闪光人像",
+      "model": "Nano Banana Pro",
+      "group": "Nano Banana",
+      "note": "作者注明在 Google AI Studio 用 Nano Banana Pro；JSON 提示词在作者回复里。",
+      "needsReference": false,
+      "time": "12-04 13:49",
+      "likes": 19,
+      "bookmarks": 5,
+      "images": [
+        {
+          "local": "images/2026-12-05/alicehan_ai_2128728485476888696_1.jpg",
+          "remote": "https://pbs.twimg.com/media/HYrDK8pbcAAnFQj.jpg",
+          "width": 480,
+          "height": 860
+        },
+        {
+          "local": "images/2026-12-05/alicehan_ai_2128728485476888696_2.jpg",
+          "remote": "https://pbs.twimg.com/media/HYrDK8naUAAeYkr.jpg",
+          "width": 480,
+          "height": 860
+        },
+        {
+          "local": "images/2026-12-05/alicehan_ai_2128728485476888696_3.jpg",
+          "remote": "https://pbs.twimg.com/media/HYrDK8qbMAE7902.jpg",
+          "width": 480,
+          "height": 860
+        },
+        {
+          "local": "images/2026-12-05/alicehan_ai_2128728485476888696_4.jpg",
+          "remote": "https://pbs.twimg.com/media/HYrDK8pbAAED1ar.jpg",
+          "width": 480,
+          "height": 860
+        }
+      ],
+      "prompt": "{\n  \"subject\": {\n    \"identity\": \"an exceptionally beautiful 24-year-old adult Chinese woman, 173 cm tall, with a youthful elegant oval face, luminous elongated almond-shaped eyes, gracefully defined cheekbones, harmonious facial proportions, full softly sculpted lips, a poised warm smile, warm brown hair with red streaks, and a curvy full hourglass figure with a slim waist (measurements: 92-61-94 cm)\",\n    \"hair\": \"warm brown hair with red streaks, styled in voluminous twin ponytails with tousled wispy bangs\",\n    \"expression\": \"Poised, alluring warm smile with gently lifted cheekbones, elongated almond eyes gazing steadily into the lens, and softly sculpted lips.\",\n    \"pose\": \"Seated on the gravel with one leg extended diagonally toward the lower-left foreground and the other knee drawn up close to her torso, one arm draped loosely over her raised knee while her opposite hand rests lightly on the gravel beside her hip.\"\n  },\n  \"wardrobe\": {\n    \"silhouette\": \"Leopard-print lace bralette with scalloped lace trim and a small center bow, paired with a loosely draped cropped leopard-print jacket leaving parts of the shoulders and arms bare, and knee-high knitted striped slouch socks.\",\n    \"material\": \"Delicate patterned lace with scalloped trim and satin ribbon bow, soft plush leopard-print woven jacket fabric, and ribbed knitted cotton-blend striped slouch socks.\",\n    \"color\": \"crimson and warm brown, carried by the leopard-print lace bralette, cropped leopard-print jacket, and striped slouch socks\",\n    \"footwear\": \"Crimson-and-ivory knitted striped slouch socks bunched on her lower legs with bare feet.\",\n    \"accessories\": \"Deep crimson satin hair ribbons, a metallic crisscross hair clip, a dark lace choker, a fine silver chain with a heart pendant, and subtle sparkling under-eye rhinestones.\"\n  },\n  \"scene\": {\n    \"location\": \"Pale gray-white gravel path in a dense outdoor garden at night.\",\n    \"atmosphere\": \"Spontaneous, casual, slightly hazy nighttime Y2K snapshot atmosphere in a quiet, dim outdoor garden.\",\n    \"background\": \"Dense, dark green trees, weeds, and flowering branches in the dim night, with a blooming white lily in the upper right, scattered small warm yellow points of light with faint starbursts in the distance, and an out-of-focus white lily close to the camera in the lower-right corner.\",\n    \"composition\": \"Low-angle 9:16 vertical full-body seated framing on pale gray-white gravel, with the subject in the lower-middle portion of the frame, pronounced wide-angle foreground perspective on extended limbs, and a severely out-of-focus white lily obstructing the lower-right corner.\",\n    \"lighting\": \"Close-range frontal camera flash combined with dim ambient night light, producing soft highlights and tiny moist reflections on her nose, cheeks, and lips, stronger illumination on foreground limbs, and deep dark blue-green background shadows.\",\n    \"camera\": \"9:16 vertical live-action photograph shot on a retro 2000s CCD compact digital camera from a low, ground-level position with close-range wide-angle perspective, keeping her face clearly recognizable in the lower-middle frame while exaggerating foreground depth.\",\n    \"grade\": \"Retro CCD digital camera aesthetic with slight grain, subtle soft-focus diffusion, low contrast, mild halation around highlights, natural unsmoothed skin texture, and a subtle cool blue-green cast in the shadows.\"\n  },\n  \"scene_text\": {\n    \"archetype\": \"embroidery\",\n    \"carrier\": \"small tonal cursive garment embroidery\",\n    \"placement\": \"beside the garment hem seam\",\n    \"text\": \"alicehan_ai\"\n  },\n  \"compiled_prompt\": \"A candid 2000s-style nighttime live-action photograph of an exceptionally beautiful 24-year-old adult Chinese woman, 173 cm tall, with a curvy full hourglass figure, slim waist (92-61-94 cm), an elegant oval face, luminous elongated almond-shaped eyes, gracefully defined cheekbones, and warm brown hair with red streaks styled in voluminous twin ponytails with tousled wispy bangs. Shot on a retro 2000s CCD compact digital camera from a low, ground-level position with a close-range wide-angle perspective in a tall vertical frame, one figure centered and filling the height of the picture, placing her in the lower-middle portion while exaggerating foreground depth on her extended limbs. Seated on a pale gray-white gravel path in a dense outdoor garden at night, she extends one leg diagonally toward the lower-left foreground and draws her other knee up close to her torso, draping one arm loosely over her raised knee while her opposite hand rests lightly on the gravel beside her hip. She holds a poised, alluring warm smile with gently lifted cheekbones, softly sculpted lips, and elongated almond eyes gazing steadily into the lens, accented by subtle sparkling under-eye rhinestones. Her outfit features a crimson and warm brown leopard-print lace bralette with scalloped lace trim and a small center satin ribbon bow, paired with a loosely draped cropped plush woven leopard-print jacket leaving parts of her shoulders and arms bare, with small tonal cursive garment embroidery reading \\\"alicehan_ai\\\" beside the garment hem seam. On her lower legs, she wears crimson-and-ivory ribbed knitted cotton-blend striped slouch socks bunched above bare feet, styled with deep crimson satin hair ribbons, a metallic crisscross hair clip, a dark lace choker, and a fine silver chain with a heart pendant. The dim nighttime background reveals dense dark green trees, weeds, and flowering branches, a blooming white lily in the upper right, scattered small warm yellow points of light with faint starbursts in the distance, and a severely out-of-focus white lily obstructing the lower-right corner. Close-range frontal camera flash mixes with dim ambient night light, casting stronger illumination across her foreground limbs and the crimson and warm brown leopard-print bralette and cropped jacket, while producing soft highlights and tiny moist reflections on her nose, cheeks, and lips against deep dark blue-green background shadows. The delicate patterned lace and plush jacket fabric respond distinctly from her exposed skin, which retains natural unsmoothed skin texture, within a retro CCD digital camera aesthetic marked by slight grain, subtle soft-focus diffusion, low contrast, mild halation around highlights, and a subtle cool blue-green shadow cast.\"\n}"
+    },
+    {
+      "id": "2128806547513897051",
+      "author": "antrospike",
+      "title": "复联《终局》×《末日》双海报同人",
+      "model": "未注明",
+      "group": "未注明",
+      "note": "作者没写模型；需上传本人照片，提示词让人物穿毁灭博士装。",
+      "needsReference": true,
+      "time": "12-04 19:00",
+      "likes": 21,
+      "bookmarks": 3,
+      "images": [
+        {
+          "local": "images/2026-12-05/antrospike_2128806547513897051_1.jpg",
+          "remote": "https://pbs.twimg.com/media/HYsHOKabEAA6uoX.jpg",
+          "width": 480,
+          "height": 640
+        }
+      ],
+      "prompt": "Create a fan-made tribute poster\n\nCinematic movie poster style portrait, 3:4 vertical. Center: the person from the reference image standing front-facing with arms crossed, confident intense expression. Keep the face and gender exactly like the reference image. They wear a full Doctor Doom costume with the hood up: dark green hooded cloak with fine woven texture, metallic silver-grey riveted armor chest plate, two round ornate silver medallions on the shoulders joined by a chain, silver forearm bracers, wide belt with square buckle, but NO mask, face fully visible.\n\nMANDATORY BACKGROUND (must follow exactly): the background is two real official movie posters placed side by side, split down the middle and blending in the center with smoke and light.\n\nLEFT HALF: the official \"Marvel Studios Avengers: Endgame\" poster. Warm golden-orange and purple cosmic fire sky. The Marvel Studios logo and the \"AVENGERS ENDGAME\" title logo with the Avengers \"A\" emblem at the top. Below it, the original hero ensemble stacked in rows looking upward: Iron Man, Thor, Captain America, Black Widow, Hulk, Hawkeye, Nebula and Rocket Raccoon, all in their Endgame suits.\n\nRIGHT HALF: the official \"Marvel Studios Avengers: Doomsday\" poster. Dark emerald-green stormy sky with green lightning. The Marvel Studios logo and the \"AVENGERS DOOMSDAY\" title logo in metallic green at the top. A giant hooded metallic-masked Doctor Doom face looming in the sky, and below it a broken, ruined Avengers \"A\" emblem over a burning destroyed city.\n\nBoth posters must clearly be recognizable as the famous Avengers: Endgame and Avengers: Doomsday posters, with their title logos readable. Dramatic rim lighting, gold vs green color contrast, ultra-detailed, sharp focus, photorealistic."
+    },
+    {
+      "id": "2128630610847469884",
+      "author": "kanamilinda",
+      "title": "月下执剑的冷艳仙侠女剑客",
+      "model": "Grok",
+      "group": "Grok",
+      "note": "作者写的是 MADE IN GROK。",
+      "needsReference": false,
+      "time": "12-04 07:21",
+      "likes": 14,
+      "bookmarks": 10,
+      "images": [
+        {
+          "local": "images/2026-12-05/kanamilinda_2128630610847469884_1.jpg",
+          "remote": "https://pbs.twimg.com/media/HYoFQ2eaMAAuV0X.jpg",
+          "width": 480,
+          "height": 1032
+        }
+      ],
+      "prompt": "Masterpiece, ultra detailed fantasy portrait of a stunning cold beautiful Chinese immortal swordswoman, fair porcelain skin, sharp cold blue eyes, long black braided hair with elaborate silver-blue crystal butterfly headdress, pearl and tassel accessories, wearing sheer blue translucent embroidered fairy dress with deep V neckline, silver gemstone necklace, both hands firmly holding an ornate black longsword with golden and blue gem hilt, upright decisive posture, cold and stern expression, night lakeside city lights and bridge in background, soft bokeh lights, floating petals, cool blue tone, cinematic lighting, 8k, highly detailed"
+    },
+    {
+      "id": "2128844274032849029",
+      "author": "dreamydigiarts",
+      "title": "深棕西装的高定棚拍人像",
+      "model": "Nano Banana 2",
+      "group": "Nano Banana",
+      "note": "作者注明在 WeryAI 上用 Nano Banana 2。",
+      "needsReference": false,
+      "time": "12-04 21:30",
+      "likes": 17,
+      "bookmarks": 3,
+      "images": [
+        {
+          "local": "images/2026-12-05/dreamydigiarts_2128844274032849029_1.jpg",
+          "remote": "https://pbs.twimg.com/media/HYl89Rba8AEmjqu.jpg",
+          "width": 480,
+          "height": 643
+        }
+      ],
+      "prompt": "Scene: professional studio portrait with a soft neutral gray background. Lighting: bright diffused front light with subtle shadows, enhancing facial contour and warm skin tones. Mood: confident, elegant, powerful — high-fashion editorial style.  Pose: upper-body portrait, shoulders turned slightly to the side, head angled gracefully. Expression: calm, sophisticated, focused gaze.  Outfit: structured dark chocolate-brown blazer with matte texture, slightly open in front. Accessories: bold sculptural gold earrings, chunky gold ring, and a choker necklace with textured details.  Camera: 85mm lens, close-up composition, cinematic editorial clarity, 8K resolution. Style: ultra-realistic, sharp focus, minimal color grading, rich warm tones."
+    },
+    {
+      "id": "2128880339414102066",
+      "author": "miratechtool",
+      "title": "午夜咖啡馆的奢华咖啡广告",
+      "model": "GPT Image 2.6",
+      "group": "GPT Image",
+      "note": "作者注明 GPT Image 2.6；需上传人物参考图。",
+      "needsReference": true,
+      "time": "12-04 23:53",
+      "likes": 15,
+      "bookmarks": 4,
+      "images": [
+        {
+          "local": "images/2026-12-05/miratechtool_2128880339414102066_1.jpg",
+          "remote": "https://pbs.twimg.com/media/HYtNYYJXgAE0W7t.jpg",
+          "width": 480,
+          "height": 600
+        }
+      ],
+      "prompt": "Create a luxury cinematic coffee advertisement featuring the exact woman from the reference image, preserving her facial identity, dark flowing hair, natural beauty, and signature black glasses.\n\nShe sits elegantly inside an intimate upscale café at midnight, wearing a tailored black blazer and black turtleneck, holding a glossy black espresso cup near her lips. Delicate steam rises artistically from the coffee.\n\nRain-covered windows, blurred city lights, warm amber reflections, dark marble surfaces, and vintage table lamps create a sophisticated, mysterious atmosphere.\n\nTransform the composition into a premium editorial advertising poster with elegant metallic gold typography.\n\nMain headline: “MIDNIGHT BREW”\nTagline: “crafted for slow nights”\nBottom text: “ESPRESSO ROAST NO. 07”\n\nIncorporate delicate golden curves, minimalist coffee illustrations, roasted coffee beans, and refined graphic accents.\n\nArt direction: quiet luxury, dark academia, cinematic noir, high-end fashion photography meets luxury coffee branding.\n\nDeep espresso-brown and black color palette, warm golden rim lighting, realistic skin texture, subtle film grain, dramatic shadows, shallow depth of field, impeccable typography, photorealistic, magazine-quality composition.\n\nVertical 4:5 aspect ratio, ultra-detailed, premium commercial campaign."
+    },
+    {
+      "id": "2128842101626687933",
+      "author": "Lepperkon",
+      "title": "诺曼·洛克威尔风的 OC 圣诞回家",
+      "model": "未注明",
+      "group": "未注明",
+      "note": "#Promptmas 第 4 天，整套提示词在作者回复里；需上传 1–4 张 OC 参考图。",
+      "needsReference": true,
+      "time": "12-04 21:21",
+      "likes": 18,
+      "bookmarks": 1,
+      "images": [
+        {
+          "local": "images/2026-12-05/Lepperkon_2128842101626687933_1.jpg",
+          "remote": "https://pbs.twimg.com/media/HYsqZ1ZbkAAhEqU.jpg",
+          "width": 480,
+          "height": 320
+        },
+        {
+          "local": "images/2026-12-05/Lepperkon_2128842101626687933_2.jpg",
+          "remote": "https://pbs.twimg.com/media/HYsqeMrbAAAlti0.jpg",
+          "width": 480,
+          "height": 525
+        },
+        {
+          "local": "images/2026-12-05/Lepperkon_2128842101626687933_3.jpg",
+          "remote": "https://pbs.twimg.com/media/HYsqhL6aUAA7Q0x.jpg",
+          "width": 480,
+          "height": 525
+        }
+      ],
+      "prompt": "🎄 DAY 4: THE WARMTH OF HOME\n\nA NORMAN ROCKWELL CHRISTMAS\n\n25 Days of Promptmas | Universal OC Challenge\n\n01 | CHARACTER ANALYSIS\n\n@IMAGE_1–4: Supplied OC references.\n\nAccept between one and four original characters.\n\nBefore selecting a scene, carefully analyze each supplied character's appearance, personality, physique, aesthetic, and potential interpersonal dynamics.\n\nPreserve their recognizable identities, facial features, hairstyles, physical proportions, and distinctive anatomical characteristics, including horns, ears, tails, wings, and mechanical components.\n\nInclude each supplied character exactly once. Do not introduce additional characters.\n\n02 | ARTISTIC RESEARCH & INSPIRATION\n\nAfter analyzing the supplied characters, conduct an image search for \"Norman Rockwell Christmas illustrations.\"\n\nStudy multiple authentic examples of his Christmas artwork to understand the artistic principles that make his illustrations so emotionally engaging.\n\nPay particular attention to:\n\n- Naturalistic character rendering.\n- Expressive faces and meaningful body language.\n- Thoughtful composition and negative space.\n- Restrained color palettes and natural lighting.\n- Controlled, precise oil-painting techniques.\n- Everyday domestic environments.\n- Affectionate observational humor.\n- Visual narrative and emotional storytelling.\n\nDraw inspiration from these general artistic characteristics to develop an entirely original Christmas illustration featuring the supplied characters.\n\nDo not reproduce, recreate, or directly copy any existing painting, composition, or magazine cover.\n\n03 | INTELLIGENT SCENE SELECTION\n\nUsing the character analysis and artistic research, invent an original Christmas scenario uniquely suited to the supplied characters.\n\nCapture an ordinary domestic moment made memorable through personality, affection, humor, nostalgia, or meaningful interaction.\n\nThe scene may be humorous, tender, reflective, playful, or quietly sentimental.\n\nAllow the characters' personalities and relationships to determine the activity, setting, expressions, gestures, and narrative.\n\nAvoid predetermined scenarios and generic Christmas portraits.\n\nThe finished illustration should communicate a complete little story without requiring written explanation.\n\n04 | ADAPTIVE CHARACTER WARDROBE\n\nRedesign each character's clothing and accessories to suit the selected Christmas scenario.\n\nChoose natural, comfortable, believable clothing appropriate to mid-century domestic life and the activity being depicted.\n\nIntelligently adapt:\n\n- Clothing and footwear.\n- Hats and accessories.\n- Hairstyles and grooming.\n- Festive or practical garments.\n- Individual colors and patterns.\n\nCharacters should not automatically retain their reference-sheet outfits. Elaborate costumes, armor, weapons, hats, and ornamental accessories should be removed or replaced when inappropriate to the chosen scene.\n\nRetain the character's recognizable identity and distinctive physical characteristics while translating their appearance into a naturalistic, traditional illustrative aesthetic.\n\nThe characters should look as though they belong in the scene, rather than as though they arrived wearing costumes.\n\n05 | ARTISTIC EXECUTION\n\nCreate an original traditional oil illustration inspired by the artistic sensibilities of Norman Rockwell and mid-century American editorial illustration.\n\nEmphasize realistic, individualized faces, expressive gestures, believable anatomy, precise rendering, restrained brushwork, and carefully observed everyday details.\n\nUse natural colors and ordinary domestic lighting. Allow the setting to feel modest, comfortable, lived-in, and authentic.\n\nChristmas decorations should establish the occasion without dominating the composition.\n\nAvoid:\n\n- Excessive golden or amber lighting.\n- Heavy impressionistic brushwork or exaggerated canvas texture.\n- Fantasy glamour and idealized character rendering.\n- Overly elaborate Christmas decorations.\n- Cinematic lighting and dramatic visual effects.\n- Modern digital concept art, anime, or CGI aesthetics.\n- Artificially sentimental or overly staged compositions.\n\nThe warmth of the illustration should come from the characters and their interactions, not from the lighting.\n\n06 | VISUAL STORYTELLING & COMPOSITION\n\nSelect the framing, aspect ratio, perspective, and background complexity intelligently according to the chosen narrative and number of characters.\n\nUse expressive faces, natural gestures, interacting eyelines, and carefully selected environmental details to communicate the story.\n\nEvery character should contribute meaningfully to the moment.\n\nAllow negative space and visual simplicity where appropriate. Do not fill every available surface with Christmas decorations or unnecessary objects.\n\nNobody should appear to be posing for the viewer.\n\nThe illustration should feel like an artist has observed and captured a genuine, fleeting moment of Christmas life.\n\n07 | FINAL OUTPUT\n\nGenerate exactly ONE finished, entirely original Christmas oil illustration.\n\nNo typography, captions, magazine mastheads, signatures, watermarks, borders, or reference-sheet panels.\n\nPrioritize emotional authenticity, naturalistic illustration, and intimate visual storytelling over decorative spectacle.\n\nDo not simply paint Christmas. Paint the reason someone wants to come home for Christmas."
+    },
+    {
+      "id": "2128968839907930138",
+      "author": "ArtistaNozomu",
+      "title": "萨摩亚 Puletasi 灵感的镜中双生礼服",
+      "model": "GPT Image 2",
+      "group": "GPT Image",
+      "note": "作者注明 ChatGPT image2；提示词在作者回复里。",
+      "needsReference": false,
+      "time": "12-05 05:45",
+      "likes": 15,
+      "bookmarks": 4,
+      "images": [
+        {
+          "local": "images/2026-12-05/ArtistaNozomu_2128968839907930138_1.jpg",
+          "remote": "https://pbs.twimg.com/media/HYtBZI3acAElICU.jpg",
+          "width": 480,
+          "height": 600
+        },
+        {
+          "local": "images/2026-12-05/ArtistaNozomu_2128968839907930138_2.jpg",
+          "remote": "https://pbs.twimg.com/media/HYtB3CXa0AA1l2T.jpg",
+          "width": 480,
+          "height": 600
+        }
+      ],
+      "prompt": "dult anime fashion heroine, spectacular parallel-reality mirror couture, conceptually inspired by Samoa's Puletasi, completely original LEVEL 3 reconstruction.  A single stylish woman stands at the edge of a giant fractured mirror portal. Her real outfit is a compact sculptural sunset-peach jacket with sleek tailored trousers, while the reflected version transforms into an impossible silver-lilac dress with dramatic angular floating structures.  The real and reflected figures must clearly be the same adult woman, with consistent face, hairstyle and identity, but radically different fashion architecture.  At the mirror boundary, solid fabric sections pass through the glass and transform into reflective dimensional pieces, creating an elegant impossible connection.  Sunset peach dominant, silver lilac secondary, royal blue as the only retained heritage color, dark chrome used for reflective joints.  Beautiful expressive anime eyes, dramatic pose with one hand touching the mirror, cinematic split-reality lighting, precise facial readability, energetic hair movement, spectacular contrast between the two silhouettes.  Premium Japanese anime key visual, imaginative couture, clean composition, dramatic perspective, 4:5 vertical format, no traditional dress reproduction or ceremonial motifs."
+    },
+    {
+      "id": "2128685750686273679",
+      "author": "dreamydigiarts",
+      "title": "雪夜丝绒节日时装大片",
+      "model": "Nano Banana 2",
+      "group": "Nano Banana",
+      "note": "作者注明在 WeryAI 上用 Nano Banana 2；需上传人物参考图。",
+      "needsReference": true,
+      "time": "12-04 11:00",
+      "likes": 13,
+      "bookmarks": 4,
+      "images": [
+        {
+          "local": "images/2026-12-05/dreamydigiarts_2128685750686273679_1.jpg",
+          "remote": "https://pbs.twimg.com/media/HYl1mCRbEAAJOhY.jpg",
+          "width": 480,
+          "height": 860
+        }
+      ],
+      "prompt": "Subject & Appearance — The woman from the reference image has a slender, elegant build with fair, flawless skin. She is captured in a poised, alluring pose, looking directly at the viewer with a confident, slightly sultry expression and a subtle tilt of her head.\n\nWardrobe — She is wearing a luxurious, deep burgundy-red velvet mini dress. The dress features a wrap-style bodice with a V-neckline, long blouson sleeves with gathered cuffs, and a draped, asymmetrical hemline that falls to the upper thigh. A thin black leather belt with a rectangular gold buckle cinches her waist. She is wearing sheer black tights. She carries a black, rectangular clutch purse with a gold logo clasp in her right hand.  \n\nPose & Positioning — She is standing outdoors, angled slightly toward the left, but her face is turned forward. Her left arm is raised, with her hand gently brushing back her long hair. Her right arm hangs down by her side, holding the black clutch against her hip. Her legs are positioned close together, with her left leg slightly forward.  \n\nSetting & Environment — The scene is set outdoors on a snowy evening during the holiday season. Behind her, a staircase with a black wrought-iron railing is covered in snow. To the left, a large, lush Christmas tree is decorated with snow and glowing warm lights, and a festive green wreath with a large red bow hangs on a nearby door or window. To the right, a classic black streetlamp glows, and a large lantern containing a lit candle sits on the snow-covered ground. In the blurred background, more festive greenery and warm lights suggest a charming, upscale street or town square.  \n\nLighting, Mood & Color Palette — The lighting is warm, cinematic, and highly atmospheric. A soft, directional light illuminates her face and the rich texture of her velvet dress from the front, while the background is filled with the warm, golden glow of holiday lights and lanterns. The color palette is rich and festive, dominated by the deep crimson of her dress, the crisp white of the snow, the dark greens of the trees, and the warm golden-yellows of the lights. The mood is romantic, festive, and luxurious.  \n\nCamera Specs & Style — The image is captured with a medium portrait lens (approximately 85mm), creating a shallow depth of field. The subject is in sharp, high-resolution focus, highlighting the soft texture of the velvet and the fine details of her face, while the snowy background and glowing lights are beautifully blurred into a soft bokeh. The photography style is hyper-realistic, polished holiday fashion editorial, with rich colors, flawless skin retouching, and a cinematic finish."
+    },
+    {
+      "id": "2128653927210217863",
+      "author": "SakiH_AI",
+      "title": "门前的柔光时装三连拍",
+      "model": "Nano Banana Pro",
+      "group": "Nano Banana",
+      "note": "作者注明 Gemini Nano Banana Pro；需上传人物参考图（<<<image_1>>>）。",
+      "needsReference": true,
+      "time": "12-04 08:53",
+      "likes": 15,
+      "bookmarks": 2,
+      "images": [
+        {
+          "local": "images/2026-12-05/SakiH_AI_2128653927210217863_1.jpg",
+          "remote": "https://pbs.twimg.com/media/HYp_cBlasAAmzIP.jpg",
+          "width": 480,
+          "height": 804
+        },
+        {
+          "local": "images/2026-12-05/SakiH_AI_2128653927210217863_2.jpg",
+          "remote": "https://pbs.twimg.com/media/HYp_cBna4AA53cb.jpg",
+          "width": 480,
+          "height": 803
+        },
+        {
+          "local": "images/2026-12-05/SakiH_AI_2128653927210217863_3.jpg",
+          "remote": "https://pbs.twimg.com/media/HYp_cCtbkAA4EwV.jpg",
+          "width": 480,
+          "height": 804
+        }
+      ],
+      "prompt": "Soft glam fashion editorial. A young East Asian woman with messy short platinum blonde pixie and side-swept bangs as in <<<image_1>>> , in a pink thin chiffon shirt and light blue low-waist jeans. Keep all the objects consistent across all images. Soft distant expression, quiet solitude, apartment hallway at night, single timed overhead light about to fade, standing still in front of a closed door, key held loosely in one hand, empty mailbox nearby, faint glow on the walls, leftover seconds, cinematic lighting, photorealistic, gentle film grain, melancholic everyday atmosphere. Close up portraits, 1x3 sequence shots."
+    },
+    {
+      "id": "2128733813543256546",
+      "author": "Rio_AIGallery",
+      "title": "「Ivory Grace」原创制服参考表",
+      "model": "未注明",
+      "group": "未注明",
+      "note": "提示词在作者回复里，没写模型；需上传角色参考图。",
+      "needsReference": true,
+      "time": "12-04 14:11",
+      "likes": 12,
+      "bookmarks": 5,
+      "images": [
+        {
+          "local": "images/2026-12-05/Rio_AIGallery_2128733813543256546_1.jpg",
+          "remote": "https://pbs.twimg.com/media/HYrIHlFagAAoCgE.jpg",
+          "width": 480,
+          "height": 320
+        }
+      ],
+      "prompt": "【Ivory Grace｜画像生成プロンプト】\n\n添付されたキャラクター参照画像の顔立ち・髪型・髪色・体型・年齢感・画風を維持し、以下のオリジナル制服を着用した画像を生成してください。\n\n■ 制服仕様\n・アイボリーのシングルブレザー\n・ノッチドラペル\n・ゴールドの丸ボタン2個\n・袖口ボタンなし\n・左右フラップポケット\n・左胸にネイビーの盾型エンブレム（金色の筆記体Rと月桂樹）\n・パールホワイトの長袖ブラウス\n・ダスティローズのシンプルなリボン\n・ダークネイビーの膝丈プリーツスカート\n・チャコールブラックの無地マットタイツ\n・ダークブラウンのコインローファー\n・制服と同一エンブレム付きのダークブラウンのスクールバッグ\n\n■ 固定カラー\nアイボリー：#F2E8D8\nホワイト：#FCFAF6\nネイビー：#29354C\nローズ：#B98290\nブラウン：#49332B\nブラック：#29282C\nゴールド：#B59A62\n\n■ 生成条件\n人物の容姿と画風を維持し、上品で清楚な雰囲気に仕上げる。ポーズと背景はおまかせ。頭頂部の見切れ禁止。\n\n制服の形状・配色・装飾の変更禁止。コートや不要な宝石・チェーンの追加禁止。\n\n衣装参照画像が添付されている場合は、そのデザインも厳密に再現する。\n\nキャラクター参照画像が未添付の場合は生成せず、添付を依頼すること。"
+    },
+    {
+      "id": "2128874472472297616",
+      "author": "dreamydigiarts",
+      "title": "墙角站姿的 iPhone 棚拍人像",
+      "model": "Nano Banana 2",
+      "group": "Nano Banana",
+      "note": "作者注明在 WeryAI 上用 Nano Banana 2。",
+      "needsReference": false,
+      "time": "12-04 23:30",
+      "likes": 9,
+      "bookmarks": 7,
+      "images": [
+        {
+          "local": "images/2026-12-05/dreamydigiarts_2128874472472297616_1.jpg",
+          "remote": "https://pbs.twimg.com/media/HYl9YNiasAALJ0O.jpg",
+          "width": 480,
+          "height": 860
+        }
+      ],
+      "prompt": "Vertical editorial portrait shot on iPhone 17 Pro Max in soft even studio lighting against a plain pale wall corner with gentle shadow. A woman stands angled into the corner, one hand pressed flat against the wall, chin lifted with a poised confident gaze toward the lens. Her hair is long and softly waved, centre-parted, falling over the shoulders. She wears a dramatic sculptural polished gold winged breastplate bra and a flowing white asymmetric high-slit skirt, plus thick gold cuff bracelets on both wrists. Makeup is high-fashion glam: flawless bronzed skin, sculpted contour, soft smoky eyes, long lashes, glossy nude lip. Striking couture editorial mood, clean minimalist styling, true-to-life iPhone clarity, soft directional light."
+    },
+    {
+      "id": "2128692354915934678",
+      "author": "Rio_AIGallery",
+      "title": "「Winter Jewel」冬季宝石穿搭表",
+      "model": "未注明",
+      "group": "未注明",
+      "note": "提示词在作者回复里，没写模型；需上传角色参考图。",
+      "needsReference": true,
+      "time": "12-04 11:26",
+      "likes": 11,
+      "bookmarks": 4,
+      "images": [
+        {
+          "local": "images/2026-12-05/Rio_AIGallery_2128692354915934678_1.jpg",
+          "remote": "https://pbs.twimg.com/media/HYqiacCbsAAGn8G.jpg",
+          "width": 480,
+          "height": 320
+        }
+      ],
+      "prompt": "添付された着用キャラクター参照画像を最重要参照とする。未添付の場合は生成せず添付を依頼。顔・髪・体型・年齢感・画風を維持。衣装仕様：【コート】\nアイスブルー（#C5D9E8）のウール調フレアコート。大きめの丸襟、ウエスト切り替え、膝上丈。シルバー装飾枠付きパールボタンを縦一列に4個配置。袖口ベルトなし。\n\n【トップス】\nアイボリー（#F6F1E7）の長袖リブタートルネックニット。\n\n【スカート】\nライトグレー（#C4C7CD）の無地プリーツスカート。コートの裾からプリーツが少し見える丈。\n\n【パンスト】\nブラック（#1A1A1A）の無地・マット仕上げ。\n\n【ブーツ】\nグレージュ（#A89C93）のレザー調ショートブーツ。太ヒール、サイドファスナー、バックルなし。\n\n【バッグ】\nアイボリーの小ぶりなレザー調ハンドバッグ。丸みのある持ち手、シルバー金具、同色のスクエアチャーム付き。\n\n【アクセサリー】\nパールホワイト（#FFF9F0）の一粒パールスタッドピアス、シルバーチェーンの一粒パールネックレス。\n\n【固定条件】\n①〜⑥の確定画像に準拠。色・形状・素材・装飾・ボタン数の変更禁止。独自解釈や再設計は禁止。。衣装・小物の形状と配色を厳守。全身を頭から靴まで収め、背景は衣装に合うものを選択。"
+    },
+    {
+      "id": "2128864209953767485",
+      "author": "AiwithSaad",
+      "title": "布加迪 Chiron 瑞士风汽车海报",
+      "model": "GPT Image 2.6",
+      "group": "GPT Image",
+      "note": "作者注明在 Pollo AI 上用 GPT Image 2.6。",
+      "needsReference": false,
+      "time": "12-04 22:49",
+      "likes": 14,
+      "bookmarks": 1,
+      "images": [
+        {
+          "local": "images/2026-12-05/AiwithSaad_2128864209953767485_1.jpg",
+          "remote": "https://pbs.twimg.com/media/HYs-tmGXwAA1KEx.jpg",
+          "width": 480,
+          "height": 600
+        }
+      ],
+      "prompt": "Create an ultra-premium Bugatti Chiron automotive campaign poster, blending luxury editorial art direction, Swiss modernist typography, and sculptural architectural minimalism.\n\nA magnificent Bugatti Chiron finished in deep metallic Bleu Bugatti, photographed in a perfectly symmetrical, low-angle front elevation. Immaculate bodywork, refined carbon-fiber textures, illuminated LED headlights, and controlled cinematic reflections.\n\nBehind the vehicle, three monumental sculptural spheres in porcelain ivory, deep crimson red, and burnt orange. Subtle satin finishes, realistic material textures, and sophisticated dimensional shadows.\n\nWarm ivory gallery background with a seamless polished limestone floor. Soft directional studio lighting, delicate ambient shadows, and exceptional tonal depth.\n\nAt the top, the title “S P H E R E” in elegant, ultra-thin, widely spaced typography.\n\nSubtitle: “PERFORMANCE AROUND A HIGHER CENTER.”\n\nPosition the iconic Bugatti EB monogram above the vehicle, with discreet luxury branding.\n\nIntegrate extremely fine architectural construction lines, geometric arcs, precision measurement annotations, and a subtle central symmetry axis. Keep technical graphics understated.\n\nBottom typography:\n“CHIRON — ENGINEERED BEYOND LIMITS”\n“MOLSHEIM · FRANCE”\n\nMuseum-quality composition, generous negative space, restrained visual hierarchy, exquisite typography, premium automotive photography, European luxury art direction, photorealistic materials, immaculate print finish, 8K detail.\n\nNo excessive graphics, oversaturation, visual clutter, artificial glow, or distorted vehicle proportions.\n\nAspect ratio 4:5, vertical luxury collector’s poster."
+    },
+    {
+      "id": "2128926446962024458",
+      "author": "MrLarus",
+      "title": "「空间造字」实验文字海报",
+      "model": "GPT Image 2.6",
+      "group": "GPT Image",
+      "note": "作者写的是 Images 2.6（ChatGPT 图像）；提示词是填空模板，在作者回复里。",
+      "needsReference": false,
+      "time": "12-05 02:56",
+      "likes": 7,
+      "bookmarks": 5,
+      "images": [
+        {
+          "local": "images/2026-12-05/MrLarus_2128926446962024458_1.jpg",
+          "remote": "https://pbs.twimg.com/media/HYt24hBaYAAKuci.jpg",
+          "width": 480,
+          "height": 853
+        },
+        {
+          "local": "images/2026-12-05/MrLarus_2128926446962024458_2.jpg",
+          "remote": "https://pbs.twimg.com/media/HYt24hBbAAAXlwd.jpg",
+          "width": 480,
+          "height": 853
+        },
+        {
+          "local": "images/2026-12-05/MrLarus_2128926446962024458_3.jpg",
+          "remote": "https://pbs.twimg.com/media/HYt24g_bcAA9YOm.jpg",
+          "width": 480,
+          "height": 853
+        },
+        {
+          "local": "images/2026-12-05/MrLarus_2128926446962024458_4.jpg",
+          "remote": "https://pbs.twimg.com/media/HYt25BabgAAPe51.jpg",
+          "width": 480,
+          "height": 853
+        }
+      ],
+      "prompt": "创作一张具有专业艺术指导水准的「空间造字」实验性艺术海报，让文字从真实的空间结构与物理现象中自然显现。\n\n【作品主题】：____\n【中文标题】：____\n【英文标题】：____\n【核心造字】：____\n【视觉场景】：____\n【空间造字方式】：光影投射、镜面反射、建筑透视、地貌负空间等\n【主色调】：____\n【主题文案】：____\n【画幅比例】：9:16\n\n一、整体美学与设计理念\n\n融合 Spatial Typography、Conceptual Art、Cinematic Photography 与 Experimental Editorial Design，兼具宏大的空间尺度、真实的物理质感、超现实艺术想象和精妙的实验性字体设计。\n\n文字不是独立放置在环境中的物体，而是由空间结构、自然形态、光影关系与观看视角共同构成。让文字的含义、字形结构与场景建立内在联系，创造意料之外却又自然合理的视觉关系。\n\n二、空间造字与环境共生\n\n根据主题选择具有独特空间特征的视觉场景，通过建筑结构、光影投射、镜面反射、自然地貌、透视错位或正负空间形成具有文字属性的视觉形态。\n\n可以让抽象物体的投影形成汉字，让真实建筑与镜像共同补全字形，让不同空间深度的建筑构件通过特定视角组合成字，也可以让自然地貌之间的裂隙暗示文字结构。\n\n文字必须与环境相互依存，而不是简单地将巨型立体字放入场景。保持真实的空间透视、结构连接、材质厚度、遮挡关系与统一的光源逻辑，避免生硬的文字雕刻、材质字效和后期合成感。\n\n三、宏大尺度与透视构图\n\n采用具有电影感的空间构图，强调明确的前景、中景与远景，以及近大远小、交错遮挡、空间延伸和极端尺度反差。\n\n根据场景灵活运用低机位仰视、广角透视、斜向航拍、建筑纵深与负空间构图。必要时加入极其微小的人物作为尺度参照，强化环境的宏大感与空间叙事。\n\n即使观众没有发现隐藏的文字，画面本身也应该具有独立的艺术欣赏价值。第一眼感受到空间震撼，第二眼发现文字与环境融合的巧思。\n\n四、实验性艺术编排\n\n采用大胆的非对称构图、开放式网格、极端字号对比与富有方向感的视觉动势。搭配优雅的英文衬线字体和精致的中文字体，通过旋转、错位、断行、纵向延伸、透视呼应与边缘裁切形成艺术化版式。\n\n让标题、辅助文字和主题短文沿建筑结构、地貌走势、光影边界与自然负空间自由分布。保持局部信息密集与整体空间留白之间的平衡，让排版服从场景本身的视觉逻辑。\n\n严格避免机械式模块化平铺排版、固定标题区、规则信息框、多栏页脚与无意义装饰，不要让文字信息破坏空间的完整性。\n\n五、真实材质与电影级光影\n\n采用成熟、克制而具有鲜明明暗对比的艺术配色，突出天然岩层、清水混凝土、金属反射、镜面虚像及其他真实环境材质。\n\n光线、阴影、反射与空间结构应具有统一的物理逻辑，通过自然光照、空气透视、细腻材质与丰富的明暗层次建立真实而震撼的摄影效果。\n\n避免廉价 CGI、塑料质感、夸张发光、随机纹理、虚假透视和普通软件立体字效。优先保证环境的真实感、空间纵深与整体艺术性。\n\n六、系列统一与最终呈现\n\n不同主题保持统一的空间造字理念、电影级摄影美学、实验性中英混排和高级艺术指导水准，但每张作品必须具有独立的空间结构、构图逻辑与视觉创意。\n\n最终输出一张完整、高分辨率的艺术海报，远看具有宏大的空间震撼力，近看能够发现精妙的图文关系、真实的物理细节与艺术化排版。\n\n不是把文字放进世界，而是让世界本身成为文字。"
+    },
+    {
+      "id": "2128623816343499135",
+      "author": "nthfuture_x",
+      "title": "黄昏街灯下的粉色亚麻衬衫男星",
+      "model": "未注明",
+      "group": "未注明",
+      "note": "提示词在正文里，作者没写模型。",
+      "needsReference": false,
+      "time": "12-04 06:54",
+      "likes": 8,
+      "bookmarks": 2,
+      "images": [
+        {
+          "local": "images/2026-12-05/nthfuture_x_2128623816343499135_1.jpg",
+          "remote": "https://pbs.twimg.com/media/HYle9FhbwAETZCq.jpg",
+          "width": 480,
+          "height": 643
+        }
+      ],
+      "prompt": "The film star, with naturally poreless skin, dark brown eyes, soft, neutral-colored lips, a gentle, pensive expression, and unruly dark brown hair.\n\nHe wears a thin silver chain with an oval turquoise pendant on his chest, and a delicate silver bracelet on his left wrist. A light pink linen shirt, buttoned open at the collar and sleeves rolled up to mid-forearm, is paired with white linen trousers.\n\nStanding outdoors behind a low stone planter, his head slightly bowed, his body leaning slightly to the right, his left arm hanging naturally, his right hand near the planter. In front of him are green ivy on the stone, a sun-drenched garden path, and classic streetlights with distant town buildings bathed in the warm afternoon light, a warm pink, yellow, and pale green hue with the 50° angle of the golden hour.\n\nA medium-sized portrait, with a slightly tilted 3/4 angle and a shallow depth of field at a distance of 1.6 meters. Shot with a Canon EOS R5 camera and RF 85mm f/1.2L USM lens at 85mm focal length and f/1.8 aperture. This high-end fashion magazine-quality image is surreal, with incredibly sharp detail of skin and fabric texture, clear focus, and high resolution.\n\nIt preserves the facial features, identity, and skin tone of the subject. It also preserves the shape of the face, eyes, lips, and hairline of the person in the image."
+    },
+    {
+      "id": "2128928164361503210",
+      "author": "unseenai",
+      "title": "宝石单色风格 sref 代码",
+      "model": "Midjourney",
+      "group": "Midjourney",
+      "note": "Midjourney 风格参数，把 “your midjourney prompt” 换成自己的提示词。",
+      "needsReference": false,
+      "time": "12-05 03:03",
+      "likes": 8,
+      "bookmarks": 2,
+      "images": [
+        {
+          "local": "images/2026-12-05/unseenai_2128928164361503210_1.jpg",
+          "remote": "https://pbs.twimg.com/media/HYt4z3_WgAAh9sI.jpg",
+          "width": 480,
+          "height": 269
+        }
+      ],
+      "prompt": "your midjourney prompt --sref 1200234914 --profile mag65dw --sw 500 --stylize 700 --hd"
+    },
+    {
+      "id": "2128814071814496297",
+      "author": "enju_world",
+      "title": "按 OC 设计的小熊造型化妆包",
+      "model": "未注明",
+      "group": "未注明",
+      "note": "日文提示词在作者回复里，没写模型；需上传 OC 图。",
+      "needsReference": true,
+      "time": "12-04 19:30",
+      "likes": 9,
+      "bookmarks": 0,
+      "images": [
+        {
+          "local": "images/2026-12-05/enju_world_2128814071814496297_1.jpg",
+          "remote": "https://pbs.twimg.com/media/HYSOk4ZboAAFfbT.jpg",
+          "width": 480,
+          "height": 640
+        }
+      ],
+      "prompt": "👜 うちの子とおでかけ\n《くまさんポーチ編》\n\n添付されたOCを唯一のデザインの着想源として、思わず持ち歩きたくなるオリジナルのくまさん型ポーチを作成してください。\n\n【ポーチのデザイン】\nOCの髪・瞳・衣装・装飾・性格から着想を得て、以下を自由にデザインしてください。\n・色の組み合わせ、配色、模様\n・素材と質感\n・ファスナーと引き手\n・金具やストラップ\n・内側の裏地\n・OCを象徴するワンポイント\n\nデザインはすべてAIにお任せします。くまさん本来の可愛らしい造形を残しながら、OCならではの個性を表現してください。\n\n【使用シーン】\nモデルとなったOC本人が、片手のひらでポーチの底を支え、反対の手でファスナーの引き手をつまみ、少し開けている瞬間を描いてください。\n\n人型・獣人・動物・異形など、OCの身体構造に合わせて自然な使用方法に変更して構いません。\n\n【重要事項】\n・添付OCの容姿、衣装、種族特徴を忠実に維持。\n・実際に持ち歩けるサイズ感。\n・ファスナー、開口部、マチ、縫製、裏地、金具の接続を正確に描写。\n・ぬいぐるみや硬質フィギュアではなく、実用的なポーチとして制作。\n・OCとポーチの両方の魅力を最大限に引き出す。\n\n縦3:4、高品質なキャラクター描写とリアルな商品表現を融合した一枚絵。\n背景・構図・照明はOCの世界観に合わせて自由に演出。\n文字・作者印・ブランドロゴなし。\n\n「これ、本当に欲しい！」と思える作品を目指して、画像を生成してください。"
+    },
+    {
+      "id": "2128632389186535453",
+      "author": "zin257856782",
+      "title": "个性鲜明的梦幻系少女",
+      "model": "Midjourney",
+      "group": "Midjourney",
+      "note": "作者写的是ミッドジャーニー（Midjourney），提示词很短。",
+      "needsReference": false,
+      "time": "12-04 07:28",
+      "likes": 8,
+      "bookmarks": 1,
+      "images": [
+        {
+          "local": "images/2026-12-05/zin257856782_2128632389186535453_1.jpg",
+          "remote": "https://pbs.twimg.com/media/HYprSz5bcAALgDo.jpg",
+          "width": 480,
+          "height": 269
+        },
+        {
+          "local": "images/2026-12-05/zin257856782_2128632389186535453_2.jpg",
+          "remote": "https://pbs.twimg.com/media/HYprvwDbQAAkvUl.jpg",
+          "width": 480,
+          "height": 269
+        }
+      ],
+      "prompt": "美少女、特徴がある、個性的、ガーリィファッション、ゆめかわ系、日常にいそうだけど癖が強い女の子"
+    },
+    {
+      "id": "2128907138948866176",
+      "author": "shanielcreation",
+      "title": "被八个 Q 版分身围绕的棚拍肖像",
+      "model": "GPT Image 2.6",
+      "group": "GPT Image",
+      "note": "作者注明 GPT image 2.6；提示词分两条回复，已拼接；需上传本人照片。",
+      "needsReference": true,
+      "time": "12-05 01:39",
+      "likes": 5,
+      "bookmarks": 3,
+      "images": [
+        {
+          "local": "images/2026-12-05/shanielcreation_2128907138948866176_1.jpg",
+          "remote": "https://pbs.twimg.com/media/HYtlwPjWkAA_7MJ.jpg",
+          "width": 480,
+          "height": 600
+        }
+      ],
+      "prompt": "Use my uploaded photo as the exact facial reference. Create a photorealistic studio portrait of me sitting on a black bar stool, surrounded by eight adorable 3D chibi clones of myself with oversized heads and playful expressions.\n\nClones climb the stool, sit on my shoulders and play with floating Facebook Like, Love and Haha reactions. Seamless Facebook-blue background, soft studio lighting, realistic facial details, premium 3D textures, vertical 4:5. No text, signature or watermark."
+    },
+    {
+      "id": "2128827003927208091",
+      "author": "CopperPhoenixX",
+      "title": "可自定义的豪华体育球星卡",
+      "model": "未注明",
+      "group": "未注明",
+      "note": "填空模板（姓名/运动/球队），作者没写模型。",
+      "needsReference": false,
+      "time": "12-04 20:21",
+      "likes": 8,
+      "bookmarks": 0,
+      "images": [
+        {
+          "local": "images/2026-12-05/CopperPhoenixX_2128827003927208091_1.jpg",
+          "remote": "https://pbs.twimg.com/media/HYsc3IdXIAAwIBw.jpg",
+          "width": 480,
+          "height": 672
+        }
+      ],
+      "prompt": "**ULTIMATE SPORTS COLLECTOR'S CARD — PROMPT**\n\n**NAME:** [Insert Name]\n**SPORT:** [Insert Sport]\n**TEAM:** [Insert Team]\n\n**16K Hollywood VFX Master | ARRI ALEXA 65 | Cinematic Editorial Photorealism | Rec.709 / Kodak 2383 | Portrait 5:7**\n\nCreate a spectacular, ultra-realistic, luxury sports collector's card rivaling the finest Topps Chrome, Panini Prizm, Flawless and National Treasures collections.\n\n**AUTOMATIC RANDOMIZATION**\n\nThe user specifies only the athlete's name, sport and team. Automatically and randomly generate all remaining parameters, including Topps or Panini branding, collector's edition, jersey number, playing position, metallic finishes, holographic effects, border architecture, typography, rarity, serial numbering, camera lens, lighting and atmospheric conditions. Derive the color palette from the selected team's official colors. Honor any additional user-specified parameters over randomization. Never request additional input.\n\n**SUBJECT & COMPOSITION**\n\nPreserve absolute reference identity, gender, facial features, hairstyle, complexion and physique. Transform the subject into an elite athlete wearing authentic team-specific attire, looking directly into the camera with a commanding expression.\n\nAutomatically adapt equipment and positioning to the selected sport. Football players must be helmetless, holding their helmet by the face mask. Other athletes should hold appropriate sporting equipment.\n\nProminently display the user-specified athlete's name, preserving its exact spelling, alongside the team, jersey number and playing position in an elegant, dimensional nameplate.\n\n**ENVIRONMENT**\n\nRecreate the team's professional stadium, arena, ballpark, circuit or appropriate competitive venue. Incorporate authentic playing surfaces, recognizable architecture, illuminated scoreboards, team branding, atmospheric lighting and cinematic depth.\n\n**PREMIUM CARD DESIGN**\n\nFeature an authentic Topps or Panini emblem, official team insignia, elaborate multilayered metallic borders, diamond-cut chrome, embossed typography, dimensional nameplates, holographic refractors, iridescent foil, micro-engraved textures and premium spot-UV finishes.\n\nRandomize luxury treatments such as Black Diamond, Gold Standard, Emerald Prizm, Platinum Reserve, Obsidian, Cosmic Refractor, Liquid Chrome or One of One. Allow the athlete to visually emerge beyond the inner card framework.\n\n**HOLLYWOOD VFX**\n\nPhysically accurate materials, ray-traced reflections, cinematic HDR, natural skin microtextures, realistic anatomy, precision fabric stitching, dramatic rim lighting, volumetric atmosphere and extraordinary photographic detail. Preserve rich blacks without crushing shadows.\n\n**CREATOR CREDIT**\n\nEmbed “Prompt by @CopperPhoenixX” in the extreme lower-left corner using exceptionally small, nearly invisible transparent typography at 8% opacity.\n\n**OUTPUT**\n\nGenerate exactly one complete, portrait-oriented, edge-to-edge custom collector's card. No external mockups, packaging, additional cards, invented career statistics, distorted anatomy or misspelled text. Present as a custom concept, not an authenticated commercial release.\n\n**Every generation must deliver a uniquely randomized, museum-quality sports collectible with spectacular Hollywood cinematic realism.**"
+    },
+    {
+      "id": "2128900334009356726",
+      "author": "visualaiclub",
+      "title": "韩纸纸艺 3D 微缩立体场景",
+      "model": "GPT Image 2",
+      "group": "GPT Image",
+      "note": "作者注明在 ChatGPT 上用 GPT Image 2；[YOUR SUBJECT] 处替换主题。",
+      "needsReference": false,
+      "time": "12-05 01:12",
+      "likes": 5,
+      "bookmarks": 1,
+      "images": [
+        {
+          "local": "images/2026-12-05/visualaiclub_2128900334009356726_1.jpg",
+          "remote": "https://pbs.twimg.com/media/HYtfhHYWEAA9YJs.jpg",
+          "width": 480,
+          "height": 640
+        },
+        {
+          "local": "images/2026-12-05/visualaiclub_2128900334009356726_2.jpg",
+          "remote": "https://pbs.twimg.com/media/HYtfhHaX0AERMfS.jpg",
+          "width": 480,
+          "height": 640
+        },
+        {
+          "local": "images/2026-12-05/visualaiclub_2128900334009356726_3.jpg",
+          "remote": "https://pbs.twimg.com/media/HYtfhHYWEAI04ij.jpg",
+          "width": 480,
+          "height": 640
+        },
+        {
+          "local": "images/2026-12-05/visualaiclub_2128900334009356726_4.jpg",
+          "remote": "https://pbs.twimg.com/media/HYtfhHZXQAAqzrP.jpg",
+          "width": 480,
+          "height": 640
+        },
+        {
+          "local": "images/2026-12-05/visualaiclub_2128900334009356726_5.jpg",
+          "remote": "https://pbs.twimg.com/media/HYtfhHjX0AA0WcF.jpg",
+          "width": 480,
+          "height": 640
+        },
+        {
+          "local": "images/2026-12-05/visualaiclub_2128900334009356726_6.jpg",
+          "remote": "https://pbs.twimg.com/media/HYtfhHjXAAApzH2.jpg",
+          "width": 480,
+          "height": 640
+        }
+      ],
+      "prompt": "MASTER PROMPT — KOREAN HANJI PAPER ART | WHIMSICAL 3D MINIATURE DIORAMA\n\nCreate a beautiful, highly detailed, handcrafted 3D paper-art illustration featuring [YOUR SUBJECT / OBJECT / CITY / SCENE], reimagined as a whimsical miniature world inspired by traditional Korean Hanji paper art.\n\nART DIRECTION & VISUAL STYLE\n\nTransform the entire scene into an imaginative three-dimensional miniature environment constructed entirely from layered Korean Hanji paper.\n\nCombine traditional Korean cultural heritage with contemporary lifestyle, architecture, modern objects, and playful design. Create a sophisticated fusion of Korean folk art, handcrafted paper sculpture, and premium contemporary editorial illustration.\n\nHANJI MATERIALS & CRAFTSMANSHIP\n\nUse authentic handmade Hanji-inspired paper with visible delicate natural fibres, subtle wrinkles, irregular torn edges, embossed details, and carefully cut paper elements.\n\nConstruct every visible element from individually layered, folded, sculpted, or assembled paper. Include realistic paper thickness, overlapping sheets, delicate folds, intricate cut-paper ornaments, embossed patterns, tactile surfaces, and subtle handmade imperfections.\n\nCOMPOSITION & STORYTELLING\n\nBuild a rich, three-dimensional miniature environment around the main subject. Make the primary subject instantly recognizable, visually dominant, and naturally integrated into the scene.\n\nSurround it with thoughtfully selected supporting elements that complement the subject. Incorporate traditional Korean architectural details, colourful urban surroundings, decorative folk patterns, miniature props, and unexpected contemporary combinations wherever appropriate.\n\nCreate convincing miniature depth through overlapping paper layers, carefully arranged foreground, middle ground, and background elements, realistic proportions, and intricate spatial relationships.\n\nCOLOUR PALETTE\n\nUse a vibrant yet harmonious palette featuring warm terracotta, turquoise, cobalt blue, mustard yellow, coral, cream, and earthy browns.\n\nBalance rich decorative colours with natural handmade paper tones. Maintain visual harmony, distinctive colour separation, and a sophisticated overall composition.\n\nLIGHTING & ATMOSPHERE\n\nIntroduce beautiful atmospheric lighting with soft directional sunlight, gentle dimensional shadows, subtle highlights, and natural ambient illumination.\n\nEmphasize the layered paper construction through delicate shadows between individual sheets, revealing their thickness, folds, embossed details, and physical depth.\n\nMATERIAL REALISM\n\nEvery element must convincingly resemble real handmade Hanji paper rather than digitally painted surfaces or rendered plastic.\n\nShow delicate paper fibres, tactile surfaces, organic cut edges, subtle wrinkles, embossed patterns, folded structures, and natural handmade imperfections throughout the entire scene.\n\nFINAL AESTHETIC\n\nAn exceptionally crafted miniature paper sculpture photographed in a professional studio. Whimsical storytelling, traditional Korean cultural identity, contemporary creativity, premium editorial illustration, intricate paper-cut craftsmanship, vibrant colours, tactile realism, and sophisticated three-dimensional construction.\n\nSTYLE LOCK\n\nTraditional Korean Hanji paper art, handcrafted 3D paper sculpture, whimsical miniature diorama, layered paper architecture, intricate cut-paper ornaments, embossed details, authentic handmade textures, Korean folk-art influence, contemporary lifestyle design, delicate dimensional shadows, premium studio presentation.\n\nNEGATIVE PROMPT\n\nPhotorealistic objects, ordinary digital painting, plastic materials, glossy synthetic surfaces, generic CGI appearance, flat vector illustration, generic origami, cardboard textures, excessive clutter, random decorative elements, inconsistent perspective, unsupported floating objects, blurry details, harsh lighting, oversaturated colours, text, captions, typography, logos, watermarks."
+    },
+    {
+      "id": "2128933757155471712",
+      "author": "edizkan_",
+      "title": "蒸汽朋克角色雨夜街头电影海报",
+      "model": "未注明",
+      "group": "未注明",
+      "note": "作者没写模型；需上传角色图。",
+      "needsReference": true,
+      "time": "12-05 03:25",
+      "likes": 3,
+      "bookmarks": 1,
+      "images": [
+        {
+          "local": "images/2026-12-05/edizkan__2128933757155471712_1.jpg",
+          "remote": "https://pbs.twimg.com/media/HYt9iCEWAAAr5GQ.jpg",
+          "width": 480,
+          "height": 358
+        }
+      ],
+      "prompt": "Poster Text: \nUse the steampunk version of the uploaded character, keep the original proportion and identity\nA cinematic film still of a stylish and distinctive character walking with an undeniable swagger and aura down a bustling wet street, captured in a rich, cinematic film style.\n\nThe character is walking confidently forward, slightly off-center, surrounded by a subtle, glowing energetic aura (like a shimmering heat haze or bioluminescent mist) that catches the heavy falling rain, highlighting their movement. They carry themselves with high style, oblivious to the downpour, captured mid-stride.\nLikeness Integrity (HIGHEST PRIORITY): Preserve the exact head-to-body proportions, eye shape, spacing, facial stylization, anatomy, silhouette, original colors, materials, clothing, and defining accessories.  Do not humanize, modify facial structure, or introduce absent anatomical features. Identity always wins.\n\nThe scene is shot in a striking one-point perspective, looking down a dark, densely packed steampunk-meets-cyberpunk urban canyon at night during a heavy downpour.\n\nTo the right, a massive, retro-futuristic steampunk-cyberpunk hybrid bus (battered metal, exposed gears, glowing hazard lights, and piping) is arriving, captured with a realistic motion blur as it pulls toward the curb, venting thick steam and exhaust that catches the headlights. On the left, a crowded, ornate bus shelter with intricate ironwork, brass pipes, and glowing neon and holographic transit signs is packed with waiting passengers in varied cyberpunk and steampunk attire (coats, hats, cybernetic limbs) huddled under umbrellas or the shelter's roof.\n\nThe ground is a rich texture of wet cobblestones, metallic grates, and puddles, intensely reflecting the chaotic glow of neon signs, glowing shopfronts, and warm, industrial streetlamps. Heavy rain streaking through the air, with mist, steam venting from underground grates, and spray from the bus tires.\n\nCinematic, award-winning film aesthetic with natural film grain, shallow depth of field, and rich, organic bokeh from distant lights. The camera  captures the atmosphere with a low-angle 35mm look, utilizing lens flare from the oncoming bus and streetlights, creating a moody, high-contrast, immersive environment filled with environmental storytelling, wet-surface reflections, and life. Motion blur on moving vehicles and falling rain.\nar 4:3"
+    }
+  ]
+}
