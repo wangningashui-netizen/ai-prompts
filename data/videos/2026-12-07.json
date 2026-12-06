@@ -1,0 +1,345 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-07",
+  "timezone": "Asia/Shanghai",
+  "entries": [
+    {
+      "id": "2129371182948569104",
+      "author": "adilinthewild",
+      "authorName": "Adil Alimzhanov",
+      "title": "巨浪吞没海滨都市的灾难大片",
+      "model": "Black Falcon",
+      "models": [
+        "Black Falcon"
+      ],
+      "note": "作者注明 Black Falcon（尚未公开发布的新视频模型）；原片约 45 秒，这里截前 15 秒；提示词在作者回复里。",
+      "needsReference": false,
+      "time": "12-06 08:23",
+      "likes": 546,
+      "bookmarks": 189,
+      "url": "https://x.com/adilinthewild/status/2129371182948569104",
+      "videos": [
+        {
+          "src": "videos/2026-12-07/adilinthewild_2129371182948569104_1.mp4",
+          "poster": "videos/2026-12-07/adilinthewild_2129371182948569104_1.jpg",
+          "duration": 15.0,
+          "width": 480,
+          "height": 206
+        }
+      ],
+      "prompt": "45-second disaster blockbuster: a wave three times taller than the skyline eats a coastal megacity in fourteen hard cuts, swatting a cargo ship into a tower, swallowing a news helicopter and blasting a whole office out of its own windows, then drops to dead silence on a woman at a high window whispering \"I love you\" as the water fills the glass."
+    },
+    {
+      "id": "2129428896974340323",
+      "author": "SyntaxDiffusion",
+      "authorName": "Syntax Diffusion",
+      "title": "1971 年旧金山飞车追逐（复古胶片）",
+      "model": "Black Falcon",
+      "models": [
+        "Black Falcon"
+      ],
+      "note": "作者注明 Black Falcon；原片约 45 秒一镜，这里截前 15 秒；提示词在作者回复里。",
+      "needsReference": false,
+      "time": "12-06 12:13",
+      "likes": 228,
+      "bookmarks": 133,
+      "url": "https://x.com/SyntaxDiffusion/status/2129428896974340323",
+      "videos": [
+        {
+          "src": "videos/2026-12-07/SyntaxDiffusion_2129428896974340323_1.mp4",
+          "poster": "videos/2026-12-07/SyntaxDiffusion_2129428896974340323_1.jpg",
+          "duration": 15.0,
+          "width": 480,
+          "height": 206
+        }
+      ],
+      "prompt": "Authentic footage from a 1971 American crime thriller, shot on 35mm Panavision anamorphic in 2.39:1: fine Eastman color grain, oval bokeh, horizontal blue lens flares, slightly crushed blacks, muted brown and mustard 1970s palette, real daytime locations on the steep hills of San Francisco. Not a modern recreation: practical stunt driving with real cars, camera hard-mounted on bumpers and a chase car, long telephoto shots compressing the hills, occasional slow zooms typical of the era. Car stunts only, no crashes\n\nShot 1: A quiet morning street of Victorian row houses. A tired detective in a tweed jacket and turtleneck sits in a dark green 1968 fastback, watching his rear-view mirror. A black sedan pulls out behind him. His partner on the radio says in English: \"Frank, they've made you.\" The detective answers, flat: \"Good. Now they have to keep up.\"\n\nShot 2: Bumper-mounted camera, no cuts: both cars roar over the crest of a steep hill, all four wheels leaving the ground, landing hard with sparks and hubcaps flying, tires squealing through a tight right turn past a cable car. Loud raw engine roar, screeching tires, no music.\n\nShot 3: Long telephoto shot: the two cars weave through traffic on a straight downhill street, the city and the bay shimmering behind them, a delivery truck swerving out of the way, cardboard boxes spilling across the road.\n\nShot 4: On a dusty road at the edge of the city the black sedan overshoots a corner and spins harmlessly into a field of tall dry grass in a huge cloud of dust. The detective stops, steps out, leans on the hot hood of his car and lets out a long breath, as a cool funk bass line and brass stab theme kicks in."
+    },
+    {
+      "id": "2129440088258118035",
+      "author": "minchoi",
+      "authorName": "Min Choi",
+      "title": "雨夜新东京屋顶剑士动作戏（日式动画）",
+      "model": "Grok Imagine",
+      "models": [
+        "Grok Imagine"
+      ],
+      "note": "作者注明 Grok Imagine；提示词在作者回复里。",
+      "needsReference": false,
+      "time": "12-06 12:57",
+      "likes": 160,
+      "bookmarks": 78,
+      "url": "https://x.com/minchoi/status/2129440088258118035",
+      "videos": [
+        {
+          "src": "videos/2026-12-07/minchoi_2129440088258118035_1.mp4",
+          "poster": "videos/2026-12-07/minchoi_2129440088258118035_1.jpg",
+          "duration": 15.0,
+          "width": 480,
+          "height": 264
+        }
+      ],
+      "prompt": "Exactly 15 seconds, 16:9, 24fps. High-end Japanese anime, cel-shaded with painterly backgrounds, dramatic lighting, hand-drawn impact frames and speed lines. Fast-paced, relentless action. No on-screen text, no logos, no watermark.\n\nSETTING: Neo-Tokyo at night in heavy rain. Rooftops packed with glowing billboards, holographic koi swimming through the air, power lines, water towers, a skyline of neon towers in electric blue and magenta.\n\nHERO: a 20-year-old Japanese swordswoman, short asymmetric black bob with electric blue tips, glowing cyan eyes, cropped white tech jacket with a high collar, black combat pants, red scarf whipping in the wind. She wields a thin katana with a glowing cyan edge that leaves light trails. Her face, outfit and sword stay consistent the entire time.\n\nENEMIES: a swarm of sleek white humanoid robots with single red visor eyes and blade arms, then a 10-story-tall rogue mech with a glowing red core in its chest.\n\n0–1s: Extreme close-up of her eye opening, a reflection of red visors in it. Lightning flash. She draws her sword, and a cyan arc slices the rain in half.\n\n1–3s: Low tracking shot as she sprints across the rooftop through five robots: parry, slide, spin, cut. Sparks and broken robot parts fly past the lens.\n\n3–5s: She leaps across a gap between buildings. The camera follows her mid-air past a giant billboard as two flying drones dive at her. She cuts both in a single spin, and they burst into sparks.\n\n5–7s: Overhead shot. Robots converge from every side. She moves through the gaps like water, cyan trails tracing every swing, robots dropping one after another.\n\n7–9s: 360-degree orbit around her as she unleashes a spinning slash. A ring of cyan energy expands outward, knocking every remaining robot off its feet and shattering the rain into mist.\n\n9–10s: Silence. The rooftop shakes. A giant mech rises behind the building, its red core lighting the rain.\n\n10–12s: The mech's fist slams down. She blocks with her katana, and cyan collides with red. She skids back, boots carving sparks into the concrete.\n\n12–14s: She runs up the mech's arm, dodges a swipe, launches above its head and comes down with one huge diagonal slash through the red core. A massive cyan shockwave splits the clouds.\n\n14–15s: Low angle through falling rain. She lands, sword lowered, scarf settling. Behind her the mech powers down and sinks, its core fading out as the neon signs flicker back on.\n\nCAMERA: aggressive anime camera language, whip pans, smash cuts on impact, quick zooms, layered foreground debris and rain for depth, clear screen direction throughout.\n\nAUDIO: heavy rain, sword hum, sharp metal clashes, robot servo whirs, explosive impacts, a deep mech roar, then just rain at the end. No music, no dialogue, no voiceover."
+    },
+    {
+      "id": "2129471486515933463",
+      "author": "fffli0208",
+      "authorName": "li哥管不住嘴",
+      "title": "韩系 Jazz Funk 热舞",
+      "model": "未注明",
+      "models": [
+        "未注明"
+      ],
+      "note": "作者没写模型；需以人物图作首帧（强锁首帧）；提示词在作者回复里。",
+      "needsReference": true,
+      "time": "12-06 15:02",
+      "likes": 42,
+      "bookmarks": 46,
+      "url": "https://x.com/fffli0208/status/2129471486515933463",
+      "videos": [
+        {
+          "src": "videos/2026-12-07/fffli0208_2129471486515933463_1.mp4",
+          "poster": "videos/2026-12-07/fffli0208_2129471486515933463_1.jpg",
+          "duration": 9.6,
+          "width": 480,
+          "height": 854
+        }
+      ],
+      "prompt": "9:16竖屏，10秒，24FPS，240帧。\n\n【人物与镜头】\n\n强锁首帧，严格保持人物五官、黑色长微卷发、自然A杯身材、灰色宽松斜肩长袖及黑色运动短裤。\n\n固定略高机位，轻微俯拍，严格保持首帧人物大小、拍摄距离及头顶留白。头顶预留约15%–20%的舞蹈空间，禁止自动放大人物或重新裁切画面。浅灰色空墙，光线稳定，一镜到底。\n\n【舞蹈风格】\n\n韩系性感Jazz Funk热舞，120 BPM。妩媚自信，柔中带刚，腰胯发力明显，动作舒展且具有爆发力。\n\n【动作编排】\n\n0–3秒：肩侧的手自然松开，身体迅速转向斜侧约30度，双膝微屈，连续完成两次前后顶胯。随后腰部向侧面延展，单臂向外打开，眼神始终关注镜头，形成有张力的开场。\n\n3–6.5秒：重心落在一侧支撑腿，另一侧膝盖放松，骨盆完成一次流畅的水平环绕，接一次由胸口向腰腹传递的身体波浪。双臂自然形成高低错落的舞蹈线条，动作柔韧连贯。\n\n6.5–10秒：身体侧转约45度，完成两次干脆的腰胯重拍，随后借助核心发力回正，单手从头部外侧向后掠过，配合一次自然甩发。身体下沉一次后迅速回弹，接侧向律动，保持热舞状态直至最后一帧。\n\n【动作质量】\n\n腰胯动作清晰有力，膝部、核心和肩部协调发力。快慢交替，具有真实舞蹈的发力、延展、卸力过程。长发和宽松衣摆随身体运动产生自然惯性。\n\n眼神自信，表情自然妩媚，偶尔浅笑，不刻意摆拍。\n\n【负面约束】\n\n禁止换脸、胸部增大、改变身材、服装滑落、走光、重复绕手、连续翻腕、循环同一舞句、机械抽搐、频繁仰头、大幅走位、人物放大、头部出框及镜头移动。\n\n无音乐、音效、对白、说话口型、字幕及水印。"
+    },
+    {
+      "id": "2129575192506540241",
+      "author": "MissAI_Show",
+      "authorName": "Miss.AI",
+      "title": "和式旅馆里的性感和服舞",
+      "model": "Grok Imagine",
+      "models": [
+        "Grok Imagine"
+      ],
+      "note": "作者注明 Grok Imagine；擦边内容，提示词明确不露点。",
+      "needsReference": false,
+      "time": "12-06 21:54",
+      "likes": 59,
+      "bookmarks": 27,
+      "url": "https://x.com/MissAI_Show/status/2129575192506540241",
+      "videos": [
+        {
+          "src": "videos/2026-12-07/MissAI_Show_2129575192506540241_1.mp4",
+          "poster": "videos/2026-12-07/MissAI_Show_2129575192506540241_1.jpg",
+          "duration": 15.0,
+          "width": 480,
+          "height": 720
+        }
+      ],
+      "prompt": "A 23-year-old stunning Japanese woman with extreme hourglass figure, full soft breasts, tiny waist, gray-blue eyes, cold yet alluring expression, refined makeup. She is dancing seductively inside a traditional Japanese ryokan room at night, soft light coming through paper shoji screens, wooden floor, subtle shadows. She wears a high-end custom erotic outfit inspired by modernized kimono elements: ultra-thin silk, strategic opaque panels and delicate ties that completely cover the nipples and private parts while exposing most of the body. Slow and intense chest bouncing with realistic softness and elastic rebound, combined with hip thrusts and body rolling. Intimate, atmospheric, cinematic, photorealistic, 15-second video, no explicit exposure."
+    },
+    {
+      "id": "2129430990716309894",
+      "author": "RiyaKonho",
+      "authorName": "Riya",
+      "title": "巨龙当守门员的高地足球赛",
+      "model": "未注明",
+      "models": [
+        "未注明"
+      ],
+      "note": "作者只写了 Created with AI；需配农场女孩与巨龙参考图；提示词在作者回复里。",
+      "needsReference": true,
+      "time": "12-06 12:21",
+      "likes": 72,
+      "bookmarks": 0,
+      "url": "https://x.com/RiyaKonho/status/2129430990716309894",
+      "videos": [
+        {
+          "src": "videos/2026-12-07/RiyaKonho_2129430990716309894_1.mp4",
+          "poster": "videos/2026-12-07/RiyaKonho_2129430990716309894_1.jpg",
+          "duration": 7.9,
+          "width": 480,
+          "height": 270
+        }
+      ],
+      "prompt": "Photorealistic Hollywood fantasy comedy, 4K, 35mm. Sunny Scottish Highlands meadow in spring: a mown green football pitch with white chalk lines, two rustic wooden log goalposts with a crossbar, rolling green hills and dark pine forest behind, blue sky with big fluffy white clouds. Soft midday sunlight, a small brown leather football on the grass. Match the Farm Girl and giant pink-white dragon references. Show the dragon's full body, wings and tail in wide shots.\n\nCharacters: Farm Girl, a young woman with dark hair in a bun, cream blouse, brown pinafore dress with a long brown skirt. Giant dragon, the size of a barn: white scales blushed pink, spiky pink crest and horns, amber-yellow eyes, pink-clawed feet, huge pink translucent wings with veined membranes and a long tail. The dragon plays goalkeeper; the girl is the striker.\n\n0-6s: Static wide shot, symmetrical. The dragon sits upright between the goalposts, wings spread low on both sides, chin raised with a proud, confident look. Farm Girl stands left on the pitch with hands on hips, the football at her feet. She winds up and kicks the ball.\n\n6-10s: Medium-wide: the ball rolls past the dragon into the net. Farm Girl throws both arms up in a joyful celebration. The dragon lowers its head, amber eyes following the ball, startled and funny.\n\n10-14s: Low-angle medium shot: the dragon leans forward on pink-clawed feet, mouth slightly open, giving Farm Girl a playful, challenging stare. She watches, smiling, hands clasped.\n\n14-18s: Wide shot from the side: the dragon crouches flat against the grass, tail swaying, eyes locked on the ball like a cat about to pounce. Farm Girl runs up from far left to kick.\n\n18-22s: Dynamic wide: the dragon stretches in a full-length dive, one wing flaring high into the sky, claws reaching for the ball. Farm Girl raises her arms and cheers. Wings, crest and tail fully visible.\n\n22-26s: Medium shot: the dragon stands up, crouched on all fours, head tilted proudly. The ball rests near its foot. Farm Girl stands beside it, arms down, impressed.\n\n26-29s: Final symmetrical front shot: the dragon spreads both wings wide across the whole goal, head lowered with eyes half-closed and a satisfied smile. Farm Girl stands next to it, beaming, near the ball. Warm, wholesome, funny ending.\n\nStatic symmetrical wide shots, low-angle handheld close-ups, realistic wind in the grass, natural wing membrane and fabric physics. Characters match the references throughout. Farm Girl never rides the dragon, and the dragon never hurts her. No teleportation, subtitles, text or watermark."
+    },
+    {
+      "id": "2129413632870216115",
+      "author": "hellorob",
+      "authorName": "rob - comfyui",
+      "title": "涂鸦小子给灰色城市上色（3D 动画）",
+      "model": "Black Falcon",
+      "models": [
+        "Black Falcon"
+      ],
+      "note": "作者注明 Black Falcon；需上传角色图（Image 1）；提示词分 2 条回复，已拼接；原片约 45 秒，这里截前 15 秒。",
+      "needsReference": true,
+      "time": "12-06 11:12",
+      "likes": 38,
+      "bookmarks": 12,
+      "url": "https://x.com/hellorob/status/2129413632870216115",
+      "videos": [
+        {
+          "src": "videos/2026-12-07/hellorob_2129413632870216115_1.mp4",
+          "poster": "videos/2026-12-07/hellorob_2129413632870216115_1.jpg",
+          "duration": 15.0,
+          "width": 480,
+          "height": 270
+        }
+      ],
+      "prompt": "A stylised 3D animated short. The boy from Image 1, a vinyl-toy cartoon kid covered in graffiti, is the only colour in an unfinished blockout city: untextured matte grey clay buildings, sidewalks, lamp posts, hydrants, bollards and mailboxes under a flat pale grey sky.\n\nExaggerated cartoon acting. A bouncy walk with swinging arms. A clear wind-up before every action, a stretch in the air, a squash on every landing.\n\nSHOTS\n\n[0:00–0:02.5] WIDE TO CLOSE. The camera starts high above the grey city looking straight down, dives between the buildings in one fast smooth swoop and stops dead a hand's width from the boy's bored face as he shuffles along the empty sidewalk, shoulders slumped. The camera tilts sharply down to his sneakers.\n\n[0:02.5–0:05] MACRO, an inch above the sidewalk, gliding beside his sneakers. Each step splats a graffiti footprint that floods its slab; the slab dips and springs back coloured. He does not notice. The last splat hits the lens and wipes the frame with paint.\n\n[0:05–0:07.5] The paint clears on a LOW ANGLE of a grey lamp post as he flops a shoulder against it. The pole wobbles like jelly. The camera rides the edge of the paint straight up the pole, spiralling around it. The lamp head swells like a balloon, pops into colour and glows, and the glow flares the frame white.\n\n[0:07.5–0:08.75] EXTREME CLOSE-UP of his huge eyes, the glowing lamp reflected in them. He looks down at his glove. The camera whip-pans from his glove to a grey fire hydrant.\n\n[0:08.75–0:11.25] LOW WIDE, the hydrant large in the foreground and him behind it. He winds his arm far back and pokes it with one finger. On contact the camera crash-zooms to his fingertip and time slows to 20% speed: the hydrant swells and pops into graffiti colour. Speed snaps back as it wobbles to rest.\n\n[0:11.25–0:12.5] CLOSE-UP, slow push in. A grin spreads across his face, his first smile. He bolts out of frame to the right and the camera whip-pans after him.\n\n[0:12.5–0:15] The whip pan lands on a TRACKING SHOT locked beside him at hand height, the lens almost touching a long grey wall. He sprints with one palm dragging along it, a wide ribbon of graffiti unrolling toward the lens. The wall ripples like a shaken rug behind his hand. His painted palm swipes across the lens and wipes the frame.\n\n[0:15–0:17.5] The paint clears on a LOW ANGLE down a row of five grey bollards, the nearest one large in the foreground. He skids to a stop, winds one finger far back and flicks the first bollard. It squashes flat, springs up coloured and knocks the next. The camera whips down the row, racing the chain as each bollard squashes, pops into colour and wobbles, one after another. The last bollard springs up into the lens and fills the frame.\nAUDIO: Five pops running up a scale, one per bollard, in time with the hi-hats. A brass stab on the last one.\n\n[0:17.5–0:18.75] The bollard drops away to a TOP-DOWN view, straight down, turning slowly. He hopscotches across a grey crosswalk, each stripe flipping like a tile into colour as he lands on it. The last stripe flips up toward the camera and fills the frame.\n\n[0:18.75–0:21.25] The stripe flips away to a WORM'S-EYE view from the base of a grey signpost, looking straight up. He grabs the post and swings all the way around it, his sneakers sweeping right over the lens. The post bends like rubber under his weight and twangs back upright. Colour spirals up it, and the blank sign spins like a coin and pops into colour.\n\n[0:21.25–0:22.5] LOW MEDIUM. He winds up and kicks a grey cube trash can. The camera is locked to the tumbling cube: the cube stays steady in frame while the street spins around it, one face turning to graffiti on every bounce. On the last bounce the cube swells, pops fully into colour and drops out of frame.\n\n[0:22.5–0:25] The cube drops away to a LOW ANGLE in front of him, gliding backwards and tilted up at him like a hero. He struts at the lens, chest out, chin up. Without looking, he flicks a grey mailbox as he passes; it swells and pops into colour behind him. A huge shadow slides over him and he stops. The camera whip-pans 180 degrees.\nAUDIO: The fullest groove so far, with a rubbery pop and a brass stab on the mailbox. As the shadow slides over him the record is stopped by hand and the beat grinds down to nothing.\n\n[0:25–0:27.5] The whip pan lands on an enormous blank grey tower. The camera rushes at its base and tilts straight up the wall until the top is lost in the sky, then drops back down to find him tiny at its foot.\n\n[0:27.5–0:30] The lens is FLAT AGAINST THE TOWER WALL, looking along its surface as the wall stretches away to the sky. His hand comes in with a lazy backhand slap right beside the lens. One small handprint of colour appears. The wall does not swell and does not pop. Nothing spreads. Behind it, out of focus, his shoulders sink.\n\n[0:30–0:31.25] EXTREME CLOSE-UP of one eye, slow push in. The coloured street behind him is reflected in it. His brow sets.\n\n[0:31.25–0:32.5] The camera snaps back along the ground to a LOW WIDE. He backs away from the tower, pushes his sleeves up, sinks into a deep crouch and explodes into a sprint straight over the lens.\n\n[0:32.5–0:41.25] SIGNATURE SHOT, one continuous unbroken take. The camera chases him at ground level as he sprints at the tower and runs four steps straight up its wall, each footstep a bigger splash of colour than the last. The camera drops under him as he kicks off into a backflip directly over the lens. At the top of the flip time slows to 15% speed and the camera whips a half circle around his stretched body. Speed snaps back and he lands in a deep squash on the plaza, a ring of colour bursting from his feet. Without stopping he breakdances: quick footwork, windmills with his legs whipping in wide circles, a fast headspin. The camera holds low and close, circling him steadily, while paint flung from every move floods the plaza in rings. He hits a one-handed freeze with his legs in the air and holds it, and the camera whips one full fast circle around the frozen pose.\n\n[0:41.25–0:45] His free hand slaps the ground. A shockwave of paint bursts outward, hits the lens and wipes the frame. It clears on the same HIGH WIDE view as the first shot, the camera still rising. The wave of graffiti floods up the tower. The tower swells and pops into colour the way the hydrant did, and the wave ripples out across the skyline, each building swelling, popping and wobbling one after another. Far below he flops onto his back, arms wide, laughing. The camera slows to a stop and holds."
+    },
+    {
+      "id": "2129419437791183292",
+      "author": "JohnSmith5912",
+      "authorName": "John Smith Ai",
+      "title": "第一人称骑龙飞越云海精灵宫",
+      "model": "未注明",
+      "models": [
+        "未注明"
+      ],
+      "note": "作者没写模型；这里收的是 Master Generation Prompt 及分镜；原片约 30 秒，这里截前 15 秒。",
+      "needsReference": false,
+      "time": "12-06 11:35",
+      "likes": 39,
+      "bookmarks": 10,
+      "url": "https://x.com/JohnSmith5912/status/2129419437791183292",
+      "videos": [
+        {
+          "src": "videos/2026-12-07/JohnSmith5912_2129419437791183292_1.mp4",
+          "poster": "videos/2026-12-07/JohnSmith5912_2129419437791183292_1.jpg",
+          "duration": 15.0,
+          "width": 480,
+          "height": 854
+        }
+      ],
+      "prompt": "Vertical 9:16 photorealistic first-person POV fantasy video riding a dark, moss-covered dragon with glowing amber eyes and horned ridges, wearing white and silver elven-style gauntlets and an ornate white saddle. Starting on the dragon's back under stormy grey skies, the rider places hands on the saddle horn as the dragon swoops low over dark evergreen forests and snow-capped mountains, climbs steeply through thick mist and a shaft of golden sunlight, and bursts above a sea of clouds into a warm golden-hour sky filled with floating islands and waterfall castles. The dragon glides toward a grand elven palace with pointed arches, warm glowing lanterns, and climbing vines, touching down smoothly onto a sunlit marble terrace and folding its wings as it settles down. Hyper-detailed scales, realistic motion blur, dramatic atmospheric lighting, seamless first-person camera movement.\n> \nScene-by-Scene Prompts (For Multi-Shot Workflows)\n * Scene 1: Mounting the Dragon in Stormy Skies (0:00–0:06)\n   > Vertical 9:16 first-person POV shot looking up at the dark, moss-dappled scales and dorsal spines of a massive dragon under brooding grey clouds. A rider wearing white sleeves with silver trim and a ring places hands on an ornate white saddle, grips the handle, and strokes the dragon's neck as the dragon turns its horned head with glowing amber eyes.\n   > \n * Scene 2: Swooping Over Forests and Snow Peaks (0:06–0:12)\n   > Vertical 9:16 first-person POV fantasy flight from behind a white saddle on a dark mossy dragon. The dragon dives low over dense dark green pine forests with motion blur, then pulls up sharply toward a rugged, snow-covered mountain peak under overcast skies.\n   > \n * Scene 3: Ascending Through Mist and Sunbeams (0:12–0:17)\n   > Vertical 9:16 first-person POV shot riding a dark dragon climbing steeply into dense white fog and cloud cover. A warm vertical beam of golden sunlight pierces through the mist ahead as the dragon ascends higher.\n   > \n * Scene 4: Breaking Above the Clouds to Floating Islands (0:17–0:23)\n   > Vertical 9:16 first-person POV fantasy flight emerging from mist above an expansive sea of clouds illuminated by low golden sunlight. Floating rock islands crowned with elven castles, greenery, and cascading waterfalls drift in the distance as the dark dragon flies toward a prominent sky island castle.\n   > \n * Scene 5: Approaching and Landing on the Palace Terrace (0:23–0:30)\n   > Vertical 9:16 first-person POV shot riding a dark mossy dragon gliding onto a wide pale marble terrace of an elven palace with pointed arches, glowing lanterns, and flowering vines in warm golden-hour light. The rider pats the dragon's scaled neck, and the camera transitions slightly back as the dragon lands heavily on its claws, folds its wings, and lowers its head to rest on the stone floor."
+    },
+    {
+      "id": "2129557874074435605",
+      "author": "abs_crea8or",
+      "authorName": "Abkr Sadiq | AI",
+      "title": "巨型机甲轰炸战场（军事科幻）",
+      "model": "Seedance 2.5",
+      "models": [
+        "Seedance 2.5"
+      ],
+      "note": "作者注明 Claude 配合 Seedance 2.5；提示词在作者回复里；原片约 30 秒，这里截前 15 秒。",
+      "needsReference": false,
+      "time": "12-06 20:45",
+      "likes": 34,
+      "bookmarks": 8,
+      "url": "https://x.com/abs_crea8or/status/2129557874074435605",
+      "videos": [
+        {
+          "src": "videos/2026-12-07/abs_crea8or_2129557874074435605_1.mp4",
+          "poster": "videos/2026-12-07/abs_crea8or_2129557874074435605_1.jpg",
+          "duration": 15.0,
+          "width": 480,
+          "height": 270
+        }
+      ],
+      "prompt": "A single 29-second cinematic military sci-fi sequence, photorealistic CGI blockbuster look, 16:9 widescreen, overcast daylight, a smoky war zone. A giant black combat mech with red accent lights, thick armored plating, shoulder-mounted multi-barrel missile pods and a visored head hovers high in the air above a burning battlefield. Below, a large military base with hangars, radio towers, tanks, infantry and an enemy red-and-black mech standing in the open.\n\nShot by shot:\n0–2.5s: Wide shot of the mech hovering in the sky over smoking fields, small fires burning below. Blade-like wing panels fold out from its back and the camera pushes slowly in.\n2.5–4s: Extreme close-up of the shoulder-mounted multi-barrel launcher. Barrels rotate, red accent rings glow, small steam venting.\n4–5.5s: Close-up of the mech's head. The visor lights up, a green display flickers to red, glowing eyes flare and a thin red targeting laser shoots out.\n5.5–7s: Mech's-eye targeting HUD view. Red crosshair brackets, numeric counters and rangefinder lines overlay the battlefield, locking onto the enemy mech among tanks and running soldiers.\n7–8.5s: Side view of the mech hovering against bright clouds, arms down, missile pods angled, small thruster flames.\n8.5–9.5s: Close-up of the launcher firing. A flash and a burst of smoke and fire from the barrel.\n9.5–13s: Side-on follow shot of a single large missile with fins and a silver nose launching through clouds, a bright orange exhaust flame behind it, fast and steady.\n13–15.5s: The missile streaks down toward the base under dark smoke columns, past tanks, hangars and a radio tower. The enemy mech stands in the open, small at first and growing in the frame.\n15.5–17.5s: The missile slams into the enemy mech's chest in a huge orange fireball, the white contrail still streaming behind it.\n17.5–23.5s: The explosion expands and the mech breaks apart in a burst of flame and flying metal debris, a thick black smoke column rising. Tanks and soldiers in the foreground scramble, shock-wave dust rolling outward.\n23.5–29s: Aftermath. Wide static shot of the base, with tanks, scattered troops running, small fires, drifting smoke and ash, the black column still rising behind the hangars. Hold.\n\nCamera: Slow push-in on the hovering mech, tight mechanical close-ups, a mech's-eye HUD view, a fast side tracking shot on the missile and a wide aerial view into the base. A steady, wide final hold. Shallow depth of field on close-ups, heavy motion blur on the missile, lens flares from the exhaust and explosion.\n\nLighting and look: Overcast grey sky, cool steel-black armor with red accent lights, intense orange fire against smoky grey-blue tones, volumetric smoke and dust, cinematic military color grade, sharp metal detail.\n\nAudio: Deep mechanical hum, servo whirs, the beep and lock-on tone of the HUD, a launch whoosh, a roaring rocket flame, a huge explosion with a shock-wave rumble, then distant gunfire, shouting and crackling fires. Tense orchestral score under it.\n\nAvoid: watermark, logos, text overlays, subtitles, cartoon style, gore, visible injuries, distorted mech anatomy, extra missiles, the mech changing shape between shots."
+    },
+    {
+      "id": "2129623247453036831",
+      "author": "pnsin1",
+      "authorName": "SeNa",
+      "title": "动车窗外的艾格峰（手机实拍感）",
+      "model": "Muse",
+      "models": [
+        "Muse"
+      ],
+      "note": "作者注明 Muse AI 视频；需上传人物图（图中的女生）；提示词在作者回复里。",
+      "needsReference": true,
+      "time": "12-07 01:05",
+      "likes": 2,
+      "bookmarks": 4,
+      "url": "https://x.com/pnsin1/status/2129623247453036831",
+      "videos": [
+        {
+          "src": "videos/2026-12-07/pnsin1_2129623247453036831_1.mp4",
+          "poster": "videos/2026-12-07/pnsin1_2129623247453036831_1.jpg",
+          "duration": 10.0,
+          "width": 480,
+          "height": 270
+        }
+      ],
+      "prompt": "10秒，16:9，真人手机实拍质感，一镜到底。图中的美丽性感的女生在动车内坐着，用手机自拍，神态表情放松自然。之后手机镜头自然移向窗外，高速动车穿过深山隧道，驶出后右侧车窗面对一座具有瑞士艾格峰特征的巨大山峰。一只手举着手机贴近右侧车窗玻璃拍摄,手机背面和握持的手指映在玻璃上,和窗外景色叠在一起。摄影机就是这只手举着的手机，镜头全程不移动。有人物正脸、手和手机的倒影。焦点链:隧道内焦点在窗外深色岩壁和远处出口亮光上，玻璃上隐约映出手机和手的轮廓;出隧道瞬间焦点随光线打开，落到右侧巨大雪峰;最后焦点在山峰陡峭的深灰裸露岩壁和半山腰缓慢流动的白云上，玻璃上的手机与手部倒影始终faint可见，随着列车前移窗外景物产生自然视差。山体呈标志性尖锐三角形轮廓，峰顶高耸，正面是陡峭宽阔的深灰裸岩，岩层纹理清晰，局部覆盖积雪与冰雪沟壑，厚白云环绕山腰。车厢内暖橘顶灯在玻璃上留下淡淡反光，窗外冷白日光，出隧道瞬间有明显明暗反差，曝光平滑过渡。真实手持轻微晃动，真实对焦呼吸。不使用夸张蓝色滤镜，不做过度HDR。负面: CG感、塑料质感、卡通、普通绿色山坡、老式火车、观光列车、木质内饰、布帘、行李架、镜头移动、推拉摇移、过艳绿色、倒影消失、文字、水印。"
+    },
+    {
+      "id": "2129682029528911997",
+      "author": "AITalesNBH",
+      "authorName": "AI Tales - Not by Humans",
+      "title": "沉没神社里的水下武士对决",
+      "model": "Seedance 2.5",
+      "models": [
+        "Seedance 2.5"
+      ],
+      "note": "作者注明在 Runway 上用 Seedance 2.5，改编自 @azed_ai 的提示词；提示词分 3 条回复，已拼接；原片约 30 秒，这里截前 15 秒。",
+      "needsReference": false,
+      "time": "12-07 04:58",
+      "likes": 3,
+      "bookmarks": 0,
+      "url": "https://x.com/AITalesNBH/status/2129682029528911997",
+      "videos": [
+        {
+          "src": "videos/2026-12-07/AITalesNBH_2129682029528911997_1.mp4",
+          "poster": "videos/2026-12-07/AITalesNBH_2129682029528911997_1.jpg",
+          "duration": 15.0,
+          "width": 480,
+          "height": 270
+        }
+      ],
+      "prompt": "Style: Cinematic Japanese dark fantasy action, mythical underwater duel, supernatural kenjutsu and iaijutsu sword techniques, precise high-speed choreography, flowing samurai garments drifting in the current, mystical spirit energy, cyan and gold accents, submerged ancient shrine, dramatic speed ramps, weightless underwater movement, powerful water-cutting slashes, premium cinematic realism\n\nEnvironment: A sunken ancient Japanese shrine deep underwater at night, broken stone lanterns, a half-collapsed torii gate covered in seaweed, towering kelp swaying like a forest, pale moonlight filtering down from the surface in shifting beams, drifting sediment and floating particles, strong currents reacting to supernatural energy, dark ink-like water spreading between the ruins\n\nCharacter: A lone samurai in layered dark traditional armor and hakama, cloth and hair drifting slowly in the water, long black hair tied in a loose topknot, forearm guards engraved with ancient golden kanji-like patterns, calm focused eyes, elegant katana initially made from dark steel, moving through water as if gravity and resistance bend around him\n\nEnemy: A colossal mythical sea creature formed from dark water, shadow and bioluminescent scales, constantly shifting form: it moves between a giant serpent-dragon, a swirling mass of shadowy eels, and a towering clawed humanoid shape, glowing pale eyes that remain constant through every transformation, its body dissolving and reforming like ink in water\n\n[Shot 01] 1.5 sec\n\n01-01 | 0.8 sec\n\nWide-angle, high-speed whip pan through the kelp forest\n\nA violent surge of dark water tears between the kelp stalks\n\nThe creature lunges out of the darkness as a giant serpent-dragon, its long body coiling past the broken torii gate, jaws opening\n\nSediment and torn kelp explode toward camera as its body stretches through the gloom\n\nSFX: deep underwater rumble, rushing current, muffled creature roar, stone cracking\n\n01-02 | 0.7 sec\n\nHigh-speed side push toward the samurai\n\nHe slides one foot backward across the stone floor and sinks into a low iaijutsu stance, hand resting on the sheathed katana\n\nHis sleeves and hair are pushed back by the incoming pressure wave, a stream of bubbles rushing past him\n\nThe katana begins glowing cyan inside the scabbard, light leaking from the seam\n\nA translucent spirit blade briefly forms around the hilt\n\nSFX: low sword resonance, rising spirit hum, pressure wave\n\n[Shot 02] 1.5 sec\n\n02-01 | 0.7 sec\n\nClose-up, high-speed orbit around his hands\n\nHis fingers tighten around the hilt\n\nThe ancient engravings on both forearm guards ignite with flowing golden energy\n\nGolden light races from his wrists into the sword\n\nThe cyan spirit blade\n\n[Shot 03] 2 sec\n\n03-01 | 1 sec\n\nFPV high-speed dive from the creature's perspective\n\nThe eel swarm reforms into a towering clawed humanoid shape and its claws drive down toward the samurai\n\nAt the final instant he twists sideways, body almost horizontal, gliding just above the stone floor\n\nThe claws smash into the ruins, a stone lantern shattering into drifting fragments\n\nA pressure wave blasts sediment outward\n\nSFX: heavy underwater impact, stone fracture, deep pressure boom\n\n03-02 | 1 sec\n\nHigh-speed orbit follow\n\nThe samurai plants one foot on a fallen pillar and pushes off, spinning back toward the creature\n\nHis glowing katana traces a full circle through the water\n\nA giant crescent-shaped cyan slash erupts outward, carving a visible channel through the water\n\nThe attack drives the creature's dark body backward through the kelp forest\n\nSFX: blade sweep, spirit energy blast, creature roar, rushing current\n\n[Shot 04] 2 sec\n\n04-01 | 1 sec\n\nHigh-speed close tracking shot\n\nThe samurai propels himself forward with supernatural speed, cutting through the water with almost no resistance\n\nSlash\n\nTurn\n\nSlash\n\nSpin\n\nSlash\n\nEach cut releases a separate glowing cyan-gold water blade with a trail of bubbles\n\nThe creature shifts form with every hit, serpent, eel swarm, clawed giant, trying to escape the blades as the samurai circles around it\n\nClouds of black ink burst outward after every impact\n\nSFX: rapid sword cuts, underwater cavitation pops, energy impacts\n\n04-02 | 1 sec\n\nClose-up, aggressive push toward the blade\n\nThe samurai stops abruptly\n\nHe draws the katana back beside his body in a deep stance\n\nCyan energy compresses along the edge until the blade glows almost white, the surrounding water trembling\n\nOne precise forward cut\n\nA concentrated blade crosses the creature's body\n\nFor a fraction of a second, all movement and sound in the water freezes\n\nThen brilliant cyan light bursts through its dark form\n\nSFX: compressed spirit tone, sword strike, explosive energy burst\n\n[Shot 05] 3 sec\n\n05-01 | 1.2 sec\n\nHigh-speed transition into dramatic slow motion\n\nThe samurai launches upward toward the surface, rising through the moonlight beams\n\nCamera rises beneath him\n\nMoonlight silhouettes his drifting armor and garments as thousands of bubbles and glowing particles spiral around him\n\nHe raises the katana above his head\n\nThe weapon enters its ultimate transformation\n\nGolden runes ignite along the blade while enormous cyan energy gathers around it\n\nA gigantic translucent katana-shaped spirit blade forms above him\n\nThe surrounding kelp bends outward from the pressure\n\nSFX: massive spirit buildup, roaring current, deep sword resonance\n\n05-02 | 1.8 sec\n\nHigh-speed vertical dive\n\nThe samurai plunges straight down through the water\n\nCamera dives beside him\n\nThe creature makes one final transformation into its full serpent-dragon form, rising to meet him\n\nHe swings the transformed katana downward\n\nThe gigantic cyan-gold blade cleaves through the water toward the creature\n\nIMPACT\n\nA massive vertical column of light erupts from the seabed toward the surface\n\nThe creature's dark body explodes outward and dissolves into thousands of drifting shadow particles and ink\n\nThe shockwave sends kelp, sediment and bubbles spiraling across the entire sunken shrine\n\nThe samurai lands softly in a low stance before the torii gate as the katana returns to dark steel and slides back into its scabbard\n\nBehind him, the remaining dark water clears into calm, moonlit blue\n\nSFX: descending current roar, massive sword impact, underwater shockwave, fading spirit resonance\n\nGLOBAL SUPPLEMENT\n\nKeep the choreography distinctly Japanese samurai, with iaijutsu draws, precise kenjutsu stances, controlled weightless movement and spirit-driven attacks rather than heavy Western-style combat\n\nThe samurai's movement should remain fluid, controlled and precise even at extreme speed, as if the water obeys him\n\nAll movement must feel underwater: drifting hair and cloth, bubbles, floating sediment, light refraction and caustics, slowed debris\n\nThe creature's transformations must be clear and readable: serpent-dragon → shadow eel swarm → clawed giant → serpent-dragon, always keeping the same glowing pale eyes\n\nThe sword transformation progresses clearly from dark steel katana → cyan spirit blade → cyan-gold empowered blade → enormous ultimate spirit blade\n\nEvery sword strike physically affects the environment through currents, cavitation bubbles, swirling sediment and bending kelp\n\nThe creature behaves like living ink and shadow rather than flesh, so sword impacts disperse sections of its body into dark clouds without gore\n\nThe final attack disperses the creature completely into drifting particles and ink, with no blood or graphic destruction\n\nNegative guidance: No gore, no blood, no dismemberment, no modern elements, no guns, no scuba gear, no Western sword fighting, no wuxia robes, no static combat, no cartoon movement, no broken anatomy, no duplicated samurai, no random weapon changes, no dry land shots, no text, no subtitles"
+    },
+    {
+      "id": "2129499519595470917",
+      "author": "DavidLi36143625",
+      "authorName": "David Liang",
+      "title": "黄金时刻庭院（配色主题短片）",
+      "model": "Grok Imagine",
+      "models": [
+        "Grok Imagine"
+      ],
+      "note": "作者注明 Grok Imagine；回复里含图片与视频整套提示词。",
+      "needsReference": false,
+      "time": "12-06 16:53",
+      "likes": 1,
+      "bookmarks": 1,
+      "url": "https://x.com/DavidLi36143625/status/2129499519595470917",
+      "videos": [
+        {
+          "src": "videos/2026-12-07/DavidLi36143625_2129499519595470917_1.mp4",
+          "poster": "videos/2026-12-07/DavidLi36143625_2129499519595470917_1.jpg",
+          "duration": 15.0,
+          "width": 480,
+          "height": 480
+        }
+      ],
+      "prompt": "TITLE\nGolden Hour Courtyard\n\nCOLOR THEME\nTerracotta · Warm Sand · Sage Green · Dusty Rose · Cream\n\nIMAGE PROMPT (Theme)\nA flat-lay artistic composition on a soft neutral background, five paint swatch cards arranged in a gentle fan, each card a different color from the palette: deep terracotta, warm sand, muted sage green, dusty rose, and soft cream. Each swatch is a rounded rectangle with the color name printed in elegant serif typography beneath it. A few dried eucalyptus leaves, a small ceramic dish, and a linen ribbon subtly weave between the cards. Soft natural window light, gentle shadows, minimal styling, editorial design aesthetic, top-down view, square 1:1 format, high-end brand moodboard photography.\n\nIMAGE PROMPT (Scene)\nA serene Mediterranean courtyard interior at golden hour: walls in warm sand plaster, a terracotta tiled floor, an archway framed by muted sage green shutters, dusty rose linen curtains drifting in the breeze, and a plush cream upholstered sofa with soft linen cushions and a woven throw, set beside a low wooden coffee table on a textured cream area rug. Potted olive trees and a small fountain complete the scene. Warm sunlight rakes across textured surfaces, long soft shadows, calm and inviting atmosphere, architectural photography, shallow depth of field, rich but muted color grading matching the terracotta–sand–sage–rose–cream palette, square 1:1 format, ultra-detailed, photorealistic.\n\nIMAGE-TO-VIDEO PROMPT (Scene — 15 seconds)\nSlow cinematic 15-second loop with one continuous forward camera move. The camera pushes steadily forward through the courtyard: golden light sweeps the sand plaster walls, dusty rose curtains billow, sunlight shifts across the terracotta floor, the frame glides past the fountain toward the plush cream sofa as cushions settle gently, olive leaves tremble, and the shot comes to rest on a calm final composition. Smooth stabilized motion, photorealistic, warm muted palette, 1:1 square. With acoustic background music."
+    },
+    {
+      "id": "2129689011702911064",
+      "author": "ArsKhafid",
+      "authorName": "Khafid",
+      "title": "钟声剑士对决（日式少年动画）",
+      "model": "Seedance 2.5",
+      "models": [
+        "Seedance 2.5"
+      ],
+      "note": "作者注明 Seedance 2.5，纯文生视频；提示词分 3 段（Part 1–3）在回复里，已拼接；原片约 45 秒，这里截前 15 秒。",
+      "needsReference": false,
+      "time": "12-07 05:26",
+      "likes": 2,
+      "bookmarks": 0,
+      "url": "https://x.com/ArsKhafid/status/2129689011702911064",
+      "videos": [
+        {
+          "src": "videos/2026-12-07/ArsKhafid_2129689011702911064_1.mp4",
+          "poster": "videos/2026-12-07/ArsKhafid_2129689011702911064_1.jpg",
+          "duration": 15.0,
+          "width": 480,
+          "height": 270
+        }
+      ],
+      "prompt": "Part 1\n\ncreate videos A 15-second high-budget Japanese shonen anime fight scene, modern sakuga-quality fluid animation, bold expressive ink linework, cel shading with soft painterly backgrounds, dramatic speed lines, impact frames, and camera shake on every hit. Warm gold and amber sunrise lighting contrasted with glowing cyan energy. Sound is visible: every bell strike releases a transparent ring-shaped shockwave that ripples and distorts the air. Cinematic 16:9, fast pacing, dynamic camera, no text on screen.\n\nCHARACTERS:\nHIBIKI — young swordsman, around 19, slim athletic build, sharp jawline, spiky messy snow-white hair over his forehead, bright cyan eyes, small scar on his left cheek. Torn indigo-blue haori with white wave patterns at the hem, black sleeveless inner shirt, black hakama tied at the ankles, white cloth wraps on both forearms, straw sandals. Thin single-edged katana with a silver blade and a cyan-wrapped handle. Power: every move he makes leaves a translucent glowing cyan afterimage of his whole body that repeats the exact same move 1 second later.\nKANAME — giant warrior monk, around 50, twice Hibiki's size, broad muscular body, bald head, dark bronze skin, thick black eyebrows, short grey beard, eyes always closed (he is deaf and senses vibrations). Faded orange-and-brown monk robe with the right shoulder bare, heavy necklace of large red prayer beads, cloth belt, barefoot. Weapon: a massive bell-hammer, a long dark wooden staff with a bronze temple bell as its head, engraved with glowing gold symbols.\n\nLOCATION:\nA colossal ancient bronze bell tower floating in the sky above an endless sea of white clouds at sunrise. Open multi-level wooden beams and platforms, hundreds of hanging bronze bells from tiny wind chimes to bells as big as houses, thick rusted chains, ropes, red paper talismans fluttering in strong wind, golden mist drifting between the beams, god rays of sunlight shooting through the gaps.\n\nTIMELINE:\n0–3s — Extreme wide establishing shot of the giant floating bell tower above the sea of clouds at sunrise. The camera pushes in slowly between swaying bells and fluttering talismans and reaches the two fighters standing on opposite wooden beams with a huge hanging bell between them.\n3–5s — Alternating close-ups. Kaname plants his bell-hammer on the beam, sending a soft ripple through the mist; his face is calm, eyes closed. Hibiki smirks, slowly draws his katana, and the silver blade flashes in the sunlight. A gust of wind blows the talismans between them.\n5–9s — Medium-wide tracking shot along the beam. Hibiki dashes forward, wood cracking under his feet, and unleashes a fast three-hit combo: diagonal slash, spinning slash, rising slash. Kaname blocks each hit with the bronze hammer head, sparks flying. Hibiki flips backward. One second later his glowing cyan afterimage appears and repeats the whole combo from Kaname's blind side, the last slash hitting his bare shoulder and pushing him back a step. Kaname's eyebrow twitches; Hibiki grins. Quick whip pan to the echo.\n9–12s — Low-angle close-up of Kaname gripping the hammer tightly. He spins with all his weight and smashes the hammer into the house-sized hanging bell. A huge golden ring shockwave explodes through the tower, bending the air, pushing the mist outward, and making every bell swing. The cyan afterimage shatters into hundreds of glowing glass shards in slow motion, and Hibiki is blasted backward off the beam, eyes wide in shock.\n12–15s — Hibiki falls through layers of swaying bells, twists acrobatically, and catches a hanging rope with one hand. He dangles below the beam, breathing hard, blood on his lip, and looks up with fierce, excited eyes. Above him, Kaname stands silhouetted against the golden light. Hold the final frame.\n\nAUDIO:\nNo music, no dialogue. Howling high-altitude wind, faint delicate chimes, wooden beams creaking, katana sliding out of its sheath, wood cracking under a dash, three sharp steel-on-bronze clangs, ghostly delayed whooshes with reverb, a heavy body impact, one deep earth-shaking BONNNG, crystalline shattering, rope snapping taut, heavy breathing, long rumbling reverb fading into wind.\n\nAVOID:\nCharacter design changes between shots, extra characters, Kaname opening his eyes, cyan afterimage appearing with no delay, realistic or 3D CGI look, blurry faces, distorted hands, extra fingers, floating weapons, slow static camera, text, subtitles, watermark, logo.\n\nPart 2\n\ncreate videos A 15-second high-budget Japanese shonen anime fight scene, modern sakuga-quality fluid animation, bold expressive ink linework, cel shading with soft painterly backgrounds, dramatic speed lines, impact frames, and camera shake on every hit. Warm gold and amber sunrise lighting contrasted with glowing cyan energy. Sound is visible: every bell strike releases a transparent ring-shaped shockwave that ripples and distorts the air. Cinematic 16:9, fast pacing, dynamic camera, no text on screen.\n\nCHARACTERS:\nHIBIKI — young swordsman, around 19, slim athletic build, sharp jawline, spiky messy snow-white hair over his forehead, bright cyan eyes, small scar on his left cheek, a thin line of blood on his lip. Torn indigo-blue haori with white wave patterns at the hem, black sleeveless inner shirt, black hakama tied at the ankles, white cloth wraps on both forearms, straw sandals. Thin single-edged katana with a silver blade and a cyan-wrapped handle. Power: every move he makes leaves a translucent glowing cyan afterimage of his whole body that repeats the exact same move 1 second later. In this scene the afterimages stack until dozens of cyan copies fill the air.\nKANAME — giant warrior monk, around 50, twice Hibiki's size, broad muscular body, bald head, dark bronze skin, thick black eyebrows, short grey beard, eyes closed (he is deaf and senses vibrations) until the very last moment. Faded orange-and-brown monk robe with the right shoulder bare, heavy necklace of large red prayer beads, cloth belt, barefoot. Weapon: a massive bell-hammer, a long dark wooden staff with a bronze temple bell as its head, engraved with glowing gold symbols.\n\nLOCATION:\nInside a colossal ancient bronze bell tower floating in the sky above an endless sea of white clouds at sunrise. Multi-level wooden beams and a large central wooden platform, hundreds of hanging bronze bells from tiny wind chimes to bells as big as houses, thick rusted chains including one giant main chain holding the whole tower in the sky, ropes, red paper talismans fluttering in strong wind, golden mist drifting between the beams, god rays of sunlight shooting through the gaps.\n\nTIMELINE:\n0–3s — Close-up of Hibiki dangling from the rope below the beam, blood on his lip, eyes fierce. He wipes his lip with his thumb, swings hard on the rope, lets go at the highest point, and rockets upward. In mid-air he spins and slashes rapidly, and every slash leaves a glowing cyan afterimage frozen behind him, forming a spiral trail of copies. The camera spirals upward around him.\n3–7s — Wide top-down shot of the central platform. Kaname stands in the middle as dozens of cyan Hibiki afterimages dive at him from every direction in delayed waves, one after another. Kaname spins his bell-hammer in a blur, deflecting slash after slash, sparks exploding all around him. Red prayer beads break loose from his necklace and scatter through the air, and the wooden floor cracks under his bare feet. For the first time he looks strained, sweat on his bald head, jaw clenched. The camera rotates overhead, then dives down toward his face.\n7–10s — While Kaname is busy with the echoes, the real Hibiki drops silently behind him. Hibiki and two cyan afterimages strike in a perfect pincer from three sides at once. Kaname blocks two, but the real blade grazes his cheek and leaves a thin cut. A brief freeze-frame on the blade touching his cheek, then speed back up. Kaname drops to one knee and his hammer slams into the floor, cracking the wood in a wide circle.\n10–12s — Close-up of Kaname touching the thin cut on his cheek with two fingers. A slow, impressed smile spreads across his face. Hibiki lands a few steps away, breathing hard, grinning triumphantly, katana pointed at him.\n12–15s — Extreme close-up of Kaname's bare foot pressing into the vibrating floor. He stomps, spins 360 degrees, and strikes five surrounding bells in one continuous swing, and his eyes snap OPEN for the first time, glowing bright gold with no pupils. Five golden ring shockwaves expand, overlap, and wipe out every cyan afterimage at once in a burst of glowing glass shards, pushing Hibiki skidding back across the platform. The shockwave snaps the giant main chain, and the whole tower groans, tilts, and starts dropping as every bell swings wildly. Final frame: Hibiki and Kaname standing on the tilting floor facing each other, both smiling. Hold the final frame.\n\nAUDIO:\nNo music, no dialogue. Rope creaking and snapping taut, rapid sword whooshes stacking into an echoing choir, dozens of overlapping steel-on-bronze clangs, prayer beads clattering on wood, wood cracking, a soft landing thud, a thin slicing sound, a moment of quiet wind, heavy breathing, five bells ringing together in a deep harmonic chord, a massive layered shockwave boom, crystalline shattering, a giant chain snapping, a deep metal groan as the tower tilts.\n\nAVOID:\nCharacter design changes between shots, extra characters, Kaname opening his eyes before the final shot, heavy blood or gore, cyan afterimage appearing with no delay, realistic or 3D CGI look, blurry faces, distorted hands, extra fingers, floating weapons, slow static camera, text, subtitles, watermark, logo.\n\nPart 3\n\ncreate videos A 15-second high-budget Japanese shonen anime climax fight scene, modern sakuga-quality fluid animation, bold expressive ink linework, cel shading with painterly cloudscapes, dramatic speed lines, impact frames, and camera shake on every hit. Golden sunrise and Kaname's gold glow contrasted with Hibiki's glowing cyan aura. Epic scale freefall action. Cinematic 16:9, fast pacing, dynamic rotating camera, no text on screen.\n\nCHARACTERS:\nHIBIKI — young swordsman, around 19, slim athletic build, sharp jawline, spiky messy snow-white hair over his forehead, bright cyan eyes, small scar on his left cheek, a thin line of blood on his lip. Indigo-blue haori with white wave patterns at the hem, now badly torn with the left sleeve ripped off, black sleeveless inner shirt, black hakama tied at the ankles, white cloth wraps on both forearms, straw sandals. Thin single-edged katana with a silver blade and a cyan-wrapped handle. Power: every move leaves a glowing cyan afterimage that repeats it 1 second later; final form, his afterimage fuses into his body and gives his whole silhouette a glowing cyan outline aura.\nKANAME — giant warrior monk, around 50, twice Hibiki's size, broad muscular body, bald head, dark bronze skin, thick black eyebrows, short grey beard, a thin cut on his cheek, eyes now OPEN and glowing bright gold with no pupils. Faded orange-and-brown monk robe with the right shoulder bare, broken red prayer-bead necklace with some beads missing, cloth belt, barefoot. Weapon: a massive bell-hammer, a long dark wooden staff with a bronze temple bell as its head, engraved with glowing gold symbols.\n\nLOCATION:\nThe colossal ancient bronze bell tower has broken loose and is falling through the sky. Wooden beams, bronze bells of every size including one giant house-sized bell, rusted chains, ropes, and red paper talismans tumble in freefall through layers of white clouds lit by golden sunrise. Far below the clouds lies a dark, stormy ocean.\n\nTIMELINE:\n0–3s — Wide freefall tracking shot, the camera slowly rotating upside down. Hibiki and Kaname leap from falling debris to falling debris, kicking off spinning bells and broken beams and racing toward each other as clouds rush past. Both look fierce but are smiling with respect.\n3–7s — Both land on the curved surface of the giant tumbling bronze bell and trade rapid blows while running across it as it rolls. Hibiki's slashes leave cyan afterimages one second behind; Kaname smashes them with short hammer strikes that release small golden ring shockwaves. Every hit makes the giant bell ring louder and spin faster. The camera circles the spinning bell, matching its rotation, while the horizon spins behind them. Both are breathing hard and laughing mid-fight.\n7–11s — Both kick off the bell and launch at each other. Hibiki's cyan afterimage flies into his back and fuses with him in a bright cyan flash, leaving a glowing cyan outline around his body. He swings his katana with both hands as Kaname swings the hammer with all his weight. Blade and hammer collide; a cyan slash wave meets a golden ring shockwave, splitting the frame into half gold and half cyan light. Extreme slow motion, a brief freeze at the moment of impact, then a violent speed-up as the energy explodes outward. Teeth gritted, eyes locked.\n11–13s — Extreme wide shot from far below, looking up. The explosion tears a huge circular hole through the sea of clouds, revealing the dark stormy ocean below. From the ocean rises an enormous ancient creature made of rusted bronze bells, broken temple roofs, and giant chains, and a single huge glowing red eye opens in its chest. The camera tilts down slowly to reveal its scale.\n13–15s — Medium shot of Hibiki and Kaname in mid-air, shocked. They glance at each other, give one determined nod, and turn back to back with weapons raised, falling toward the glowing red eye. Hold the final frame, then cut to black on one final bell toll.\n\nAUDIO:\nNo music, no dialogue. Roaring wind throughout, bells clanging as they tumble, wood cracking, rapid steel-on-bronze clangs, the deep humming ring of the giant spinning bell, small shockwave pops, a cyan energy flash whoosh, heavy breathing and short laughs, a split second of total silence before impact, then a colossal ringing crack like the world's biggest bell breaking, a low monstrous resonant hum, groaning metal, one final deep ominous bell toll.\n\nAVOID:\nCharacter design changes between shots, extra human characters, Kaname closing his eyes, Hibiki's missing sleeve reappearing, the creature appearing before 11s, realistic or 3D CGI look, blurry faces, distorted hands, extra fingers, floating weapons, slow static camera, text, subtitles, watermark, logo."
+    }
+  ]
+}
